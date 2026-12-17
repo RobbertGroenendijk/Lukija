@@ -42,6 +42,14 @@ text's page, or **Save and add translations** when adding it). They are saved as
 toggle above the text then reads **My own / Online**; words you left empty are looked up online. A translation
 belongs to a word form, so it applies everywhere that form appears in the text.
 
+## Reading offline
+
+The built app saves itself on the device. Sample texts are saved when the reader presses **Download** (the arrow on
+a card, or the button on the text's page), which then becomes an **Available offline** mark that can remove the
+download again. **Settings → Offline reading** can download all texts automatically; that is off by default. Texts you
+added yourself are always on the device. Saving needs https or `localhost`. The code is in
+`src/lib/offlineTexts.ts` and `tools/serviceWorker.ts`.
+
 ## Written and spoken Finnish
 
 The sample conversations can be switched between written (*kirjakieli*) and spoken (*puhekieli*) Finnish. The

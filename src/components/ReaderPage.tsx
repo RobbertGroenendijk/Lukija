@@ -9,6 +9,7 @@ import { Cover } from './Cover';
 import { EditLink } from './EditLink';
 import { settingsIcon } from './icons';
 import { LevelBadges } from './LevelBadges';
+import { OfflineButton } from './OfflineButton';
 import { Reader } from './Reader';
 import { RegisterToggle } from './RegisterToggle';
 import { SourceToggle } from './SourceToggle';
@@ -69,6 +70,7 @@ export function ReaderPage(props: Props) {
           <LevelBadges text={meta} />
           {meta.topics.length > 0 && <span className="reader-topics">{meta.topics.map((t) => TOPICS[t]).join(' · ')}</span>}
         </p>
+        {!own && <OfflineButton id={meta.id} title={meta.title} />}
         {content && (
           <div className={own ? 'reader-options own' : 'reader-options'}>
             {content.spoken && <RegisterToggle value={register} onChange={props.onRegister} />}
@@ -91,7 +93,11 @@ export function ReaderPage(props: Props) {
       {state.status === 'loading' && <p className="muted" role="status">Loading text…</p>}
       {state.status === 'error' && (
         <div role="alert">
-          <p>This text couldn't be loaded. Check your internet connection and try again.</p>
+          <p>
+            {connected
+              ? "This text couldn't be loaded. Check your internet connection and try again."
+              : "You're not connected to the internet, and this text hasn't been downloaded to this device."}
+          </p>
           <button type="button" className="button" onClick={state.retry}>Try again</button>
         </div>
       )}

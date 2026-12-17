@@ -1,7 +1,8 @@
-import { useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { useCustomTexts } from './lib/customTexts';
 import { NO_FILTERS } from './lib/filters';
 import { SAMPLES, metaOf } from './lib/library';
+import { forgetRemoved, saveAllOffline } from './lib/offlineTexts';
 import { useHashRoute } from './lib/useHashRoute';
 import { useOnlineStatus } from './lib/useOnlineStatus';
 import { usePopupParts } from './lib/popupSettings';
@@ -24,6 +25,13 @@ export default function App() {
   // Own texts remember their choice separately: there it is between the user's translations and online ones.
   const [ownOnline, setOwnOnline] = useStoredState('lukija.ownTextsOnline', false);
   const connected = useOnlineStatus();
+  const [autoDownload, setAutoDownload] = useStoredState('lukija.autoDownload', false);
+  useEffect(() => {
+    if (!autoDownload || !connected) return;
+    const controller = new AbortController();
+    saveAllOffline(SAMPLES.map((t) => t.id), controller.signal);
+    return () => controller.abort();
+  }, [autoDownload, connected]);
   const [register, setRegister] = useStoredState<Register>('lukija.register', 'written');
 
   const [popupParts, setPopupParts] = usePopupParts();
@@ -81,6 +89,11 @@ export default function App() {
         onPopupParts={setPopupParts}
         theme={themeChoice}
         onTheme={setThemeChoice}
+        autoDownload={autoDownload}
+        onAutoDownload={(auto) => {
+          if (auto) forgetRemoved();
+          setAutoDownload(auto);
+        }}
         online={onlineOnly}
         onOnline={setOnlineOnly}
         register={register}

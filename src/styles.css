@@ -758,3 +758,61 @@ strong { font-weight: 700; }
   .reader-options.own { column-gap: 0.5rem; }
   .reader-options.own .button { padding: 0.2rem 0.4rem; }
 }
+
+/* ---- Downloads ----------------------------------------------------------------------------------------------------- */
+.offline { position: relative; width: fit-content; margin-top: 0.9rem; }
+.offline-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0.3rem 1rem 0.3rem 0.6rem;
+  border: none;
+  border-radius: var(--radius-pill);
+  background: var(--fill);
+  color: var(--text);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+.offline-button:hover { background: var(--fill-hover); }
+.offline-button svg { flex-shrink: 0; color: var(--muted); }
+.offline-ring, .offline-arrow { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+/* On the device: a filled circle. */
+.offline-saved svg { color: var(--accent); }
+.offline-saved .offline-ring { fill: currentColor; }
+.offline-saved .offline-arrow { stroke: var(--accent-contrast); stroke-width: 2.2; }
+.offline-failed svg { color: var(--red); }
+.offline-saving .offline-ring { stroke-dasharray: 40 20; transform-origin: center; animation: offline-spin 0.9s linear infinite; }
+@keyframes offline-spin { to { transform: rotate(360deg); } }
+
+.offline-menu {
+  position: absolute;
+  z-index: 8; /* below the tabs */
+  top: calc(100% + 4px);
+  left: 0;
+  width: max-content;
+  padding: 0.4rem;
+  border: 1px solid color-mix(in srgb, var(--muted) 25%, var(--surface));
+  border-radius: 20px;
+  background: var(--surface);
+  animation: popup-in 0.12s ease-out;
+}
+.offline-menu .select-option { border: none; background: none; color: var(--red); font-weight: 600; }
+.offline-menu .select-option:hover { background: var(--red-soft); }
+
+/* On a card: in the top right corner of the text. */
+.card-row { position: relative; }
+.offline.compact { position: absolute; top: 0.2rem; right: 0.2rem; margin: 0; }
+.featured .offline.compact { top: calc(190px + 0.75rem); }
+.compact .offline-button { justify-content: center; width: 44px; height: 44px; padding: 0; background: none; }
+.compact .offline-button:hover svg { color: var(--accent); }
+.compact .offline-menu { top: 100%; right: 0; left: auto; }
+.card-row:has(> .offline) .card-category { padding-right: 1.7rem; }
+
+.offline-summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 48px; font-weight: 600; }
+.switch:disabled { opacity: 0.45; cursor: not-allowed; }
+@media (prefers-reduced-motion: reduce) {
+  .offline-menu { animation: none; }
+  .offline-saving .offline-ring { animation-duration: 3s; }
+}

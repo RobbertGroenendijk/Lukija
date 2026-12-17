@@ -11,6 +11,7 @@ import { Cover } from './Cover';
 import { EditLink } from './EditLink';
 import { LevelBadges } from './LevelBadges';
 import { LibraryFilters } from './LibraryFilters';
+import { OfflineButton } from './OfflineButton';
 
 interface Props {
   category: CategoryFilter;
@@ -53,6 +54,7 @@ function TextCard({ text, featured, read, onDelete }: { text: TextMeta; featured
           </span>
         </span>
       </a>
+      {!text.custom && <OfflineButton id={text.id} title={text.title} compact />}
       {onDelete && (
         <div className="card-actions">
           <EditLink id={text.id} title={text.title} />

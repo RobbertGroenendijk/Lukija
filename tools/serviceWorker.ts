@@ -1,6 +1,7 @@
 /**
- * The service worker of the built app. It saves the app and all texts on the
- * device, in the background, so that everything can be opened without internet.
+ * The service worker of the built app. It saves the app on the device, in the
+ * background, so that it opens without internet. The texts are saved separately,
+ * when the reader downloads them: see src/lib/offlineTexts.ts.
  *
  * A new version waits until all open pages are closed. Until then, they keep
  * using the files of the version they were opened with.
@@ -29,7 +30,8 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil((async () => {
     for (const key of await caches.keys()) {
-      if (key.startsWith('lukija-') && key !== CACHE) await caches.delete(key);
+      // Not 'lukija-texts': those are the reader's downloads.
+      if (/^lukija-[0-9a-f]{12}$/.test(key) && key !== CACHE) await caches.delete(key);
     }
     await self.clients.claim();
   })());

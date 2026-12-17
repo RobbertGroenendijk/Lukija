@@ -1,7 +1,8 @@
-import { index, loaders } from 'virtual:library';
+import { index } from 'virtual:library';
 import { useCallback, useEffect, useState } from 'react';
 import type { ReadingText, TextContent, TextMeta } from '../types';
 import { categoryOf } from '../types';
+import { loadText } from './offlineTexts';
 import { cefrRank, textLevel } from './readingLevel';
 import { tokenize, wordsOf } from './tokenize';
 
@@ -40,14 +41,13 @@ export function useTextContent(id: string | undefined, own: ReadingText | undefi
   const retry = useCallback(() => setAttempt((n) => n + 1), []);
 
   useEffect(() => {
-    const load = id && !own && !loaded.has(id) ? loaders[id] : undefined;
-    if (!id || !load) return;
+    if (!id || own || loaded.has(id)) return;
     let cancelled = false;
     setResult(null);
-    load().then(
-      (module) => {
-        loaded.set(id, module.default);
-        if (!cancelled) setResult({ id, state: { status: 'ready', content: module.default } });
+    loadText(id).then(
+      (content) => {
+        loaded.set(id, content);
+        if (!cancelled) setResult({ id, state: { status: 'ready', content } });
       },
       () => !cancelled && setResult({ id, state: { status: 'error' } }),
     );

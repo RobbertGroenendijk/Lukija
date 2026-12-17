@@ -3,6 +3,8 @@ import type { LookupState } from '../lib/useLookup';
 import type { ThemeChoice } from '../lib/useTheme';
 import { POPUP_PART_INFO } from '../lib/popupSettings';
 import type { PopupParts } from '../lib/popupSettings';
+import { SAMPLES } from '../lib/library';
+import { canSaveOffline, removeOffline, useOfflineTexts } from '../lib/offlineTexts';
 import { BackBar } from './BackBar';
 import { PopupContent } from './PopupContent';
 import { SegmentedToggle } from './SegmentedToggle';
@@ -27,10 +29,47 @@ interface Props {
   onPopupParts: (parts: PopupParts) => void;
   theme: ThemeChoice;
   onTheme: (theme: ThemeChoice) => void;
+  autoDownload: boolean;
+  onAutoDownload: (auto: boolean) => void;
   online: boolean;
   onOnline: (online: boolean) => void;
   register: Register;
   onRegister: (register: Register) => void;
+}
+
+function OfflineSettings({ auto, onAuto }: { auto: boolean; onAuto: (auto: boolean) => void }) {
+  const statuses = useOfflineTexts();
+  const saved = SAMPLES.filter((t) => statuses.get(t.id) === 'saved').map((t) => t.id);
+  return (
+    <section className="settings-section">
+      <h2>Offline reading</h2>
+      <p className="muted">
+        {canSaveOffline
+          ? 'Downloaded texts open without internet. Texts you added yourself are always on this device.'
+          : 'Downloading is not possible here: it needs a secure (https) address.'}
+      </p>
+      <label className="switch-row">
+        <span>
+          <span className="switch-label">Download all texts automatically</span>
+          <span className="field-help">When this is off, only the texts you download yourself are saved</span>
+        </span>
+        <input
+          type="checkbox"
+          role="switch"
+          className="switch"
+          checked={auto && canSaveOffline}
+          disabled={!canSaveOffline}
+          onChange={(e) => onAuto(e.target.checked)}
+        />
+      </label>
+      <div className="offline-summary">
+        <span role="status">{saved.length} of {SAMPLES.length} texts available offline</span>
+        {!auto && saved.length > 0 && (
+          <button type="button" className="button" onClick={() => removeOffline(saved)}>Remove all</button>
+        )}
+      </div>
+    </section>
+  );
 }
 
 export function Settings(props: Props) {
@@ -54,6 +93,8 @@ export function Settings(props: Props) {
           ]}
         />
       </section>
+
+      <OfflineSettings auto={props.autoDownload} onAuto={props.onAutoDownload} />
 
       <section className="settings-section">
         <h2>Translation popup</h2>
