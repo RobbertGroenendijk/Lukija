@@ -464,13 +464,21 @@ strong { font-weight: 700; }
 }
 .reader-body:focus-visible { outline-offset: 8px; border-radius: 4px; }
 .reader-body p { margin: 0 0 1.1em; }
-/* Stories open with a large first letter. */
+/* Stories open with a large first letter. Its top lines up with the capitals
+   of the first line and its foot stands on the second line. The size follows
+   from the line height (1.8) and the font's capital height (0.703):
+   (1.8 + 0.703) / 0.703 = 3.56. The box stays just under two lines high, so
+   the third line isn't pushed in. */
+.reader-body > p:first-child {
+  display: flow-root;
+}
+
 .reader-body > p:first-child::first-letter {
   float: left;
-  margin: 0.06em 0.03em 0 0;
-  font-size: 3.1em;
+  margin: 0.007em 0.06em 0 -0.04em;
+  font-size: 3.56em;
   font-weight: 700;
-  line-height: 0.95;
+  line-height: 1;
   color: var(--accent);
 }
 
