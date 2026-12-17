@@ -43,7 +43,6 @@ järven | of a lake | järvi | Genitive
 rannalta | on (from) the shore | ranta | Ablative: "ostaa jostakin" = to buy somewhere
 kaupungin | the city's | kaupunki | Genitive. Consonant change nk → ng
 melu | noise
-alkoi | began | alkaa | Past tense, 3rd person singular
 käydä | to go, to get |  | "käydä hermoille" = to get on one's nerves
 hermoille | on (our) nerves | hermo | Allative plural
 rohkea | brave, bold |  | Adjective
@@ -56,7 +55,6 @@ hyviä | good | hyvä | Partitive plural
 yhteyksiä | connections | yhteys | Partitive plural: transport or internet
 teen | I do | tehdä | Verb, 1st person singular
 etätöitä | remote work | etätyö | Partitive plural
-neljä | four |  | Number
 kylään | in the village | kylä | Illative, because something is brought there
 rakennettiin | was built | rakentaa | Passive, past tense. Consonant change nt → nn
 juuri | just, recently

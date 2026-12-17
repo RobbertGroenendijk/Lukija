@@ -56,7 +56,6 @@ valinnoilla | choices (have) | valinta | Adessive plural: "valinnoilla on merkit
 todellista | real | todellinen | Partitive
 merkitystä | significance | merkitys | Partitive
 yksin | alone, on their own |  | Adverb
-tuskin | hardly |  | Adverb
 valinnat | choices | valinta | Nominative plural. Consonant change nt → nn
 muokkaavat | shape | muokata | Verb, 3rd person plural
 normeja | norms | normi | Partitive plural
@@ -112,4 +111,3 @@ uskaltaa < uskaltavat | dare |  | Speech uses the singular verb with plural subj
 rohkeempia < rohkeampia | bolder | rohkea | In speech -ea- becomes a long -ee-
 ku < kun; kuin | when; as, than |  | Spoken form of both kun and kuin
 näyttää < näyttävät | show |  | "näyttää esimerkkiä" = to set an example
-oikeessa < oikeassa | right | oikea | In speech -ea- becomes a long -ee-

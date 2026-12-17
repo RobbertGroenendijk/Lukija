@@ -14,7 +14,6 @@ Ehkäpä juuri tuo väistämätön vajavaisuus tekee kääntämisestä taiteenla
 
 --- words ---
 kääntäjä | translator |  | From kääntää "to translate, to turn"
-elää | lives |  | Verb, 3rd person singular
 alituisessa | constant, perpetual | alituinen | Inessive, agrees with "välitilassa". Literary
 kahden | two | kaksi | Genitive of kaksi
 maailman | worlds | maailma | Genitive singular after "kahden"

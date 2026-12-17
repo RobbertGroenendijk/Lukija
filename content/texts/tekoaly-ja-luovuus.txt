@@ -55,7 +55,6 @@ teoksessaan | in their work | teos | Inessive + -an "their own"
 alttiiksi | at stake, exposed | altis | Translative: "panna alttiiksi" = to put at stake
 maineensa | their reputation | maine | Accusative + -nsa
 vakaumuksensa | their convictions | vakaumus | Accusative + -nsa
-joskus | sometimes |  | Adverb
 vapautensa | their freedom | vapaus | Accusative + -nsa
 kone | a machine
 hävetä | to feel shame |  | Basic infinitive

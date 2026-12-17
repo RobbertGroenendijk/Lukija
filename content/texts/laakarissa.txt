@@ -54,7 +54,6 @@ sen | it | se | Accusative of se
 nukkumaanmenoa | going to bed | nukkumaanmeno | Partitive after "ennen". nukkumaan "to sleep" + meno "going"
 yskää | a cough | yskä | Partitive (-ää)
 nuhaa | a runny nose, a cold | nuha | Partitive (-aa)
-vähän | a little |  | Adverb
 nenä | nose
 tukossa | blocked, stuffy |  | "nenä on tukossa" = my nose is blocked
 katsotaanpa | let's have a look | katsoa | Passive used as "let's…", + softening suffix -pa

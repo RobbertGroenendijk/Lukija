@@ -86,5 +86,4 @@ tuttaviani | my acquaintances | tuttava | Partitive plural + possessive -ni
 tiesivät | knew | tietää | Verb, past tense, 3rd person plural
 jotakin | something | jokin | Partitive of jokin
 minä | I |  | Personal pronoun (here for emphasis)
-olin | I was | olla | Past tense, 1st person singular
 oppimassa | learning | oppia | MA-infinitive, inessive: "olla oppimassa" = to be in the process of learning

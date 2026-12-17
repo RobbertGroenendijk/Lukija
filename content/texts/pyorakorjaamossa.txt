@@ -1,0 +1,88 @@
+title: Pyöräkorjaamossa
+subtitle: At the bicycle repair shop
+level: B1
+type: conversation
+topics: travel
+cover: pyorakorjaamossa
+
+--- text ---
+Asiakas: Päivää! Pyöräni jarrut eivät toimi kunnolla. Voisitteko katsoa niitä?
+Korjaaja: Totta kai. Takajarru on kulunut, ja ketjukin pitäisi vaihtaa.
+Asiakas: Paljonko se maksaisi?
+Korjaaja: Jarru ja ketju maksavat yhteensä noin seitsemänkymmentä euroa. Hinta sisältää työn.
+Asiakas: Se on enemmän kuin odotin, mutta ajan pyörällä töihin joka päivä.
+Korjaaja: Silloin turvallisuus on tärkeää. Voin samalla täyttää renkaat ilmaiseksi.
+Asiakas: Kiitos! Milloin pyörä on valmis?
+Korjaaja: Torstaina iltapäivällä. Lähetän teille viestin, kun voitte hakea sen.
+Asiakas: Sopii hyvin. Siihen asti kuljen bussilla.
+
+--- spoken ---
+Asiakas: Moi! Mun pyörän jarrut ei toimi kunnolla. Voisiks sä kattoo niitä?
+Korjaaja: Totta kai. Takajarru on kulunu, ja ketjukin pitäis vaihtaa.
+Asiakas: Paljonks se maksais?
+Korjaaja: Jarru ja ketju maksaa yhteensä noin seitkyt euroo. Hinta sisältää työn.
+Asiakas: Se on enemmän ku mä odotin, mut mä ajan pyörällä töihin joka päivä.
+Korjaaja: Sillon turvallisuus on tärkeetä. Mä voin samalla täyttää renkaat ilmaseks.
+Asiakas: Kiitti! Millon pyörä on valmis?
+Korjaaja: Torstaina iltapäivällä. Mä lähetän sulle viestin, kun sä voit hakee sen.
+Asiakas: Sopii hyvin. Siihen asti mä kuljen bussilla.
+
+--- words ---
+päivää | hello | päivä | Short for "Hyvää päivää" = Good day
+pyöräni | my bicycle's | pyörä | Genitive with -ni "my"
+jarrut | brakes | jarru | Nominative plural
+toimi | work | toimia | Negative form: "eivät toimi" = do not work
+voisitteko | could you | voida | Conditional, polite plural + question suffix -ko
+korjaaja | mechanic, repairer |  | From korjata "to repair"
+totta | true | tosi | "totta kai" = of course
+kai | probably |  | "totta kai" = of course
+takajarru | the rear brake |  | taka- "back" + jarru "brake"
+kulunut | worn | kulua | Past participle used as an adjective
+ketjukin | the chain, too | ketju | ketju + -kin "too"
+vaihtaa | to change, to replace |  | Basic infinitive
+paljonko | how much | paljon | paljon + question suffix -ko
+maksaisi | would cost | maksaa | Conditional, 3rd person singular
+jarru | the brake
+ketju | the chain
+maksavat | cost | maksaa | Verb, 3rd person plural
+yhteensä | in total |  | Adverb
+seitsemänkymmentä | seventy |  | seitsemän "seven" + kymmentä "tens"
+hinta | the price
+sisältää | includes |  | Verb, 3rd person singular
+työn | the work | työ | Accusative
+odotin | I expected | odottaa | Past tense, 1st person singular. Also "I waited"
+ajan | I ride | ajaa | Verb, 1st person singular. Also "I drive"
+pyörällä | by bicycle | pyörä | Adessive: the means of transport
+joka | every |  | Never changes its form in this meaning
+silloin | in that case, then |  | Adverb
+turvallisuus | safety |  | Noun from turvallinen "safe"
+tärkeää | important | tärkeä | Partitive
+täyttää | to fill |  | Basic infinitive. Here: to pump up
+renkaat | the tyres | rengas | Nominative plural. Consonant change ng → nk
+ilmaiseksi | for free | ilmainen | Translative used as an adverb
+pyörä | the bicycle
+torstaina | on Thursday | torstai | Essive: days of the week use -na
+lähetän | I'll send | lähettää | Verb, 1st person singular. Consonant change tt → t
+teille | (to) you | te | Allative, polite form
+viestin | a message | viesti | Accusative
+voitte | you can | voida | Verb, 2nd person plural, polite form
+hakea | to pick up, to fetch |  | Basic infinitive
+sopii | suits, is fine | sopia | Verb, 3rd person singular
+asti | until |  | "siihen asti" = until then
+kuljen | I'll travel | kulkea | Verb, 1st person singular. Consonant change lk → lj
+
+--- spoken words ---
+moi < päivää | hi; bye | moi | Informal greeting
+pyörän < pyöräni | bicycle's | pyörä | Genitive. Speech says "mun pyörän" without the ending -ni
+voisiks < voisitteko | could you | voida | Conditional with the spoken question ending -ks
+kulunu < kulunut | worn | kulua | The final -t is dropped in speech
+paljonks < paljonko | how much | paljon | Spoken question ending -ks
+maksais < maksaisi | would cost | maksaa | Conditional: the final -i is dropped in speech
+maksaa < maksavat | cost | maksaa | Speech uses the singular verb with a plural subject
+seitkyt < seitsemänkymmentä | seventy | seitsemänkymmentä | Numbers are much shorter in speech
+sillon < silloin | in that case, then | silloin | The i in -oi- is dropped in speech
+tärkeetä < tärkeää | important | tärkeä | Spoken partitive of tärkeä
+ilmaseks < ilmaiseksi | for free | ilmainen | The i in -ai- is dropped, and -ksi becomes -ks
+sulle < teille | to you | sinä | Allative. Speech often uses the informal "you" with customers
+voit < voitte | you can | voida | Verb, 2nd person singular
+hakee < hakea | to pick up, to fetch | hakea | In speech -ea becomes a long -ee

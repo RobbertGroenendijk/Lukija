@@ -30,15 +30,12 @@ Virkailija: Ei tarvii. Me toimitetaan se sun kotiin, kun sä oot täyttäny tän
 --- words ---
 virkailija | clerk, service agent
 voin | can I, I can | voida | Verb, 1st person singular
-auttaa | to help |  | Basic infinitive
-antti | Antti | Antti | A man's name
 matkalaukkuni | my suitcase | matkalaukku | matka "journey" + laukku "bag" + -ni "my"
 tullut | come | tulla | Past participle: "ei tullut" = did not come
 hihnalle | onto the baggage belt | hihna | Allative: "onto"
 odotin | I waited | odottaa | Past tense, 1st person singular. Consonant change tt → t
 tunnin | (for) an hour | tunti | Accusative for an amount of time
 ikävä | unpleasant, sad |  | "Ikävä kuulla" = Sorry to hear that
-kuulla | to hear |  | Basic infinitive
 millä | on which | mikä | Adessive
 lennolla | flight | lento | Adessive. Consonant change nt → nn
 tulitte | did you come | tulla | Past tense, polite "you"
@@ -51,13 +48,11 @@ laukku | bag
 keskikokoinen | medium-sized |  | keski "middle" + koko "size"
 tummansininen | dark blue |  | tumma "dark" + sininen "blue"
 kahvassa | on the handle | kahva | Inessive
-punainen | red |  | Adjective
 nauha | ribbon
 järjestelmän | the system | järjestelmä | Genitive: "järjestelmän mukaan" = according to the system
 jäi | stayed, was left | jäädä | Past tense, 3rd person singular
 frankfurtiin | in Frankfurt | Frankfurt | Illative: "jäädä johonkin" = to be left somewhere
 saapuu | will arrive | saapua | Verb, 3rd person singular
-todennäköisesti | probably | todennäköinen | Adverb (-sti)
 huh | phew |  | Expresses relief
 kadonnut | disappeared, lost | kadota | Past participle: "ei ole kadonnut" = has not been lost
 täytyykö | must (I), do I have to | täytyä | "täytyykö minun" = do I have to. The person is in the genitive

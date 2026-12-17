@@ -1,0 +1,106 @@
+title: Nostalgiasta
+subtitle: About nostalgia
+level: C2
+type: conversation
+topics: ideas
+cover: nostalgiasta
+
+--- text ---
+Vilma: Selasin eilen vanhoja valokuvia, ja minut valtasi kaiho aikaan, jota tuskin koskaan oli olemassakaan.
+Otto: Nostalgia onkin kelvoton historioitsija mutta taitava somistaja. Se siivoaa kuvista riidat, laskut ja hammassäryn.
+Vilma: Osuvasti sanottu. Onko se siis pelkkää itsepetosta?
+Otto: En menisi niin pitkälle. Kaipuu paljastaa vähintäänkin sen, mitä nykyisyydestä uupuu.
+Vilma: Eli en ikävöi niinkään yhdeksänkymmentälukua kuin kiireettömyyttä, jota silloin vielä pidin itsestäänselvyytenä.
+Otto: Juuri sitä tarkoitan. Vaaralliseksi nostalgia muuttuu vasta, kun siitä tehdään poliittinen ohjelma.
+Vilma: Silloin menneisyys lakkaa olemasta muisto ja muuttuu vaatimukseksi.
+Otto: Niinpä. Sitä paitsi parinkymmenen vuoden kuluttua kaipaamme todennäköisesti tätäkin keskustelua.
+
+--- spoken ---
+Vilma: Mä selasin eilen vanhoja valokuvia, ja mulle tuli ikävä aikaa, jota tuskin koskaan oli olemassakaan.
+Otto: Nostalgia onkin surkee historioitsija mut taitava somistaja. Se siivoo kuvista riidat, laskut ja hammassäryn.
+Vilma: Osuvasti sanottu. Onks se siis pelkkää itsepetosta?
+Otto: En mä menis niin pitkälle. Kaipuu paljastaa vähintäänkin sen, mitä nykyisyydestä puuttuu.
+Vilma: Eli mä en niinkään ikävöi ysäriä ku kiireettömyyttä, jota mä sillon vielä pidin itsestäänselvyytenä.
+Otto: Just sitä mä tarkotan. Vaaralliseks nostalgia muuttuu vasta, kun siitä tehdään poliittinen ohjelma.
+Vilma: Sillon menneisyys lakkaa olemasta muisto ja muuttuu vaatimukseks.
+Otto: Niinpä. Sitä paitsi parinkymmenen vuoden päästä me kaivataan todennäkösesti tätäkin keskustelua.
+
+--- words ---
+vilma | Vilma | Vilma | A woman's name
+selasin | I was looking through | selata | Past tense, 1st person singular
+vanhoja | old | vanha | Partitive plural
+valokuvia | photographs | valokuva | Partitive plural. valo "light" + kuva "picture"
+valtasi | came over, seized | vallata | Past tense, 3rd person singular. Literally "conquered"
+kaiho | a wistful longing |  | Poetic word
+aikaan | for a time | aika | Illative: what the longing is directed at
+koskaan | ever |  | With "tuskin": hardly ever
+olemassakaan | even in existence |  | "olla olemassa" = to exist. -kaan "even", used with a negative meaning
+otto | Otto | Otto | A man's name
+nostalgia | nostalgia
+kelvoton | a hopeless, useless |  | Adjective. From kelvata "to be good enough" + -ton "without"
+historioitsija | historian
+taitava | skilful |  | Adjective
+somistaja | decorator, window dresser
+siivoaa | cleans away | siivota | Verb, 3rd person singular
+kuvista | from the pictures | kuva | Elative plural
+laskut | bills | lasku | Nominative plural
+hammassäryn | toothache | hammassärky | Accusative. hammas "tooth" + särky "ache"
+osuvasti | aptly | osuva | Adverb (-sti). From osua "to hit the mark"
+sanottu | said | sanoa | Passive past participle: "osuvasti sanottu" = well put
+onko | is | olla | on + question suffix -ko
+pelkkää | mere, pure | pelkkä | Partitive
+itsepetosta | self-deception | itsepetos | Partitive. itse "self" + petos "deceit"
+en | I would not; I do not | ei | Negative verb, 1st person singular
+menisi | go | mennä | Conditional: "en menisi" = I would not go
+niin | so |  | "niin pitkälle" = so far
+pitkälle | far |  | Adverb
+kaipuu | longing |  | Noun from kaivata "to long for"
+paljastaa | reveals |  | Verb, 3rd person singular
+vähintäänkin | at the very least |  | vähintään + -kin, which adds emphasis
+sen | that | se | Accusative: "sen, mitä" = that which
+nykyisyydestä | from the present | nykyisyys | Elative
+uupuu | is missing | uupua | Verb, 3rd person singular. More literary than "puuttuu"
+eli | in other words |  | Conjunction
+ikävöi | miss, long for | ikävöidä | Negative form: "en ikävöi" = I do not miss
+niinkään | so much |  | "ei niinkään X kuin Y" = not so much X as Y
+yhdeksänkymmentälukua | the nineties | yhdeksänkymmentäluku | Partitive. luku "number"
+kiireettömyyttä | the absence of hurry | kiireettömyys | Partitive. kiire "hurry" + -ton "without"
+silloin | then, at that time |  | Adverb
+pidin | I took, I regarded | pitää | Past tense. "pitää jonakin" = to regard as. Consonant change t → d
+itsestäänselvyytenä | for granted | itsestäänselvyys | Essive: "as something self-evident"
+juuri | exactly |  | Adverb
+tarkoitan | I mean | tarkoittaa | Verb, 1st person singular. Consonant change tt → t
+vaaralliseksi | dangerous | vaarallinen | Translative: what something turns into
+muuttuu | becomes, changes | muuttua | Verb, 3rd person singular
+tehdään | is made | tehdä | Passive, present tense
+poliittinen | a political |  | Adjective
+ohjelma | programme
+menneisyys | the past
+lakkaa | ceases | lakata | Verb, 3rd person singular
+olemasta | being | olla | -masta form, used after "lakata" (to cease)
+muisto | a memory
+vaatimukseksi | into a demand | vaatimus | Translative. From vaatia "to demand"
+paitsi | besides |  | "sitä paitsi" = besides, moreover
+parinkymmenen | about twenty | parikymmentä | Genitive
+kuluttua | after, in |  | Postposition after a genitive: "in twenty years' time"
+kaipaamme | we will long for | kaivata | Verb, 1st person plural. Consonant change v → p
+tätäkin | this, too | tämä | Partitive + -kin "too"
+keskustelua | conversation | keskustelu | Partitive
+
+--- spoken words ---
+mulle < minut | (to) me | minä | Allative: "mulle tuli ikävä" = I started to miss
+tuli < valtasi | came | tulla | Past tense, 3rd person singular
+ikävä < kaiho | longing |  | "ikävä" + partitive = missing something
+aikaa < aikaan | a time | aika | Partitive, after "ikävä"
+surkee < kelvoton | hopeless, lousy | surkea | In speech -ea becomes a long -ee
+siivoo < siivoaa | cleans away | siivota | In speech -oaa becomes a long -oo
+menis < menisi | go | mennä | Conditional: the final -i is dropped in speech
+puuttuu < uupuu | is missing | puuttua | Verb, 3rd person singular
+ysäriä < yhdeksänkymmentälukua | the nineties | ysäri | Partitive. Slang, from ysi "nine"
+sillon < silloin | then, at that time | silloin | The i in -oi- is dropped in speech
+tarkotan < tarkoitan | I mean | tarkoittaa | The i in -oi- is dropped in speech
+vaaralliseks < vaaralliseksi | dangerous | vaarallinen | The ending -ksi becomes -ks in speech
+vaatimukseks < vaatimukseksi | into a demand | vaatimus | The ending -ksi becomes -ks in speech
+päästä < kuluttua | from now, after |  | Postposition: "vuoden päästä" = in a year's time
+kaivataan < kaipaamme | (we) long for | kaivata | Passive form used with "me"
+todennäkösesti < todennäköisesti | probably | todennäköinen | The i in -öi- is dropped in speech

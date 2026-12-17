@@ -485,6 +485,291 @@ const ART: Record<string, Art> = {
       </>
     ),
   },
+  'minun-paivani': {
+    wall: '#ffd98a',
+    floor: '#f5b95b',
+    object: (
+      <>
+        <path d="m36 88-8 10M84 88l8 10" stroke={INK} strokeWidth="6" strokeLinecap="round" />
+        <path d="M30 38a13 13 0 0 1 20-13M90 38a13 13 0 0 0-20-13" stroke="#e4572e" strokeWidth="9" strokeLinecap="round" fill="none" />
+        <circle cx="60" cy="62" r="33" fill="#e4572e" /><circle cx="60" cy="62" r="25" fill="#fff" />
+        <path d="M60 62V46M60 62l-11 7" stroke={INK} strokeWidth="4.5" strokeLinecap="round" />
+        <circle cx="60" cy="62" r="3" fill={INK} />
+      </>
+    ),
+  },
+  'koira-puistossa': {
+    wall: '#a9dff2',
+    floor: '#7cc47f',
+    object: (
+      <>
+        <path d="M18 84V58" stroke="#7a4a2b" strokeWidth="6" /><circle cx="18" cy="44" r="18" fill="#3f9a63" />
+        <path d="M46 62h36v30h-8V78H54v14h-8Z" fill="#23262e" /><path d="M82 66c9-1 11-8 10-14" stroke="#23262e" strokeWidth="5" strokeLinecap="round" fill="none" />
+        <path d="M30 42h24v24H40c-8 0-13-4-13-10Z" fill="#23262e" /><path d="M48 40h10v20c-6 1-10-3-10-8Z" fill="#454a57" />
+        <circle cx="40" cy="50" r="2.5" fill="#fff" /><circle cx="28" cy="55" r="3" fill="#6b7080" />
+        <path d="M46 66h10" stroke="#e8344e" strokeWidth="5" /><circle cx="98" cy="92" r="8" fill="#e8344e" />
+      </>
+    ),
+  },
+  'kylassa': {
+    wall: '#ffc2cf',
+    floor: '#e98aa0',
+    object: (
+      <>
+        <ellipse cx="60" cy="92" rx="44" ry="7" fill="#fff" />
+        <path d="M22 86c0-18 14-28 24-28s22 10 22 28Z" fill="#c9823f" /><path d="M34 76c2-8 18-10 22 0-4 6-12 4-12-1" stroke="#8a5220" strokeWidth="4" strokeLinecap="round" fill="none" />
+        <g fill="#fff"><circle cx="37" cy="67" r="1.8" /><circle cx="47" cy="63" r="1.8" /><circle cx="57" cy="68" r="1.8" /></g>
+        <path d="M70 58h24v18a12 12 0 0 1-12 12 12 12 0 0 1-12-12Z" fill={INK} /><path d="M94 63h4a6 6 0 0 1 0 12h-5" stroke={INK} strokeWidth="4" fill="none" />
+        <path d="M78 50c-4-5 4-8 0-14M88 50c-4-5 4-8 0-14" stroke="#fff" strokeWidth="3" strokeLinecap="round" fill="none" />
+      </>
+    ),
+  },
+  'kirjastossa': {
+    wall: '#b9d8c2',
+    floor: '#8a5a3b',
+    object: (
+      <>
+        <path d="M18 20h84v70H18Z" fill="#a8713f" /><path d="M24 26h72v24H24ZM24 58h72v26H24Z" fill="#6f4526" />
+        <path d="M28 30h8v20h-8ZM60 32h9v18h-9Z" fill="#e8344e" /><path d="M38 34h7v16h-7ZM78 29h8v21h-8Z" fill="#ffd25e" /><path d="M47 29h10v21H47Z" fill="#8fd3f0" />
+        <path d="M30 62h9v22h-9ZM74 66h8v18h-8Z" fill="#5fb98a" /><path d="M41 65h7v19h-7Z" fill="#fff" /><path d="m54 84 7-21 8 3-7 18Z" fill="#f58f5b" /><path d="M84 62h8v22h-8Z" fill="#b69df5" />
+      </>
+    ),
+  },
+  'sadepaiva': {
+    wall: '#9fb4cf',
+    floor: '#c79a6b',
+    object: (
+      <>
+        <path d="M28 16h64v66H28Z" fill="#fff" /><path d="M34 22h24v54H34ZM62 22h24v54H62Z" fill="#6d87ab" />
+        <path d="m42 30-3 9M52 42l-3 9M42 56l-3 9M72 28l-3 9M81 42l-3 9M72 56l-3 9" stroke="#dbe7f7" strokeWidth="3" strokeLinecap="round" />
+        <path d="M22 82h76v6H22Z" fill="#f2e3cf" />
+        <path d="M44 94h12c-3 6 9 6 6 0h12v10c6-3 6 8 0 6v8H44Z" fill="#e8344e" />
+      </>
+    ),
+  },
+  'ensimmainen-tyopaiva': {
+    wall: '#b7e0d2',
+    floor: '#5aa88c',
+    object: (
+      <>
+        <path d="M50 14h20v20H50Z" fill="#3c6fd1" /><path d="m40 14 12 30M80 14 68 44" stroke="#3c6fd1" strokeWidth="6" />
+        <rect x="30" y="40" width="60" height="50" rx="7" fill="#fff" /><path d="M54 44h12" stroke="#9fb0cc" strokeWidth="4" strokeLinecap="round" />
+        <circle cx="46" cy="63" r="7" fill="#f3b58a" /><path d="M35 82a11 11 0 0 1 22 0Z" fill={INK} />
+        <path d="M64 61h18M64 70h18M64 79h11" stroke="#b9c6e6" strokeWidth="4" strokeLinecap="round" />
+      </>
+    ),
+  },
+  'apteekissa': {
+    wall: '#c5ecd9',
+    floor: '#6cc3a0',
+    object: (
+      <>
+        <path d="M34 34h34v10H34Z" fill="#fff" /><path d="M30 46h42v42a6 6 0 0 1-6 6H36a6 6 0 0 1-6-6Z" fill="#8a4b2f" /><path d="M30 56h42v26H30Z" fill="#fff" />
+        <path d="M51 60v18M42 69h18" stroke="#1f9d63" strokeWidth="7" />
+        <path d="M80 88 92 70" stroke="#e8344e" strokeWidth="13" strokeLinecap="round" /><path d="m86 79 6-9" stroke="#fff" strokeWidth="13" strokeLinecap="round" />
+        <circle cx="84" cy="102" r="6" fill="#ffd25e" /><circle cx="100" cy="98" r="6" fill="#ffd25e" />
+      </>
+    ),
+  },
+  'elokuviin': {
+    wall: '#7f74c9',
+    floor: '#57499f',
+    object: (
+      <>
+        <g fill="#fff3c4"><circle cx="44" cy="38" r="9" /><circle cx="57" cy="31" r="10" /><circle cx="70" cy="36" r="10" /><circle cx="80" cy="43" r="7" /><circle cx="50" cy="44" r="8" /><circle cx="64" cy="44" r="9" /></g>
+        <path d="M36 46h50l-7 50H43Z" fill="#fff" /><path d="M36 46h10l4 50h-7ZM56 46h10l-1 50h-8ZM76 46h10l-7 50h-7Z" fill="#e8344e" />
+        <path d="m84 80 22-8 5 13-22 8Z" fill="#ffd25e" /><path d="m91 80 4 10" stroke="#b98412" strokeWidth="2" strokeDasharray="2 2" />
+      </>
+    ),
+  },
+  'avantouinti': {
+    wall: '#bfe3f5',
+    floor: '#eef7fc',
+    object: (
+      <>
+        <path d="M12 84h96" stroke="#d3e8f3" strokeWidth="4" /><ellipse cx="66" cy="99" rx="36" ry="11" fill="#1f5f94" /><ellipse cx="66" cy="101" rx="30" ry="7" fill="#2f7db8" />
+        <circle cx="66" cy="78" r="12" fill="#f3b58a" /><path d="M53 76a13 13 0 0 1 26 0Z" fill="#e8344e" /><path d="M53 76h26" stroke="#fff" strokeWidth="5" strokeLinecap="round" /><circle cx="66" cy="60" r="5" fill="#fff" />
+        <path d="M50 102c3-10 29-10 32 0Z" fill="#f3b58a" /><path d="M61 83c3 3 7 3 10 0" stroke="#8a4b2f" strokeWidth="2.5" strokeLinecap="round" fill="none" />
+        <path d="M20 98V52M32 94V50M20 64l12-2M20 78l12-2" stroke="#8a5f38" strokeWidth="4" strokeLinecap="round" />
+        <g fill="#fff"><circle cx="92" cy="30" r="3" /><circle cx="46" cy="26" r="3" /><circle cx="100" cy="54" r="3" /><circle cx="66" cy="38" r="2.5" /></g>
+      </>
+    ),
+  },
+  'isoaidin-resepti': {
+    wall: '#f6cfe0',
+    floor: '#d98cab',
+    object: (
+      <>
+        <ellipse cx="60" cy="92" rx="46" ry="7" fill="#fff" /><path d="M20 66h80l-10 24H30Z" fill="#b9c6e6" />
+        <path d="M16 64c4-22 84-22 88 0 0 6-88 6-88 0Z" fill="#d99648" /><ellipse cx="60" cy="59" rx="35" ry="9" fill="#3d3a8c" />
+        <path d="m36 54 10 12M52 51l12 17M70 51l10 14M84 53 68 67M66 51 48 67M48 52 34 63" stroke="#e8ad63" strokeWidth="4" strokeLinecap="round" />
+        <path d="M60 40c-5-5 5-9 0-16" stroke="#fff" strokeWidth="3.5" strokeLinecap="round" fill="none" />
+      </>
+    ),
+  },
+  'kuntosalilla': {
+    wall: '#ffcf9e',
+    floor: '#e38b4f',
+    object: (
+      <>
+        <path d="M26 62h68" stroke="#8892a8" strokeWidth="7" /><path d="M14 62h92" stroke="#8892a8" strokeWidth="5" strokeLinecap="round" />
+        <rect x="28" y="34" width="13" height="56" rx="5" fill={INK} /><rect x="79" y="34" width="13" height="56" rx="5" fill={INK} />
+        <rect x="18" y="44" width="10" height="36" rx="4" fill="#e8344e" /><rect x="92" y="44" width="10" height="36" rx="4" fill="#e8344e" />
+      </>
+    ),
+  },
+  'pyorakorjaamossa': {
+    wall: '#a8d8d0',
+    floor: '#5f8f95',
+    object: (
+      <>
+        <g fill="none" stroke={INK} strokeWidth="5"><circle cx="34" cy="76" r="19" /><circle cx="88" cy="76" r="19" /></g>
+        <path d="M34 76 48 48h30L58 76ZM58 76 46 44M88 76 76 42" stroke="#e8344e" strokeWidth="5" strokeLinejoin="round" strokeLinecap="round" fill="none" />
+        <path d="M38 42h16M76 42l-4-8h12" stroke={INK} strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" fill="none" /><circle cx="58" cy="76" r="5" fill="#ffd25e" />
+      </>
+    ),
+  },
+  'yovuoro': {
+    wall: '#2b3a6b',
+    floor: '#1c2850',
+    object: (
+      <>
+        <path d="M88 14a15 15 0 1 0 14 22 13 13 0 0 1-14-22Z" fill="#ffe7a3" /><g fill="#fff"><circle cx="20" cy="24" r="2" /><circle cx="60" cy="14" r="2" /><circle cx="108" cy="56" r="2" /></g>
+        <path d="M22 40h54v50H22Z" fill="#dfe6f7" /><path d="M76 56h24v34H76Z" fill="#b9c6e6" />
+        <path d="M49 44v14M42 51h14" stroke="#e8344e" strokeWidth="5" /><path d="M29 64h9v9h-9ZM60 64h9v9h-9ZM84 63h9v8h-9Z" fill="#ffd25e" /><path d="M29 77h9v8h-9ZM84 76h9v8h-9ZM60 77h9v8h-9Z" fill="#7a8bb8" /><path d="M43 72h13v18H43Z" fill={INK} />
+      </>
+    ),
+  },
+  'kirpputoriloyto': {
+    wall: '#e9d3b0',
+    floor: '#b98f5f',
+    object: (
+      <>
+        <path d="M60 26V18a5 5 0 1 1 6-5" stroke="#6b7080" strokeWidth="3.5" strokeLinecap="round" fill="none" />
+        <path d="m44 28 16-4 16 4 22 14-8 18-9-5v40H39V55l-9 5-8-18Z" fill="#4e7a5f" /><path d="m50 27 10 16 10-16-10-3Z" fill="#f2e3cf" /><path d="M60 43v52" stroke="#35573f" strokeWidth="3" />
+        <g fill="#ffd25e"><circle cx="54" cy="56" r="2.5" /><circle cx="54" cy="70" r="2.5" /></g>
+        <path d="M64 66h26v18H64Z" fill="#fff" /><path d="m64 66 13 10 13-10" stroke="#e8344e" strokeWidth="2.5" fill="none" />
+      </>
+    ),
+  },
+  'kierratyksesta': {
+    wall: '#cfe8a9',
+    floor: '#8dbb5c',
+    object: (
+      <>
+        <path d="M14 46h28v44H14Z" fill="#3c6fd1" /><path d="M46 46h28v44H46Z" fill="#ffd25e" /><path d="M78 46h28v44H78Z" fill="#3f9a63" />
+        <path d="M11 38h34v9H11ZM43 38h34v9H43ZM75 38h34v9H75Z" fill={INK} />
+        <g fill="#fff"><path d="M22 58h12v18H22Z" /><path d="M57 56h6v5l3 4v12H54V65l3-4Z" /><path d="M85 58h14l-2 18h-10Z" /></g>
+        <path d="M54 34c0-10 12-10 12 0" stroke="#8fd3f0" strokeWidth="6" fill="none" />
+      </>
+    ),
+  },
+  'koiranpentu': {
+    wall: '#ffdca8',
+    floor: '#d9a05f',
+    object: (
+      <>
+        <path d="M42 70h36v24H42Z" fill="#c98a4b" /><path d="M34 26c-14 2-16 30-6 36l12-8ZM86 26c14 2 16 30 6 36l-12-8Z" fill="#7a4a2b" />
+        <path d="M34 42a26 24 0 0 1 52 0v12a26 22 0 0 1-52 0Z" fill="#e3ab6b" /><ellipse cx="60" cy="62" rx="14" ry="11" fill="#fff3e0" />
+        <circle cx="48" cy="46" r="4" fill={INK} /><circle cx="72" cy="46" r="4" fill={INK} /><ellipse cx="60" cy="56" rx="5" ry="3.5" fill={INK} /><path d="M56 66h8v6a4 4 0 0 1-8 0Z" fill="#f0708a" />
+        <path d="M42 80h36" stroke="#e8344e" strokeWidth="6" /><circle cx="60" cy="86" r="5" fill="#ffd25e" />
+      </>
+    ),
+  },
+  'viimeinen-lossi': {
+    wall: '#f9c9a0',
+    floor: '#4f8fb5',
+    object: (
+      <>
+        <circle cx="88" cy="40" r="13" fill="#ffe7a3" /><path d="M-600 62H720" stroke="#6b7080" strokeWidth="2" />
+        <path d="M12 82h96l-10 16H22Z" fill="#ffb02e" /><path d="M12 82h96" stroke={INK} strokeWidth="4" /><path d="M66 48h18v32H66Z" fill="#fff" /><path d="M69 52h12v9H69Z" fill="#8fd3f0" />
+        <path d="M24 78v-8l6-8h16l6 8h6v8Z" fill="#e8344e" /><path d="M32 65h12l3 5H29Z" fill="#dff1fa" /><circle cx="32" cy="79" r="4" fill={INK} /><circle cx="50" cy="79" r="4" fill={INK} />
+        <path d="M34 108h24M70 106h26" stroke="#fff" strokeWidth="3" strokeLinecap="round" opacity=".6" />
+      </>
+    ),
+  },
+  'kylakauppa': {
+    wall: '#bfe0ee',
+    floor: '#9dbb72',
+    object: (
+      <>
+        <path d="M20 44h80v46H20Z" fill="#fff3dc" /><path d="M16 26h88v8H16Z" fill={INK} />
+        <path d="M16 34h88l4 16H12Z" fill="#fff" /><path d="M16 34h13l-2 16H12ZM42 34h12v16H41ZM66 34h12l1 16H66ZM91 34h13l4 16H93Z" fill="#e8344e" />
+        <path d="M28 58h30v20H28Z" fill="#8fd3f0" /><path d="M70 58h18v32H70Z" fill="#8a5a3b" /><circle cx="84" cy="75" r="2" fill="#ffd25e" />
+        <g fill="#ff9c3d"><circle cx="35" cy="73" r="4" /><circle cx="43" cy="73" r="4" /><circle cx="51" cy="73" r="4" /></g><path d="M28 78h30" stroke="#8a5a3b" strokeWidth="4" />
+      </>
+    ),
+  },
+  'uutisista': {
+    wall: '#c9d3e6',
+    floor: '#8e9dbd',
+    object: (
+      <>
+        <path d="M30 24h62v66a6 6 0 0 1-6 6H24a8 8 0 0 0 6-8Z" fill="#fff" /><path d="M18 40h12v48a6 6 0 0 1-12 0Z" fill="#dfe6f2" />
+        <path d="M38 34h46" stroke={INK} strokeWidth="7" /><path d="M38 46h20v18H38Z" fill="#f58f5b" />
+        <path d="M64 48h20M64 55h20M64 62h20M38 73h46M38 80h46M38 87h30" stroke="#b9c6e6" strokeWidth="3.5" />
+      </>
+    ),
+  },
+  'unettomuudesta': {
+    wall: '#3e3f73',
+    floor: '#2a2b55',
+    object: (
+      <>
+        <path d="M94 16a13 13 0 1 0 12 19 11 11 0 0 1-12-19Z" fill="#ffe7a3" />
+        <path d="M14 48v48M106 66v30" stroke="#8a5f38" strokeWidth="6" strokeLinecap="round" /><path d="M14 76h92v12H14Z" fill="#b98a5d" />
+        <rect x="19" y="62" width="30" height="14" rx="6" fill="#fff" /><circle cx="40" cy="60" r="11" fill="#f3b58a" />
+        <circle cx="36" cy="58" r="3.2" fill="#fff" /><circle cx="45" cy="58" r="3.2" fill="#fff" /><circle cx="36" cy="58" r="1.5" fill={INK} /><circle cx="45" cy="58" r="1.5" fill={INK} />
+        <path d="M48 78c0-14 8-16 20-16h22c10 0 14 6 14 16Z" fill="#7f9cf0" /><path d="M56 34h9l-9 10h9M72 24h6l-6 7h6" stroke="#b9c6e6" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" fill="none" opacity=".6" />
+      </>
+    ),
+  },
+  'kaantajan-varjo': {
+    wall: '#d9c7ee',
+    floor: '#a88bcb',
+    object: (
+      <>
+        <path d="M58 34v54c-8-6-24-7-38-4V31c14-3 30-2 38 3Z" fill="#fff" /><path d="M62 34v54c8-6 24-7 38-4V31c-14-3-30-2-38 3Z" fill={INK} />
+        <path d="M28 44c8-1 16 0 22 2M28 54c8-1 16 0 22 2M28 64c8-1 16 0 22 2" stroke="#b9c6e6" strokeWidth="3.5" strokeLinecap="round" fill="none" />
+        <path d="M92 44c-8-1-16 0-22 2M92 54c-8-1-16 0-22 2M92 64c-8-1-16 0-22 2" stroke="#ffd25e" strokeWidth="3.5" strokeLinecap="round" fill="none" />
+        <path d="M46 18c8-7 20-7 28 0m0 0v-8m0 8h-8" stroke="#6b4c96" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+      </>
+    ),
+  },
+  'museovahti': {
+    wall: '#e8dcc8',
+    floor: '#a67c52',
+    object: (
+      <>
+        <path d="M34 14h66v48H34Z" fill="#c9962f" /><path d="M40 20h54v36H40Z" fill="#2f5d9e" /><path d="M40 44c14-8 22 6 34-2 8-5 14-2 20 0v14H40Z" fill="#1c3a6b" /><circle cx="80" cy="31" r="6" fill="#ffd25e" />
+        <circle cx="24" cy="52" r="8" fill="#f3b58a" /><path d="M14 50c0-12 20-12 20 0Z" fill={INK} /><path d="M12 96V72a12 10 0 0 1 24 0v24Z" fill={INK} /><circle cx="24" cy="74" r="2" fill="#ffd25e" />
+        <path d="M54 92V74M90 92V74" stroke="#c9962f" strokeWidth="5" strokeLinecap="round" /><path d="M54 76c8 10 28 10 36 0" stroke="#e8344e" strokeWidth="4" fill="none" />
+      </>
+    ),
+  },
+  'nostalgiasta': {
+    wall: '#f2c48d',
+    floor: '#c98a56',
+    object: (
+      <>
+        <rect x="18" y="36" width="84" height="54" rx="7" fill="#7a4a3a" /><rect x="26" y="43" width="68" height="27" rx="4" fill="#fff3dc" />
+        <path d="M30 49h60" stroke="#e8344e" strokeWidth="4" /><rect x="38" y="53" width="44" height="14" rx="7" fill={INK} />
+        <g fill="#fff"><circle cx="46" cy="60" r="4.5" /><circle cx="74" cy="60" r="4.5" /></g><path d="m36 90 5-13h38l5 13Z" fill="#5a3327" />
+        <path d="M78 32V16l14-4v15" stroke={INK} strokeWidth="3.5" strokeLinejoin="round" fill="none" /><circle cx="74" cy="32" r="4.5" fill={INK} /><circle cx="88" cy="28" r="4.5" fill={INK} />
+      </>
+    ),
+  },
+  'muistomerkki': {
+    wall: '#b5cfe3',
+    floor: '#8fae84',
+    object: (
+      <>
+        <path d="M34 88h52v10H34ZM40 60h40v28H40Z" fill="#c4c9d4" /><path d="M36 54h48v7H36Z" fill="#dfe3ea" /><path d="M48 68h24v12H48Z" fill="#8a92a5" />
+        <path d="M48 54c-1-14 3-22 12-22s13 8 12 22Z" fill="#5d7d74" /><circle cx="60" cy="22" r="8" fill="#5d7d74" /><path d="M50 17h20M54 16v-7h12v7" stroke="#48645c" strokeWidth="4" fill="#48645c" /><path d="M70 40l10 6" stroke="#5d7d74" strokeWidth="6" strokeLinecap="round" />
+        <path d="M100 52c0-6 8-6 8 0 4 0 4 6 0 6H92c0-4 4-6 8-6Z" fill="#fff" />
+      </>
+    ),
+  },
 };
 
 /** Illustrations for texts that don't choose one, by their first topic. */

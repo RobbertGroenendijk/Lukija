@@ -18,7 +18,6 @@ kotiin | home (to home) | koti | Illative (-iin): movement into. "tulla kotiin" 
 myöhään | late |  | Adverb
 hän | she, he |  | Personal pronoun: Finnish uses the same word for "she" and "he"
 oli | was | olla | Verb "to be", past tense, 3rd person singular
-väsynyt | tired |  | Adjective
 nukkua | to sleep |  | Basic (A-)infinitive
 oven | of the door | ovi | Genitive (-n), used with "edessä"
 edessä | in front of |  | Postposition after a genitive: "oven edessä" = in front of the door
@@ -46,6 +45,5 @@ avain | key
 töissä | at work | työ | Inessive plural (-issä): "olla töissä" = to be at work
 pöydällä | on the desk / table | pöytä | Adessive (-llä): "on". Consonant change t → d
 tietokoneen | of the computer | tietokone | Genitive, used with "vieressä". tieto "information" + kone "machine"
-vieressä | next to |  | Postposition after a genitive
 lähti | left, set off | lähteä | Verb, past tense, 3rd person singular
 bussipysäkille | to the bus stop | bussipysäkki | Allative (-lle): "to". bussi "bus" + pysäkki "stop"

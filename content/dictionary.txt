@@ -7,22 +7,35 @@ aamulla | in the morning | aamu | Adessive, used for time
 aika | time |  | "On aika tehdä jotakin" = It is time to do something
 aikana | during | aika | Postposition after a genitive
 aina | always |  | Adverb
+ainakin | at least |  | Adverb
+aino | Aino | Aino | A woman's name
+alkaa | begins |  | Verb, 3rd person singular
+alkoi | began | alkaa | Past tense, 3rd person singular
 aluksi | at first |  | Adverb
+antti | Antti | Antti | A man's name
+asiakas | customer
 astetta | degrees | aste | Partitive singular after a number
+asukkaat | the residents | asukas | Nominative plural. From asua "to live"
 asun | I live | asua | Verb, 1st person singular
 aurinko | the sun
+auttaa | to help |  | Basic infinitive
+bussilla | by bus | bussi | Adessive: the means of transport
 edellyttää | requires |  | Verb, 3rd person singular
+edessä | in front of |  | Postposition after a genitive
 ehdotan | I suggest | ehdottaa | Verb, 1st person singular
 ehkä | maybe |  | Adverb
 ei | not, does not; no |  | Negative verb, 3rd person singular
 eikä | and not, nor | ei | ei + -kä: "and … not"
+eikö | isn't | ei | ei + question suffix -kö
 eilen | yesterday |  | Adverb
 eivät | (they) do not | ei | Negative verb, 3rd person plural
 elina | Elina | Elina | A woman's name
+elää | lives |  | Verb, 3rd person singular
 emme | we do not | ei | Negative verb, 1st person plural
 en | I do not | ei | Negative verb, 1st person singular
 enemmän | more |  | Comparative of paljon
 ennen | before |  | Preposition, followed by partitive
+ensi | next |  | Never changes its form
 ensin | first |  | Adverb
 entä | what about, and |  | Introduces a question
 enää | any more |  | Used with a negation: "ei enää" = no longer
@@ -31,12 +44,15 @@ ettei | that … not | että + ei | Contraction of "että ei"
 että | that |  | Conjunction
 euroa | euros | euro | Partitive singular after a number
 halusi | wanted | haluta | Verb, past tense, 3rd person singular
+halusin | I wanted | haluta | Past tense, 1st person singular
 he | they |  | Pronoun, used for people
 hei | hi |  | Greeting
 heti | immediately |  | Adverb
 hetkellä | moment | hetki | Adessive, used for time
 hitaasti | slowly | hidas | Adverb (-sti), from hidas "slow"
+hoidat | you take care of | hoitaa | Verb, 2nd person singular. Consonant change t → d
 huokaisi | sighed | huokaista | Verb, past tense, 3rd person singular
+huolellisesti | carefully | huolellinen | Adverb (-sti)
 huomasi | noticed | huomata | Past tense, 3rd person singular
 huomenna | tomorrow |  | Adverb
 hyvin | well; very |  | Adverb
@@ -46,13 +62,18 @@ hän | he, she |  | The same word for both "he" and "she"
 hänen | his, her | hän | Genitive
 illalla | in the evening | ilta | Adessive, used for time
 ilman | without |  | Preposition with the partitive
+iloinen | happy |  | Adjective
+iltapäivällä | in the afternoon | iltapäivä | Adessive, used for time
+innostus | enthusiasm
 istui | sat | istua | Verb, past tense, 3rd person singular
+istun | I sit | istua | Verb, 1st person singular
 isä | father, dad
 itse | (one)self; itself |  | Pronoun or emphasis
 ja | and |  | Conjunction
 jatkuvasti | constantly | jatkuva | Adverb (-sti)
 jo | already |  | Adverb
 johon | into which, where | joka | Relative pronoun, illative
+joita | which | joka | Relative pronoun, partitive plural
 joka | who, which; every |  | Relative pronoun, or "every" before a noun
 jokainen | every, each
 jokin | something |  | Indefinite pronoun
@@ -60,98 +81,151 @@ joku | someone |  | Indefinite pronoun
 joo | yeah |  | Everyday word for "yes"
 jopa | even |  | Adverb
 jos | if |  | Conjunction
+joskus | sometimes |  | Adverb
 jossa | where, in which | joka | Relative pronoun, inessive
 jota | which | joka | Relative pronoun, partitive
 jotain | something | jokin | Partitive
 joten | so, therefore |  | Conjunction
 jotka | who, which | joka | Relative pronoun, plural
+juon | I drink | juoda | Verb, 1st person singular
+jutella | to chat |  | Basic infinitive
 jälkeen | after |  | Postposition after a genitive
+kahvia | coffee | kahvi | Partitive: some coffee
 kaikki | all, everything
 kaksi | two |  | Number
 kaksikymmentä | twenty |  | kaksi "two" + kymmentä "tens"
 kanssa | with |  | Postposition after a genitive
+katsoa | to look at |  | Basic infinitive
 katsoi | looked at | katsoa | Verb, past tense, 3rd person singular
 katto | the roof
+kauan | (for) a long time |  | "Kuinka kauan?" = How long?
+kaunis | beautiful |  | Adjective
+kaupunki | the city
 kello | clock; o'clock
+kertaa | times | kerta | Partitive singular after a number
 kiitos | thank you; please
+kipeä | sore |  | Adjective. Also "ill"
 kissa | cat
+koira | dog
+koko | the whole |  | Never changes its form
 kolme | three |  | Number
 koska | because |  | Conjunction
 koskaan | ever; never (with a negation) |  | Adverb
+kotiin | (to) home | koti | Illative: movement to
+kotona | at home | koti | Essive, a fixed form: "at home"
 kuin | than, as |  | Used in comparisons
 kuinka | how |  | Question word
 kuitenkaan | however, though |  | Form of "kuitenkin" used with a negation
 kuitenkin | however |  | Adverb
+kuka | who |  | Question word
 kukaan | anyone |  | Used with a negation: "kukaan ei" = nobody
 kun | when |  | Conjunction
 kunhan | as long as, once |  | Conjunction
+kunnolla | properly |  | Adverb
+kustannukset | the costs | kustannus | Nominative plural
+kuulla | to hear |  | Basic infinitive
 kuulostaa | sounds |  | Verb, 3rd person singular
 kyllä | yes
+kymmenen | ten |  | Number
 kyse | question, matter |  | "kyse on jostakin" = it is a matter of something
+leipää | bread | leipä | Partitive: some bread
 liisa | Liisa | Liisa | A woman's name
 lopulta | in the end, finally |  | Adverb
+luki | read | lukea | Past tense, 3rd person singular
 lunta | snow | lumi | Partitive (-ta)
 lähes | nearly |  | Adverb
 löysi | found | löytää | Verb, past tense, 3rd person singular. Consonant change t → d disappears: löytää → löysi
 maitoa | milk | maito | Partitive: some milk
+maksaa | costs |  | "Mitä se maksaa?" = How much is it?
 mari | Mari | Mari | A woman's name
 me | we |  | Personal pronoun
 meidän | our; we | me | Genitive
 meistä | of us | me | Elative
 melkein | almost |  | Adverb
+menen | I go | mennä | Verb, 1st person singular
 merkitty | marked | merkitä | Passive past participle: "on merkitty" = has been marked
 miksi | why |  | Question word
 mikä | what, which |  | Question word and relative pronoun
 millainen | what kind of |  | Question word
+milloin | when |  | Question word
 minua | me | minä | Partitive
 minulla | I have; on me | minä | Adessive: "minulla on" = I have
 minun | my; I | minä | Genitive
 minusta | in my opinion | minä | Elative, literally "from me"
+minut | me | minä | Accusative
 minä | I |  | Personal pronoun
 missä | where |  | Question word: "where (at)"
 miten | how |  | Question word
 mitä | what | mikä | Partitive
 mitään | anything | mikään | Partitive, used with a negation
 moni | many (people) |  | Singular in form, plural in meaning
+monta | many | moni | Followed by the partitive singular
 mukaan | according to; along |  | After a genitive: "according to"
+musta | black |  | Adjective
 mutta | but |  | Conjunction
+muutaman | a few | muutama | Accusative
 myydä | to sell |  | Basic infinitive
+myönnän | I admit | myöntää | Verb, 1st person singular. Consonant change nt → nn
 myös | also |  | Adverb
 naapuri | neighbour
 ne | they, those |  | Pronoun, used for things
+neljä | four |  | Number
+niinpä | exactly |  | Used to agree with someone
 niitä | them | ne | Partitive plural
 nimi | name
 noin | about, approximately |  | Adverb
+noora | Noora | Noora | A woman's name
+nukkuu | sleeps | nukkua | Verb, 3rd person singular
+nykyään | nowadays |  | Adverb
 nyt | now |  | Adverb
 ole | be | olla | Negative form: "ei ole" = is not
 olen | I am; I have | olla | 1st person singular
 olet | you are; you have | olla | 2nd person singular
+oletko | have you | olla | 2nd person singular + question suffix -ko
 oli | was; had | olla | Past tense, 3rd person singular
+olin | I was | olla | Past tense, 1st person singular
 olisi | would be | olla | Conditional
 olivat | were | olla | Past tense, 3rd person plural
 olla | to be |  | Basic infinitive
 ollut | been | olla | Past participle
 on | is; has | olla | 3rd person singular. "X:llä on" = X has
+onkin | is indeed | olla | on + -kin, which adds emphasis
 onko | do (you) have? is there? | olla | on + question suffix -ko
+osan | a part | osa | Accusative
 osti | bought | ostaa | Verb, past tense, 3rd person singular
 otan | I'll take | ottaa | Verb, 1st person singular. Consonant change tt → t
 ovat | are; have | olla | 3rd person plural
 paljon | a lot, much |  | Adverb
+pekka | Pekka | Pekka | A man's name
+pieni | small |  | Adjective
 pitäisi | should | pitää | Conditional. The person is in the genitive
+punainen | red |  | Adjective
+päivä | day
+päivässä | a day, per day | päivä | Inessive
 päivää | days | päivä | Partitive singular after a number
+päätti | decided | päättää | Past tense, 3rd person singular
+riidat | quarrels | riita | Nominative plural. Consonant change t → d
+riikka | Riikka | Riikka | A woman's name
+riittää | is enough |  | Verb, 3rd person singular
+samaa | the same | sama | Partitive
 samalla | at the same time | sama | Adverb
+sanoi | said | sanoa | Past tense, 3rd person singular
 sanoisin | I would say | sanoa | Conditional, 1st person singular
+sata | a hundred |  | Number
 se | it; that |  | Pronoun
 seitsemän | seven |  | Number
 sekä | both |  | "sekä X että Y" = both X and Y
 selvä | okay, all right |  | Literally "clear"
+selvästi | clearly | selvä | Adverb (-sti)
 sen | its; it; that | se | Genitive or accusative
 siellä | there |  | Adverb
 siihen | to it, into that | se | Illative
 siinä | in it, in that | se | Inessive
 siis | so, then |  | Adverb
 siitä | about it, of that | se | Elative
+siivosi | cleaned | siivota | Past tense, 3rd person singular
 siksi | that is why | se | Adverb
+silloin | then |  | Adverb
 sillä | because, for |  | Conjunction, slightly formal
 silti | still, nevertheless |  | Adverb
 sinua | you | sinä | Partitive
@@ -159,41 +233,64 @@ sinulla | you have | sinä | Adessive: "sinulla on" = you have
 sinä | you |  | Personal pronoun, informal singular
 sitten | then |  | Adverb
 sitä | it; that | se | Partitive
+sovittu | agreed | sopia | Passive past participle: "it's a deal"
 tai | or |  | Conjunction
 takaisin | back |  | Adverb
 tapana | customary | tapa | Essive: "on tapana" = it is customary
+tapauksessa | case | tapaus | Inessive
 te | you |  | Plural "you", also the polite form for one person
 tehdä | to do, to make |  | Basic infinitive
 tehtävät | the tasks | tehtävä | Plural object (nominative form)
 teillä | you (polite) have | te | Adessive: "teillä on" = you have
+tervetuloa | welcome |  | Literally something like "well come"
 tietenkin | of course |  | Adverb
+timo | Timo | Timo | A man's name
+todella | really |  | Adverb
+todennäköisesti | probably | todennäköinen | Adverb (-sti)
 toisaalta | on the other hand |  | Adverb
 toki | certainly, of course |  | Adverb
+tulla | to come |  | Basic infinitive
+tuntui | felt | tuntua | Past tense, 3rd person singular
+tuskin | hardly |  | Adverb
 työskennellyt | worked | työskennellä | Past participle: "oli työskennellyt" = had worked
 työtä | work | työ | Partitive
 tämä | this |  | Pronoun
 tänään | today |  | Adverb
 tärkeintä | the most important thing | tärkein | Superlative in the partitive
 tässä | here; in this | tämä | Inessive
+tätä | this | tämä | Partitive
 täällä | here |  | Adverb
+töihin | to work | työ | Plural illative
+ulkona | outside |  | Adverb
 usein | often |  | Adverb
 useita | several | usea | Partitive plural
 vaan | but (rather) |  | Used after a negation: "not X but Y"
 vai | or |  | "Or" in questions
 vaikka | although, even though |  | Conjunction
 vain | only, just |  | Adverb
+valmis | ready |  | Adjective
 vanha | old |  | Adjective
 vasta | only, not until |  | Adverb
+vastasi | answered | vastata | Past tense, 3rd person singular
 vesi | water
 vettä | water | vesi | Partitive (-ttä): an irregular form of vesi
 vielä | still, yet |  | Adverb
+vieressä | next to |  | Postposition after a genitive
 vihdoin | at last |  | Adverb
+viikkoa | weeks | viikko | Partitive singular after a number
 viikossa | a week, per week | viikko | Inessive. Consonant change kk → k
+viimeinen | last |  | Adjective
 viisi | five |  | Number
 voi | can | voida | "ei voi" = cannot
+voin | I can | voida | Verb, 1st person singular
+vuoden | years | vuosi | Genitive singular after a number
 vuotta | years | vuosi | Partitive singular after a number
+vähän | a little |  | Adverb
+välissä | between |  | Postposition after a genitive
+väsynyt | tired |  | Adjective
 yhden | one | yksi | Accusative (-n)
 yhä | still; increasingly |  | Adverb
 yksi | one |  | Number
 yli | over, more than |  | Preposition
 ymmärrän | I understand | ymmärtää | Verb, 1st person singular. Consonant change rt → rr
+öisin | at night | yö | Adverb: "every night, at nights"

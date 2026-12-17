@@ -38,14 +38,11 @@ keskustaan | to the city centre | keskusta | Illative: movement to
 kuljettaja | driver |  | From kuljettaa "to drive, to transport"
 menee | goes | mennä | "Kyllä menee" = Yes, it does. Finns often repeat the verb
 lippu | ticket |  | Also "flag"
-maksaa | costs |  | "Mitä se maksaa?" = How much is it?
 olkaa | be (polite) | olla | "Olkaa hyvä" = Here you are; You're welcome
-kauan | (for) a long time |  | "Kuinka kauan?" = How long?
 matka | journey, trip
 kestää | takes, lasts |  | Verb, 3rd person singular
 minuuttia | minutes | minuutti | Partitive singular after a number
 rautatieasema | railway station |  | rautatie "railway" + asema "station"
-viimeinen | last |  | Adjective
 pysäkki | stop |  | A bus or tram stop
 matkaa | journey | matka | Partitive: "Hyvää matkaa!" = Have a good trip!
 
@@ -53,7 +50,6 @@ matkaa | journey | matka | Partitive: "Hyvää matkaa!" = Have a good trip!
 anteeks < anteeksi | excuse me; sorry | anteeksi | The final -i is dropped in speech
 meneeks < meneekö | does (it) go | mennä | Spoken question ending -ks
 paljonks < paljonko | how much | paljon | "Paljonks se maksaa?" = How much is it?
-euroo < euroa | euros | euro | In speech -oa becomes a long -oo
 ole < olkaa | be | olla | "Ole hyvä" = Here you are; You're welcome (to one person)
 kauanks < kauanko | how long | kauan | The written version says "kuinka kauan"
 kakskyt < kaksikymmentä | twenty | kaksikymmentä | Numbers are much shorter in speech: kolkyt = 30, nelkyt = 40

@@ -31,7 +31,6 @@ Tarjoilija: Selvä. Keitto tulee noin kymmenessä minuutissa.
 tarjoilija | waiter, waitress |  | From tarjoilla "to serve"
 iltaa | evening | ilta | Partitive: "Hyvää iltaa!" = Good evening!
 oletteko | are you (polite) | olla | Polite "you" + question ending -ko
-valmis | ready |  | Adjective
 tilaamaan | to order | tilata | MA-infinitive: "valmis tilaamaan" = ready to order
 te | you (polite) |  | Polite "you" for one person
 suosittelette | do you recommend | suositella | Polite "you" form
@@ -60,9 +59,7 @@ minuutissa | minutes | minuutti | Inessive: "within". Consonant change tt → t
 ooks < oletteko | are you | olla | Informal. Most restaurants in Finland say "sä" rather than the polite "te"
 suosittelet < suosittelette | do you recommend | suositella | Informal "you" form
 se < sen | it |  | After a passive form the object has no -n
-maitoo < maitoa | milk | maito | In speech -oa becomes a long -oo
 voidaan < voimme | we can | voida | Passive form used for "we"
-hienoo < hienoa | great | hieno | In speech -oa becomes a long -oo
 juomaks < juomaksi | to drink | juoma | The ending -ksi becomes -ks in speech
 jälkkärii < jälkiruokaa | dessert | jälkkäri | Informal word. In speech -iä becomes a long -ii
 katon < katson | I'll see | katsoa | ts becomes t in this verb in speech

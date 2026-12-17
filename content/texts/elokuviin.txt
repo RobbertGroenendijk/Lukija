@@ -1,0 +1,73 @@
+title: Elokuviin
+subtitle: To the cinema
+level: A2
+type: conversation
+topics: freetime, culture
+cover: elokuviin
+
+--- text ---
+Joonas: Hei! Mitä teet perjantaina?
+Aino: En mitään erityistä. Miten niin?
+Joonas: Haluaisitko lähteä elokuviin? Uusi suomalainen komedia alkaa kello seitsemän.
+Aino: Kuulostaa hauskalta! Onko siinä tekstitys?
+Joonas: On, suomeksi ja ruotsiksi. Voin ostaa liput netistä.
+Aino: Hyvä idea. Missä tapaamme?
+Joonas: Tavataan elokuvateatterin edessä puoli seitsemältä.
+Aino: Sopii. Minä ostan popcornit!
+Joonas: Kiitos! Nähdään perjantaina.
+
+--- spoken ---
+Joonas: Moi! Mitä sä teet perjantaina?
+Aino: En mitään erityistä. Miten niin?
+Joonas: Haluisiks sä lähtee leffaan? Uus suomalainen komedia alkaa seittemältä.
+Aino: Kuulostaa hauskalta! Onks siinä tekstitys?
+Joonas: On, suomeks ja ruotsiks. Mä voin ostaa liput netistä.
+Aino: Hyvä idea. Missä me tavataan?
+Joonas: Tavataan leffateatterin edessä puol seittemältä.
+Aino: Sopii. Mä ostan popparit!
+Joonas: Kiitti! Nähään perjantaina.
+
+--- words ---
+joonas | Joonas | Joonas | A man's name
+teet | are you doing | tehdä | Verb, 2nd person singular
+perjantaina | on Friday | perjantai | Essive: days of the week use -na
+en | nothing; I do not | ei | "En mitään" = Nothing (I am not doing anything)
+erityistä | special | erityinen | Partitive: "ei mitään erityistä" = nothing special
+niin | so |  | "Miten niin?" = Why do you ask?
+haluaisitko | would you like | haluta | Conditional, 2nd person singular + question suffix -ko
+lähteä | to go, to leave |  | Basic infinitive
+elokuviin | to the cinema | elokuva | Plural illative. elokuva "film"
+uusi | a new |  | Adjective
+suomalainen | Finnish |  | Adjective
+komedia | comedy
+hauskalta | fun | hauska | Ablative, used with "kuulostaa" (to sound)
+onko | does it have | olla | "onko siinä" = does it have, is there in it
+tekstitys | subtitles |  | Singular in Finnish
+suomeksi | in Finnish | suomi | Translative, used for languages
+ruotsiksi | in Swedish | ruotsi | Translative, used for languages
+ostaa | to buy |  | Basic infinitive
+liput | the tickets | lippu | Nominative plural. Consonant change pp → p
+netistä | online, from the internet | netti | Elative. Consonant change tt → t
+idea | idea
+tapaamme | do we meet | tavata | Verb, 1st person plural. Consonant change v → p
+tavataan | let's meet | tavata | Passive form, used for "let's"
+elokuvateatterin | the cinema | elokuvateatteri | Genitive, before "edessä"
+puoli | half (past) |  | Finnish counts towards the next hour: "puoli seitsemältä" = at half past six
+seitsemältä | at seven | seitsemän | Ablative: clock times
+sopii | that's fine | sopia | Verb, 3rd person singular: "it suits"
+ostan | I'll buy | ostaa | Verb, 1st person singular
+popcornit | the popcorn | popcorn | Plural in Finnish
+nähdään | see you | nähdä | Passive form, used for "let's"
+
+--- spoken words ---
+haluisiks < haluaisitko | would you like | haluta | Conditional with the spoken question ending -ks
+lähtee < lähteä | to go, to leave | lähteä | In speech -eä becomes a long -ee
+leffaan < elokuviin | to the cinema | leffa | Illative. leffa is the everyday word for "film"
+uus < uusi | a new | uusi | The final -i is dropped in speech
+seittemältä < seitsemältä | at seven | seitsemän | ts becomes tt in speech. "puol seittemältä" = at half past six
+suomeks < suomeksi | in Finnish | suomi | The ending -ksi becomes -ks in speech
+ruotsiks < ruotsiksi | in Swedish | ruotsi | The ending -ksi becomes -ks in speech
+tavataan | (we) meet; let's meet | tavata | In speech the passive form is also used with "me": "me tavataan" = we meet
+leffateatterin < elokuvateatterin | the cinema | leffateatteri | Genitive, before "edessä"
+puol < puoli | half (past) | puoli | Finnish counts towards the next hour: "puol seittemältä" = at half past six
+popparit < popcornit | the popcorn | poppari | Everyday word, plural

@@ -1,0 +1,67 @@
+title: Apteekissa
+subtitle: At the pharmacy
+level: A2
+type: conversation
+topics: health
+cover: apteekissa
+
+--- text ---
+Farmaseutti: Hei! Kuinka voin auttaa?
+Asiakas: Hei! Minulla on kova yskä, ja kurkku on kipeä.
+Farmaseutti: Kuinka kauan olet ollut sairas?
+Asiakas: Kolme päivää. Minulla ei ole kuumetta.
+Farmaseutti: Tämä yskänlääke voi auttaa. Ota sitä kolme kertaa päivässä.
+Asiakas: Otanko sen ennen ruokaa vai ruoan jälkeen?
+Farmaseutti: Ruoan jälkeen. Juo myös paljon lämmintä ja lepää.
+Asiakas: Selvä. Tarvitsenko reseptin?
+Farmaseutti: Et tarvitse. Jos et ole terve viikon päästä, mene lääkäriin.
+Asiakas: Kiitos avusta!
+
+--- spoken ---
+Farmaseutti: Moi! Miten mä voin auttaa?
+Asiakas: Moi! Mulla on kova yskä, ja kurkku on kipee.
+Farmaseutti: Kuinka kauan sä oot ollu kipeenä?
+Asiakas: Kolme päivää. Mulla ei oo kuumetta.
+Farmaseutti: Tää yskänlääke voi auttaa. Ota sitä kolme kertaa päivässä.
+Asiakas: Otanks mä sen ennen ruokaa vai ruuan jälkeen?
+Farmaseutti: Ruuan jälkeen. Juo myös paljon lämmintä ja lepää.
+Asiakas: Selvä. Tarviinks mä reseptin?
+Farmaseutti: Et tarvii. Jos sä et oo terve viikon päästä, mee lääkäriin.
+Asiakas: Kiitti avusta!
+
+--- words ---
+farmaseutti | pharmacist
+voin | can I | voida | Verb, 1st person singular
+kova | bad, severe |  | Literally "hard"
+yskä | a cough
+kurkku | (my) throat |  | Also "cucumber"
+sairas | ill |  | Adjective
+kuumetta | a fever | kuume | Partitive, used with a negation
+yskänlääke | cough medicine |  | yskä "cough" + lääke "medicine"
+voi | can, may | voida | Verb, 3rd person singular
+ota | take | ottaa | Imperative, to one person
+otanko | do I take | ottaa | 1st person singular + question suffix -ko
+ruokaa | food, a meal | ruoka | Partitive after "ennen"
+ruoan | food, the meal | ruoka | Genitive, before "jälkeen". The k disappears
+juo | drink | juoda | Imperative, to one person
+lämmintä | warm (drinks) | lämmin | Partitive: something warm
+lepää | rest | levätä | Imperative, to one person. Consonant change v → p
+tarvitsenko | do I need | tarvita | 1st person singular + question suffix -ko
+reseptin | a prescription | resepti | Accusative. Also "recipe"
+et | you do not | ei | Negative verb, 2nd person singular
+tarvitse | need | tarvita | Negative form: "et tarvitse" = you do not need
+terve | healthy, well |  | Adjective
+viikon | a week | viikko | Genitive. Consonant change kk → k
+päästä | from now, after |  | Postposition: "viikon päästä" = in a week
+mene | go | mennä | Imperative, to one person
+lääkäriin | to the doctor | lääkäri | Illative: movement to
+avusta | for the help | apu | Elative: what you give thanks for. Consonant change p → v
+
+--- spoken words ---
+kipeenä < sairas | ill | kipeä | Essive: "olla kipeenä" = to be ill. The written version uses sairas
+otanks < otanko | do I take | ottaa | Spoken question ending -ks
+ruuan < ruoan | food, the meal | ruoka | Genitive. Also accepted in writing
+tarviinks < tarvitsenko | do I need | tarvita | Spoken question ending -ks
+et | you do not | ei | Negative verb, 2nd person singular. (In speech "et" can also be short for "että")
+tarvii < tarvitse | need | tarvita | Spoken form of "tarvitse"
+mee < mene | go | mennä | Imperative. The n is dropped in speech

@@ -1,0 +1,48 @@
+title: Sadepäivä
+subtitle: A rainy day
+level: A2
+type: story
+topics: home
+cover: sadepaiva
+
+--- text ---
+Lauantaina satoi koko päivän. Elina aikoi mennä torille, mutta hän päätti jäädä kotiin.
+
+Ensin hän siivosi keittiön ja pesi pyykkiä. Sitten hän löysi kaapista vanhan palapelin. Siinä oli tuhat palaa, ja kuvassa oli punainen talo meren rannalla.
+
+Elina kuunteli radiota ja teki palapeliä monta tuntia. Illalla sade loppui, mutta hän ei huomannut sitä. Vain yksi pala puuttui. Se löytyi kissan alta!
+
+--- words ---
+lauantaina | on Saturday | lauantai | Essive: days of the week use -na
+satoi | it rained | sataa | Past tense. Finnish has no word for "it" here
+päivän | day | päivä | Accusative: "koko päivän" = all day
+aikoi | was going to | aikoa | Past tense, 3rd person singular
+mennä | to go |  | Basic infinitive
+torille | to the market square | tori | Allative: movement to
+jäädä | to stay |  | Basic infinitive
+kotiin | (at) home | koti | Illative: "jäädä kotiin" = to stay at home
+keittiön | the kitchen | keittiö | Accusative
+pesi | washed | pestä | Past tense. "pestä pyykkiä" = to do the laundry
+pyykkiä | laundry | pyykki | Partitive
+kaapista | in a cupboard | kaappi | Elative, literally "from". Consonant change pp → p
+vanhan | an old | vanha | Accusative, agrees with "palapelin"
+palapelin | jigsaw puzzle | palapeli | Accusative. pala "piece" + peli "game"
+tuhat | a thousand |  | Number
+palaa | pieces | pala | Partitive singular after a number
+kuvassa | in the picture | kuva | Inessive
+talo | house
+meren | of the sea | meri | Genitive
+rannalla | on the shore | ranta | Adessive. Consonant change nt → nn
+kuunteli | listened to | kuunnella | Past tense, 3rd person singular
+radiota | the radio | radio | Partitive
+teki | did, worked on | tehdä | Past tense, 3rd person singular
+palapeliä | the jigsaw puzzle | palapeli | Partitive: the activity was going on
+tuntia | hours | tunti | Partitive singular after "monta"
+sade | the rain
+loppui | stopped | loppua | Past tense, 3rd person singular
+huomannut | notice(d) | huomata | Past participle: "ei huomannut" = did not notice
+pala | piece
+puuttui | was missing | puuttua | Past tense, 3rd person singular
+löytyi | was found | löytyä | Past tense, 3rd person singular
+kissan | the cat | kissa | Genitive, before "alta"
+alta | from under |  | Postposition after a genitive

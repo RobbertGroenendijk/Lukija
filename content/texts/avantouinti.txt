@@ -1,0 +1,55 @@
+title: Avantouinti
+subtitle: Ice swimming
+level: B1
+type: story
+topics: health, nature
+cover: avantouinti
+
+--- text ---
+Kun muutin Tampereelle, työkaverini kutsui minut avantouintiin. Ajattelin, että hän vitsaili. Kuka haluaa uida järvessä, kun ulkona on kymmenen astetta pakkasta?
+
+Lopulta suostuin. Ensin istuimme kuumassa saunassa, ja sitten kävelimme hitaasti laiturille. Vesi oli niin kylmää, etten pystynyt puhumaan. Olin avannossa vain muutaman sekunnin.
+
+Kun nousin vedestä, koko kehoni tuntui lämpimältä ja oloni oli uskomattoman hyvä. Nyt käyn avannossa joka viikko, ja ensi talvena aion kutsua mukaan oman siskoni.
+
+--- words ---
+muutin | I moved | muuttaa | Past tense, 1st person singular. Consonant change tt → t
+tampereelle | to Tampere | Tampere | Allative. A few Finnish cities, such as Tampere, use -lle instead of -iin
+työkaverini | my colleague | työkaveri | -ni means "my"
+kutsui | invited | kutsua | Past tense, 3rd person singular
+avantouintiin | ice swimming | avantouinti | Illative. avanto "hole in the ice" + uinti "swimming"
+ajattelin | I thought | ajatella | Past tense, 1st person singular
+vitsaili | was joking | vitsailla | Past tense, 3rd person singular
+haluaa | wants | haluta | Verb, 3rd person singular
+uida | to swim |  | Basic infinitive
+järvessä | in a lake | järvi | Inessive
+pakkasta | below zero | pakkanen | Partitive. "kymmenen astetta pakkasta" = minus ten degrees
+suostuin | I agreed | suostua | Past tense, 1st person singular
+istuimme | we sat | istua | Past tense, 1st person plural
+kuumassa | in the hot | kuuma | Inessive, agrees with "saunassa"
+saunassa | sauna | sauna | Inessive
+kävelimme | we walked | kävellä | Past tense, 1st person plural
+laiturille | to the jetty | laituri | Allative: movement onto
+niin | so |  | "niin …, että" = so … that
+kylmää | cold | kylmä | Partitive, used to describe a liquid or substance
+etten | that I … not | että + en | Contraction of "että en"
+pystynyt | able | pystyä | Past participle: "en pystynyt" = I was not able
+puhumaan | to speak | puhua | -maan form, used after "pystyä"
+avannossa | in the ice hole | avanto | Inessive. Consonant change nt → nn
+muutaman | for a few | muutama | Accusative: duration
+sekunnin | seconds | sekunti | Accusative: duration. Consonant change nt → nn
+nousin | I got out | nousta | Past tense, 1st person singular. Literally "rose"
+vedestä | of the water | vesi | Elative: "out of"
+koko | (my) whole |  | Never changes its form
+kehoni | my body | keho | -ni means "my"
+lämpimältä | warm | lämmin | Ablative, used with "tuntua" (to feel)
+oloni | the way I felt | olo | "oloni oli hyvä" = I felt good. -ni means "my"
+uskomattoman | incredibly | uskomaton | Genitive used as an adverb
+käyn | I go | käydä | "käydä jossakin" = to go somewhere and come back
+viikko | week
+talvena | winter | talvi | Essive, used for time: "ensi talvena" = next winter
+aion | I intend | aikoa | Verb, 1st person singular. The k disappears: aikoa → aion
+kutsua | to invite |  | Basic infinitive
+mukaan | along |  | Adverb: "kutsua mukaan" = to invite along
+oman | my own | oma | Accusative
+siskoni | my sister | sisko | -ni means "my"

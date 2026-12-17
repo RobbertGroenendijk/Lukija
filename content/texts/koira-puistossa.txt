@@ -1,0 +1,32 @@
+title: Koira puistossa
+subtitle: The dog in the park
+level: A1
+type: story
+topics: nature
+cover: koira-puistossa
+
+--- text ---
+Liisalla on pieni koira. Koiran nimi on Musti. Se on musta ja iloinen.
+
+Tänään sää on kaunis. Liisa ja Musti menevät puistoon. Puistossa on paljon ihmisiä. Musti juoksee ja leikkii pallolla.
+
+Nyt Musti on väsynyt. Se juo vettä ja nukkuu puun alla. Liisa istuu penkillä ja hymyilee.
+
+--- words ---
+liisalla | Liisa (has) | Liisa | Adessive: "Liisalla on" = Liisa has
+koiran | the dog's | koira | Genitive
+musti | Musti | Musti | A common name for a black dog, from musta "black"
+sää | the weather
+menevät | go | mennä | Verb, 3rd person plural
+puistoon | to the park | puisto | Illative: movement into
+puistossa | in the park | puisto | Inessive
+ihmisiä | people | ihminen | Partitive plural after "paljon"
+juoksee | runs | juosta | Verb, 3rd person singular
+leikkii | plays | leikkiä | Verb, 3rd person singular. Used for children and animals
+pallolla | with a ball | pallo | Adessive: the thing you use
+juo | drinks | juoda | Verb, 3rd person singular
+puun | the tree | puu | Genitive, before "alla"
+alla | under |  | Postposition after a genitive
+istuu | sits | istua | Verb, 3rd person singular
+penkillä | on a bench | penkki | Adessive. Consonant change kk → k
+hymyilee | smiles | hymyillä | Verb, 3rd person singular

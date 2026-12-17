@@ -1,0 +1,68 @@
+title: Viimeinen lossi
+subtitle: The last cable ferry
+level: C1
+type: story
+topics: travel, ideas
+cover: viimeinen-lossi
+
+--- text ---
+Lossikuski Veikko on kuljettanut autoja salmen yli jo kolmenkymmenen vuoden ajan. Ensi keväänä valmistuu silta, ja lossi käy tarpeettomaksi.
+
+Saarelaiset ovat odottaneet siltaa vuosikymmeniä, eikä Veikko kiistä sen hyötyjä: ambulanssi pääsee perille minuuteissa, eikä kelirikko enää eristä ketään. Silti moni on alkanut viivytellä rannassa kuin hyvästejä jättäen.
+
+Lossilla ehti vaihtaa kuulumiset, sopia riidat ja joskus jopa rakastua. Sillalla ajetaan toisten ohi kahdeksaakymppiä. "Matka lyhenee", Veikko tuumaa, "mutta en ole varma, tulemmeko silti lähemmäs toisiamme."
+
+--- words ---
+lossikuski | cable ferry driver |  | lossi "cable ferry" + kuski "driver" (everyday word)
+veikko | Veikko | Veikko | A man's name
+kuljettanut | carried, transported | kuljettaa | Past participle: "on kuljettanut" = has carried
+autoja | cars | auto | Partitive plural
+salmen | the strait | salmi | Genitive, before "yli"
+yli | across, over |  | Postposition after a genitive
+kolmenkymmenen | thirty | kolmekymmentä | Genitive
+ajan | for (a period of) | aika | "vuoden ajan" = for a year
+keväänä | spring | kevät | Essive, used for time
+valmistuu | will be completed | valmistua | Verb, 3rd person singular. From valmis "ready"
+silta | a bridge
+lossi | the cable ferry |  | A short ferry crossing that is part of the road
+käy | becomes | käydä | "käydä joksikin" = to become something
+tarpeettomaksi | unnecessary | tarpeeton | Translative. From tarve "need" + -ton "without"
+saarelaiset | the islanders | saarelainen | Nominative plural. From saari "island"
+odottaneet | waited for | odottaa | Past participle, plural
+siltaa | the bridge | silta | Partitive, after "odottaa"
+vuosikymmeniä | for decades | vuosikymmen | Partitive plural
+kiistä | deny | kiistää | Negative form: "eikä kiistä" = and does not deny
+hyötyjä | benefits | hyöty | Partitive plural
+ambulanssi | the ambulance
+pääsee | gets (there) | päästä | Verb, 3rd person singular
+perille | to the destination |  | "päästä perille" = to arrive
+minuuteissa | in minutes | minuutti | Inessive plural. Consonant change tt → t
+kelirikko | the thaw season |  | The time when the ice is too weak to walk on but too thick for boats
+eristä | isolate(s) | eristää | Negative form
+ketään | anyone | kukaan | Partitive, used with a negation
+alkanut | begun | alkaa | Past participle: "on alkanut" = has begun
+viivytellä | to linger |  | Basic infinitive
+rannassa | on the shore | ranta | Inessive. Consonant change nt → nn
+kuin | as if |  | With "jättäen": as if saying goodbye
+hyvästejä | goodbyes | hyvästit | Partitive plural. "jättää hyvästit" = to say farewell
+jättäen | saying, leaving | jättää | "-en" form: while doing something
+lossilla | on the ferry | lossi | Adessive
+ehti | there was time to | ehtiä | Past tense. Without a subject: "one had time to"
+vaihtaa | to exchange |  | Basic infinitive
+kuulumiset | news | kuulumiset | Plural: how you are and what is going on in your life
+sopia | to settle |  | Basic infinitive. "sopia riita" = to make up after a quarrel
+rakastua | to fall in love |  | Basic infinitive
+sillalla | on the bridge | silta | Adessive. Consonant change lt → ll
+ajetaan | people drive | ajaa | Passive: "one drives"
+toisten | the others | toinen | Genitive plural, before "ohi"
+ohi | past |  | Postposition after a genitive
+kahdeksaakymppiä | at eighty | kahdeksankymppiä | Partitive: 80 kilometres an hour. Everyday expression; kymppi "tenner"
+matka | the journey
+lyhenee | gets shorter | lyhetä | Verb, 3rd person singular. From lyhyt "short"
+tuumaa | muses, remarks | tuumata | Verb, 3rd person singular
+en | I am not | ei | Negative verb, 1st person singular
+varma | sure |  | Adjective
+tulemmeko | whether we come | tulla | 1st person plural + question suffix -ko
+silti | even so |  | Adverb
+lähemmäs | closer | lähelle | Comparative: movement nearer
+toisiamme | to each other | toinen | Partitive plural + -mme "our"

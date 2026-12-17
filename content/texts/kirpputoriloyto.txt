@@ -1,0 +1,61 @@
+title: Kirpputorilöytö
+subtitle: A flea market find
+level: B2
+type: story
+topics: food, family
+cover: kirpputoriloyto
+
+--- text ---
+Antti osti kirpputorilta vanhan takin, koska se näytti lämpimältä ja maksoi vain viisi euroa. Vasta kotona hän huomasi, että vuoren sisään oli ommeltu pieni kirjekuori.
+
+Kuoressa oli rakkauskirje vuodelta 1962 ja mustavalkoinen kuva nuoresta naisesta. Kirjettä ei ollut koskaan lähetetty. Antti julkaisi kuvan paikallisessa verkkoryhmässä, ja jo seuraavana päivänä joku tunnisti naisen.
+
+Viikkoa myöhemmin Antti istui iäkkään Kertun keittiössä. Kerttu luki kirjeen kahteen kertaan ja pudisti päätään. "Olisinpa tiennyt", hän sanoi, "minähän odotin tätä koko kesän."
+
+--- words ---
+kirpputorilta | at a flea market | kirpputori | Ablative, literally "from". kirppu "flea" + tori "market"
+vanhan | an old | vanha | Accusative, agrees with "takin"
+takin | coat | takki | Accusative. Consonant change kk → k
+näytti | looked | näyttää | Past tense. "näyttää joltakin" = to look like something
+lämpimältä | warm | lämmin | Ablative, used with "näyttää" (to look)
+maksoi | cost | maksaa | Past tense, 3rd person singular
+vuoren | the lining | vuori | Genitive. vuori also means "mountain"
+sisään | inside, into |  | Postposition after a genitive
+ommeltu | sewn | ommella | Passive past participle: "oli ommeltu" = had been sewn
+pieni | a small |  | Adjective
+kirjekuori | envelope |  | kirje "letter" + kuori "cover"
+kuoressa | in the envelope | kuori | Inessive
+rakkauskirje | a love letter |  | rakkaus "love" + kirje "letter"
+vuodelta | from the year | vuosi | Ablative. Consonant change: vuosi → vuode-
+mustavalkoinen | a black-and-white |  | musta "black" + valkoinen "white"
+kuva | picture
+nuoresta | of a young | nuori | Elative, agrees with "naisesta"
+naisesta | woman | nainen | Elative: "kuva jostakusta" = a picture of someone
+kirjettä | the letter | kirje | Partitive, used with a negation
+koskaan | never |  | "ei koskaan" = never
+lähetetty | sent | lähettää | Passive past participle: "ei ollut lähetetty" = had not been sent
+julkaisi | posted, published | julkaista | Past tense, 3rd person singular
+kuvan | the picture | kuva | Accusative
+paikallisessa | in a local | paikallinen | Inessive, agrees with "verkkoryhmässä"
+verkkoryhmässä | online group | verkkoryhmä | Inessive. verkko "net" + ryhmä "group"
+seuraavana | the next | seuraava | Essive, used for time
+päivänä | day | päivä | Essive, used for time
+tunnisti | recognised | tunnistaa | Past tense, 3rd person singular
+naisen | the woman | nainen | Accusative
+viikkoa | a week | viikko | Partitive: "viikkoa myöhemmin" = a week later
+myöhemmin | later | myöhään | Comparative
+iäkkään | the elderly | iäkäs | Genitive. From ikä "age"
+kertun | Kerttu's | Kerttu | Genitive. A woman's name. Consonant change tt → t
+keittiössä | in the kitchen | keittiö | Inessive
+kerttu | Kerttu | Kerttu | A woman's name
+kirjeen | the letter | kirje | Accusative
+kahteen | two | kaksi | Illative: "kahteen kertaan" = twice over
+kertaan | times | kerta | Illative
+pudisti | shook | pudistaa | Past tense. "pudistaa päätään" = to shake one's head
+päätään | her head | pää | Partitive + -än "her own"
+olisinpa | if only I had | olla | Conditional, 1st person singular + -pa, which expresses a wish
+tiennyt | known | tietää | Past participle
+minähän | I (you see) | minä | minä + -hän, which adds emphasis: "I did, after all"
+odotin | waited for | odottaa | Past tense, 1st person singular. Takes the partitive
+koko | the whole, all |  | Never changes its form
+kesän | summer | kesä | Accusative: duration

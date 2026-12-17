@@ -1,0 +1,49 @@
+title: Ensimmäinen työpäivä
+subtitle: The first day at work
+level: A2
+type: story
+topics: work
+cover: ensimmainen-tyopaiva
+
+--- text ---
+Viime maanantaina aloitin uudessa työssä. Heräsin aikaisin, koska minua jännitti.
+
+Toimistolla esihenkilö näytti minulle työpaikan ja esitteli työkaverit. Kaikki olivat ystävällisiä, mutta en muistanut kenenkään nimeä. Tietokone ei toiminut aluksi, ja istuin väärässä kokouksessa puoli tuntia!
+
+Lounaalla nauroimme asialle yhdessä. Kun lähdin kotiin, olin väsynyt mutta iloinen. Huomenna muistan ainakin kolme nimeä.
+
+--- words ---
+viime | last |  | Never changes its form: "viime viikolla" = last week
+maanantaina | Monday | maanantai | Essive: days of the week use -na
+aloitin | I started | aloittaa | Past tense, 1st person singular. Consonant change tt → t
+uudessa | in a new | uusi | Inessive, agrees with "työssä"
+työssä | job | työ | Inessive
+heräsin | I woke up | herätä | Past tense, 1st person singular
+aikaisin | early |  | Adverb
+jännitti | was nervous | jännittää | Past tense. "minua jännitti" = I was nervous; the person is in the partitive
+toimistolla | at the office | toimisto | Adessive
+esihenkilö | the manager |  | The modern gender-neutral word for "supervisor"
+näytti | showed | näyttää | Past tense, 3rd person singular
+minulle | to me | minä | Allative
+työpaikan | the workplace | työpaikka | Accusative. työ "work" + paikka "place"
+esitteli | introduced | esitellä | Past tense, 3rd person singular
+työkaverit | the colleagues | työkaveri | Nominative plural. työ "work" + kaveri "mate"
+kaikki | everyone; all
+ystävällisiä | friendly | ystävällinen | Partitive plural
+en | I did not | ei | Negative verb, 1st person singular
+muistanut | remember | muistaa | Past participle: "en muistanut" = I did not remember
+kenenkään | anyone's | kukaan | Genitive, used with a negation
+nimeä | name | nimi | Partitive
+tietokone | the computer |  | tieto "information" + kone "machine"
+toiminut | work(ed) | toimia | Past participle: "ei toiminut" = did not work
+istuin | I sat | istua | Past tense, 1st person singular
+väärässä | in the wrong | väärä | Inessive, agrees with "kokouksessa"
+kokouksessa | meeting | kokous | Inessive
+puoli | half |  | "puoli tuntia" = half an hour
+tuntia | hour | tunti | Partitive
+lounaalla | at lunch | lounas | Adessive
+nauroimme | we laughed | nauraa | Past tense, 1st person plural
+asialle | about it | asia | Allative: "nauraa jollekin" = to laugh at something
+yhdessä | together |  | Adverb
+lähdin | I left | lähteä | Past tense, 1st person singular. Consonant change t → d
+muistan | I (will) remember | muistaa | Verb, 1st person singular. Finnish has no separate future tense

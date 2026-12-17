@@ -1,0 +1,65 @@
+title: Kyläkauppa
+subtitle: The village shop
+level: C1
+type: story
+topics: ideas, food
+cover: kylakauppa
+
+--- text ---
+Kun kylän viimeinen kauppa uhattiin sulkea, asukkaat tekivät jotain odottamatonta: he ostivat sen itse. Yli sata ihmistä sijoitti osuuskuntaan, eikä kukaan odottanut sijoitukselleen tuottoa.
+
+Alku oli takkuista. Vapaaehtoisten innostus alkoi hiipua, ja hyllyille kertyi tavaraa, jota kukaan ei ostanut. Käännekohdaksi osoittautui nurkkaan raivattu kahvipöytä. Ihmiset tulivat kahville ja lähtivät ostoskassin kanssa.
+
+Nykyään kauppa tuottaa hieman voittoa, mutta sen todellista arvoa on vaikea mitata euroissa. Siellä huomataan, jos joku vanhuksista ei ilmesty hakemaan lehteään. Yksikään verkkokauppa ei soittaisi perään.
+
+--- words ---
+kylän | the village's | kylä | Genitive
+kauppa | shop
+uhattiin | was threatened | uhata | Passive, past tense: "uhattiin sulkea" = was threatened with closure
+sulkea | to close |  | Basic infinitive
+tekivät | did | tehdä | Past tense, 3rd person plural
+odottamatonta | unexpected | odottamaton | Partitive. From odottaa "to expect" + -maton "un-"
+ostivat | bought | ostaa | Past tense, 3rd person plural
+itse | themselves |  | Emphasis
+ihmistä | people | ihminen | Partitive singular after a number
+sijoitti | invested | sijoittaa | Past tense, 3rd person singular after a number
+osuuskuntaan | in a cooperative | osuuskunta | Illative. osuus "share" + kunta "community"
+odottanut | expected | odottaa | Past participle: "eikä kukaan odottanut" = and nobody expected
+sijoitukselleen | on their investment | sijoitus | Allative + -en "their own"
+tuottoa | a return, profit | tuotto | Partitive
+alku | the beginning
+takkuista | bumpy | takkuinen | Partitive. Literally "tangled"
+vapaaehtoisten | the volunteers' | vapaaehtoinen | Genitive plural. vapaa "free" + ehto "condition"
+hiipua | to fade |  | Basic infinitive. Often used of a dying fire
+hyllyille | on the shelves | hylly | Allative plural
+kertyi | accumulated | kertyä | Past tense, 3rd person singular
+tavaraa | goods | tavara | Partitive
+kukaan | nobody |  | With a negation: "kukaan ei" = nobody
+ostanut | bought | ostaa | Past participle: "ei ostanut" = did not buy
+käännekohdaksi | the turning point | käännekohta | Translative. käänne "turn" + kohta "point"
+osoittautui | turned out to be | osoittautua | Past tense. "osoittautua joksikin" = to turn out to be something
+nurkkaan | in the corner | nurkka | Illative: movement into
+raivattu | cleared | raivata | Passive past participle: "space made for"
+kahvipöytä | coffee table |  | kahvi "coffee" + pöytä "table"
+ihmiset | people | ihminen | Nominative plural
+tulivat | came | tulla | Past tense, 3rd person plural
+kahville | for coffee | kahvi | Allative: "tulla kahville" = to come for coffee
+lähtivät | left | lähteä | Past tense, 3rd person plural
+ostoskassin | a shopping bag | ostoskassi | Genitive, before "kanssa"
+tuottaa | produces, makes |  | Verb, 3rd person singular
+hieman | slightly, a little |  | Adverb, a little more formal than "vähän"
+voittoa | profit | voitto | Partitive. Also "victory"
+todellista | real | todellinen | Partitive, agrees with "arvoa"
+arvoa | value | arvo | Partitive
+vaikea | difficult |  | Adjective
+mitata | to measure |  | Basic infinitive
+euroissa | in euros | euro | Inessive plural
+huomataan | it is noticed | huomata | Passive, present tense
+vanhuksista | of the old people | vanhus | Elative plural: "one of"
+ilmesty | appear | ilmestyä | Negative form: "ei ilmesty" = does not turn up
+hakemaan | to pick up | hakea | -maan form: coming to do something
+lehteään | his or her newspaper | lehti | Partitive + -än "one's own"
+yksikään | not a single |  | With a negation: "yksikään … ei" = not a single one
+verkkokauppa | online shop |  | verkko "net" + kauppa "shop"
+soittaisi | would call | soittaa | Conditional
+perään | after |  | "soittaa perään" = to call to check on someone

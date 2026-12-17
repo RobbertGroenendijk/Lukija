@@ -36,10 +36,8 @@ hermostuneen | nervous | hermostunut | Genitive/accusative, agrees with "ilmeen"
 ilmeen | expression, look | ilme | Accusative
 tarjosi | offered | tarjota | Past tense, 3rd person singular
 hänelle | to him | hän | Allative
-kahvia | coffee | kahvi | Partitive: some coffee
 termospullosta | from a thermos flask | termospullo | Elative: "from inside"
 alkoivat | began | alkaa | Past tense, 3rd person plural
-jutella | to chat |  | Basic infinitive
 kertoi | told, said | kertoa | Past tense, 3rd person singular
 ennen | before, in the past
 veturinkuljettajana | as a train driver | veturinkuljettaja | Essive (-na): "as". veturi "locomotive" + kuljettaja "driver"

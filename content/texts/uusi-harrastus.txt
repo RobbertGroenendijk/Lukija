@@ -13,7 +13,6 @@ Aluksi soittaminen oli vaikeaa, ja sormet olivat kipeät. Naapurikaan ei ollut i
 Nyt hän osaa soittaa viisi laulua. Viime viikolla naapuri koputti oveen. Aino pelkäsi, että hän oli vihainen, mutta naapuri kysyi: "Voitko opettaa minuakin?"
 
 --- words ---
-aino | Aino | Aino | A woman's name
 uuden | a new | uusi | Accusative, agrees with "harrastuksen"
 harrastuksen | hobby | harrastus | Accusative
 kokeili | tried | kokeilla | Past tense, 3rd person singular
@@ -28,10 +27,8 @@ vaikeaa | difficult | vaikea | Partitive
 sormet | (her) fingers | sormi | Nominative plural
 kipeät | sore | kipeä | Plural, agrees with "sormet"
 naapurikaan | the neighbour … either | naapuri | -kaan with a negation: "not … either"
-iloinen | happy |  | Adjective
 harjoitteli | practised | harjoitella | Past tense, 3rd person singular
 joka | every |  | "joka päivä" = every day
-päivä | day
 töiden | work | työ | Genitive plural: "töiden jälkeen" = after work
 osaa | can, knows how to | osata | A skill you have learned
 soittaa | to play (an instrument) |  | Basic infinitive. Also "to call (by phone)"

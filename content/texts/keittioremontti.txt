@@ -38,13 +38,11 @@ kari | Kari | Kari | A man's name
 periaatteessa | in principle | periaate | Inessive
 samaa | the same | sama | Partitive: "olla samaa mieltä" = to agree
 mieltä | opinion, mind | mieli | Partitive: "olla samaa mieltä" = to agree
-kustannukset | the costs | kustannus | Nominative plural
 huolestuttavat | worry | huolestuttaa | Verb, 3rd person plural
 mistä | from where |  | Question word
 saamme | do we get | saada | Verb, 1st person plural
 rahat | the money | raha | Plural: the money needed for something
 voisimme | we could | voida | Conditional, 1st person plural
-osan | a part | osa | Accusative
 työstä | of the work | työ | Elative
 maalaaminen | painting |  | Noun made from maalata "to paint"
 purkaminen | demolition, taking apart |  | Noun made from purkaa "to dismantle"
@@ -56,7 +54,6 @@ kanssa | with |  | "miten X:n kanssa kävi" = how things went with X
 kävi | went, happened | käydä | Past tense
 piti | was supposed to | pitää | Past tense: "sen piti kestää" = it was supposed to take
 kestää | to take, to last |  | Basic infinitive
-viikkoa | weeks | viikko | Partitive singular after a number
 meni | took, went | mennä | Past tense: "siihen meni" = it took
 puoli | half |  | "puoli vuotta" = half a year
 opittu | learned | oppia | Passive: "Siitä on opittu" = Lessons have been learned
@@ -88,7 +85,6 @@ voitais < voisimme | we could | voida | Conditional passive used for "we": "me v
 osa < osan | a part |  | After a passive form the object has no -n
 muistaks < muistatko | do you remember | muistaa | Spoken question ending -ks
 kylppärin < kylpyhuoneen | the bathroom | kylppäri | Informal word, genitive
-viikkoo < viikkoa | weeks | viikko | In speech -oa becomes a long -oo
 tehdään < laadimme | we'll make | tehdä | Passive form used for "we"
 aikataulu < aikataulun | a schedule |  | After a passive form the object has no -n
 pyydetään < pyydämme | we'll ask for | pyytää | Passive form used for "we"

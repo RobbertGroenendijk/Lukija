@@ -73,8 +73,7 @@ to list a word that isn't there, or that means something else in that text.
 Run `npm run check-texts` afterwards. It reports words without a translation (these also stop `npm run build`) and
 gives tips, such as words that can move to the dictionary.
 
-The app only loads the list of texts at startup, and each text when it is opened. The built app then saves everything
-on the device in the background (`sw.js`), so it also works without internet. This needs https or localhost.
+The app only loads the list of texts at startup, and each text when it is opened or downloaded.
 
 ## Project layout
 

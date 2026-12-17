@@ -1,0 +1,72 @@
+title: Museovahti
+subtitle: The museum guard
+level: C2
+type: story
+topics: culture, work
+cover: museovahti
+
+--- text ---
+Museovahti Aarne on viettänyt saman maalauksen äärellä enemmän aikaa kuin kukaan muu, taiteilija itse mukaan lukien. Kävijät viipyvät teoksen edessä keskimäärin puoli minuuttia, josta valtaosa kuluu nimilapun tavaamiseen.
+
+Aarne ei ole lukenut taidehistoriaa, mutta hän tietää, miten marraskuun harmaus syventää taulun sinisen lähes mustaksi ja kuinka maaliskuussa sen oikeaan laitaan syttyy keltainen, jota mikään luettelo ei mainitse.
+
+Kerran eräs tutkija tiedusteli häneltä ohimennen, eikö työ käy pitkästyttäväksi. Aarne harkitsi kysymystä tovin. "Taulu ei ole vielä toistanut itseään", hän vastasi, "joten olisi epäkohteliasta kyllästyä ensin."
+
+--- words ---
+museovahti | museum guard |  | museo "museum" + vahti "guard"
+aarne | Aarne | Aarne | A man's name
+viettänyt | spent | viettää | Past participle: "on viettänyt" = has spent
+saman | the same | sama | Genitive, agrees with "maalauksen"
+maalauksen | painting | maalaus | Genitive, before "äärellä"
+äärellä | by, in front of |  | Postposition after a genitive: being close to something, often absorbed in it
+aikaa | time | aika | Partitive
+muu | else |  | "kukaan muu" = anyone else
+taiteilija | the artist
+mukaan | along |  | "mukaan lukien" = including
+lukien | counting | lukea | "mukaan lukien" = including
+kävijät | visitors | kävijä | Nominative plural. From käydä "to visit"
+viipyvät | linger, stay | viipyä | Verb, 3rd person plural
+teoksen | the work | teos | Genitive, before "edessä". A work of art
+keskimäärin | on average |  | Adverb
+puoli | half |  | "puoli minuuttia" = half a minute
+minuuttia | a minute | minuutti | Partitive
+josta | of which | joka | Relative pronoun, elative
+valtaosa | the greater part |  | valta "power" + osa "part"
+kuluu | is spent, passes | kulua | Verb, 3rd person singular. "kulua johonkin" = to be spent on something
+nimilapun | the label | nimilappu | Genitive. nimi "name" + lappu "slip of paper". Consonant change pp → p
+tavaamiseen | on spelling out | tavaaminen | Illative. Noun made from tavata "to spell, to read syllable by syllable"
+lukenut | studied, read | lukea | Past participle: "ei ole lukenut" = has not studied
+taidehistoriaa | art history | taidehistoria | Partitive
+tietää | knows |  | Verb, 3rd person singular
+marraskuun | November's | marraskuu | Genitive
+harmaus | greyness |  | Noun from harmaa "grey"
+syventää | deepens |  | Verb, 3rd person singular. From syvä "deep"
+taulun | the painting's | taulu | Genitive
+sinisen | blue | sininen | Accusative, used as a noun: "the blue"
+mustaksi | to black | musta | Translative: what something turns into
+maaliskuussa | in March | maaliskuu | Inessive
+oikeaan | on the right | oikea | Illative, agrees with "laitaan"
+laitaan | edge | laita | Illative
+syttyy | lights up | syttyä | Verb, 3rd person singular
+keltainen | a yellow |  | Used as a noun here
+mikään | no, not any |  | With a negation: "mikään luettelo ei" = no catalogue
+luettelo | catalogue
+mainitse | mention(s) | mainita | Negative form: "ei mainitse" = does not mention
+kerran | once |  | Adverb
+eräs | a certain |  | Used for a person or thing you do not specify
+tutkija | researcher
+tiedusteli | enquired | tiedustella | Past tense, 3rd person singular. More formal than "kysyi"
+häneltä | of him | hän | Ablative: the person you ask
+ohimennen | in passing |  | Adverb. ohi "past" + mennen "going"
+eikö | whether … not | ei | ei + question suffix -kö
+työ | the work
+käy | become | käydä | Negative form: "eikö käy" = doesn't it become
+pitkästyttäväksi | boring | pitkästyttävä | Translative: "käydä joksikin" = to become something
+harkitsi | considered | harkita | Past tense, 3rd person singular
+kysymystä | the question | kysymys | Partitive
+tovin | for a while | tovi | Accusative: duration. A slightly old-fashioned word for a short time
+taulu | the painting
+toistanut | repeated | toistaa | Past participle: "ei ole toistanut" = has not repeated
+itseään | itself | itse | Partitive + -än
+epäkohteliasta | impolite | epäkohtelias | Partitive. epä- "im-, un-" + kohtelias "polite"
+kyllästyä | to get bored |  | Basic infinitive

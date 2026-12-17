@@ -16,23 +16,19 @@ Ulkona sataa lunta. Ihmiset kävelevät nopeasti, koska on kylmä. Minä en kiir
 helsingissä | in Helsinki | Helsinki | Inessive case (-ssä): "in". Note the consonant change k → g
 joka | every |  | "joka aamu" = every morning
 aamu | morning
-menen | I go | mennä | Verb, 1st person singular
 kahvilaan | to the café | kahvila | Illative case (-Vn): "into / to"
 kahvila | café
 on | is | olla | Verb "to be", 3rd person singular. "on kylmä" = it is cold
-pieni | small |  | Adjective
 hyvin | very; well |  | Adverb
 kodikas | cosy, homely |  | Adjective, from koti "home"
 tilaan | I order | tilata | Verb, 1st person singular
 kupin | a cup (of) | kuppi | Accusative/genitive (-n). Consonant change pp → p
 kahvia | (some) coffee | kahvi | Partitive case (-a): used for an unspecified amount
 korvapuustin | a cinnamon bun | korvapuusti | Accusative (-n). Literally "ear slap" – a Finnish cinnamon roll
-istun | I sit | istua | Verb, 1st person singular
 ikkunan | of the window | ikkuna | Genitive (-n), used with the postposition "vieressä"
 vieressä | next to, beside |  | Postposition, follows a genitive: "ikkunan vieressä" = next to the window
 katson | I watch, I look at | katsoa | Verb, 1st person singular
 ihmisiä | people | ihminen | Partitive plural (-iä)
-ulkona | outside |  | Adverb
 sataa | it is snowing / raining |  | Lit. "falls (from the sky)": "sataa lunta" = it is snowing
 ihmiset | the people | ihminen | Nominative plural (-t)
 kävelevät | (they) walk | kävellä | Verb, 3rd person plural
@@ -40,6 +36,5 @@ nopeasti | quickly | nopea | Adverb (-sti), from nopea "fast"
 kylmä | cold |  | Adjective
 en | (I) do not | ei | Negative verb, 1st person singular: "en kiirehdi" = I don't hurry
 kiirehdi | hurry | kiirehtiä | Negative form of the verb (used after en/et/ei…)
-juon | I drink | juoda | Verb, 1st person singular
 luen | I read | lukea | Verb, 1st person singular. Consonant change k → –
 kirjaa | a book | kirja | Partitive (-a): the reading is ongoing

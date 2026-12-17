@@ -1,0 +1,57 @@
+title: Isoäidin resepti
+subtitle: Grandmother's recipe
+level: B1
+type: story
+topics: food, family
+cover: isoaidin-resepti
+
+--- text ---
+Isoäitini leipoi maailman parhaan mustikkapiirakan. Hän ei koskaan käyttänyt reseptiä, vaan sanoi aina, että kädet muistavat.
+
+Viime kesänä halusin oppia leipomaan samanlaisen piirakan. Soitin isoäidille ja kysyin, kuinka paljon jauhoja tarvitaan. "Sopivasti", hän vastasi. Entä sokeria? "Sen verran, että maistuu hyvältä."
+
+Ensimmäinen piirakkani paloi, ja toinen oli liian makea. Kolmannen vein isoäidille maistettavaksi. Hän söi palan hiljaa ja hymyili. "Nyt sinunkin kätesi muistavat", hän sanoi.
+
+--- words ---
+isoäitini | my grandmother | isoäiti | iso "big" + äiti "mother". -ni means "my"
+leipoi | used to bake, baked | leipoa | Past tense, 3rd person singular
+maailman | the world's | maailma | Genitive
+parhaan | best | paras | Accusative, superlative of hyvä
+mustikkapiirakan | blueberry pie | mustikkapiirakka | Accusative. mustikka "bilberry, blueberry" + piirakka "pie"
+koskaan | never |  | "ei koskaan" = never
+käyttänyt | used | käyttää | Past participle: "ei käyttänyt" = did not use
+reseptiä | a recipe | resepti | Partitive, used with a negation
+kädet | (the) hands | käsi | Nominative plural
+muistavat | remember | muistaa | Verb, 3rd person plural
+viime | last |  | Never changes its form
+kesänä | summer | kesä | Essive, used for time
+oppia | to learn |  | Basic infinitive
+leipomaan | to bake | leipoa | -maan form, used after "oppia"
+samanlaisen | the same kind of | samanlainen | Accusative
+piirakan | pie | piirakka | Accusative. Consonant change kk → k
+soitin | I called | soittaa | Past tense, 1st person singular. Consonant change tt → t
+isoäidille | (to) grandmother | isoäiti | Allative. Consonant change t → d
+kysyin | I asked | kysyä | Past tense, 1st person singular
+jauhoja | flour | jauho | Partitive plural. Flour is usually plural in Finnish
+tarvitaan | is needed | tarvita | Passive, present tense
+sopivasti | a suitable amount | sopiva | Adverb. Typical answer of an experienced baker
+sokeria | sugar | sokeri | Partitive
+sen | that | se | "sen verran" = that much
+verran | the amount of |  | "sen verran, että" = enough that
+maistuu | it tastes | maistua | Verb, 3rd person singular
+hyvältä | good | hyvä | Ablative, used with "maistua" (to taste)
+ensimmäinen | first |  | Ordinal number
+piirakkani | my pie | piirakka | -ni means "my"
+paloi | burned | palaa | Past tense, 3rd person singular
+toinen | the second |  | Also "another, the other"
+liian | too |  | "liian makea" = too sweet
+makea | sweet |  | Adjective
+kolmannen | the third one | kolmas | Accusative
+vein | I took | viedä | Past tense, 1st person singular
+maistettavaksi | to taste | maistaa | "viedä maistettavaksi" = to take to someone for tasting
+söi | ate | syödä | Past tense, 3rd person singular
+palan | a piece | pala | Accusative
+hiljaa | quietly |  | Adverb
+hymyili | smiled | hymyillä | Past tense, 3rd person singular
+sinunkin | your … too | sinä | Genitive + -kin "too"
+kätesi | your hands | käsi | Here plural. -si means "your"

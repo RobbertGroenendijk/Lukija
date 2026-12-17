@@ -97,15 +97,12 @@ sitä | it | se | Partitive of se
 seuraavassa | next | seuraava | Inessive, agrees with "tiimipalaverissa"
 tiimipalaverissa | in the team meeting | tiimipalaveri | Inessive
 pahimmassa | worst | pahin | Inessive: "pahimmassa tapauksessa" = at worst
-tapauksessa | case | tapaus | Inessive
 saamme | we get | saada | "saada aikaan" = to bring about, to cause
-ainakin | at least |  | Adverb
 aikaan | about (bring about) |  | "saada aikaan jotakin" = to bring something about
 kiivaan | heated, fierce | kiivas | Accusative, agrees with "keskustelun"
 keskustelun | discussion | keskustelu | Accusative
 sopii | sounds good, suits (me) | sopia | "Sopii." = OK, sounds good
 valmistelen | I'll prepare | valmistella | Verb, 1st person singular (present tense also expresses the future)
-muutaman | a few | muutama | Accusative
 perustellun | well-founded, reasoned | perusteltu | Accusative, agrees with "esimerkin"
 esimerkin | example | esimerkki | Accusative
 ettei | so that … not | että + ei | Contraction of "että ei"

@@ -52,7 +52,6 @@ ymmärrykseksi | understanding | ymmärrys | Translative, after "kutsua"
 digitaalinen | digital |  | Adjective
 aikakausi | era |  | aika "time" + kausi "period"
 koettelee | tests, strains | koetella | Verb, 3rd person singular
-tätä | this | tämä | Partitive
 hienovaraista | delicate | hienovarainen | Partitive
 tasapainoa | balance | tasapaino | Partitive. tasa- "even" + paino "weight"
 harkitsematon | ill-considered |  | The ending -maton means "un-, not done"

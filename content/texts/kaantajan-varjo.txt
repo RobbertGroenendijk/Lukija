@@ -1,0 +1,68 @@
+title: Kääntäjän varjo
+subtitle: The translator's shadow
+level: C2
+type: story
+topics: culture, work
+cover: kaantajan-varjo
+
+--- text ---
+Kääntäjän työstä sanotaan, että se on onnistunut silloin, kun sitä ei huomaa. Lukija kiittää kirjailijaa tyylistä, jonka jokaisen sanan on tosiasiassa valinnut joku toinen.
+
+Näkymättömyys on kuitenkin harhaa. Kahden lähes samaa merkitsevän sanan välissä kääntäjä punnitsee sointia, painoa ja aikakautta, ja jokainen ratkaisu kallistaa lausetta hänen oman korvansa suuntaan. Uskollisuus ei ole orjallisuutta vaan herkkyyttä sille, mikä tekstissä on jätetty sanomatta.
+
+Ehkä kääntäjä onkin kuin pianisti, joka soittaa toisen säveltämää musiikkia. Nuotit ovat kaikille samat, mutta kukaan ei väittäisi, ettei soittajalla ole väliä.
+
+--- words ---
+kääntäjän | a translator's | kääntäjä | Genitive. From kääntää "to turn, to translate"
+työstä | about the work | työ | Elative: "about"
+sanotaan | it is said | sanoa | Passive, present tense
+onnistunut | successful |  | Participle of onnistua "to succeed"
+silloin | then |  | "silloin, kun" = at the moment when
+huomaa | notice | huomata | Negative form. Without a subject: "one does not notice"
+lukija | the reader
+kiittää | thanks, praises |  | Verb, 3rd person singular. "kiittää jostakin" = to thank for something
+kirjailijaa | the author | kirjailija | Partitive
+tyylistä | for a style | tyyli | Elative: what you give thanks for
+jonka | of which | joka | Relative pronoun, genitive
+jokaisen | every | jokainen | Accusative, agrees with "sanan"
+sanan | word | sana | Accusative, later genitive: "kahden sanan välissä" = between two words
+tosiasiassa | in fact |  | tosi "true" + asia "matter"
+valinnut | chosen | valita | Past participle: "on valinnut" = has chosen
+toinen | else, other |  | "joku toinen" = someone else
+näkymättömyys | invisibility |  | Noun from näkymätön "invisible"
+harhaa | an illusion | harha | Partitive
+kahden | two | kaksi | Genitive
+merkitsevän | meaning | merkitä | Participle, genitive: "samaa merkitsevä" = having the same meaning
+kääntäjä | the translator
+punnitsee | weighs | punnita | Verb, 3rd person singular
+sointia | sound, tone | sointi | Partitive
+painoa | weight | paino | Partitive
+aikakautta | period, era | aikakausi | Partitive. aika "time" + kausi "period"
+ratkaisu | decision, solution
+kallistaa | tilts |  | Verb, 3rd person singular
+lausetta | the sentence | lause | Partitive
+oman | own | oma | Genitive
+korvansa | ear's | korva | Genitive + -nsa: "hänen oman korvansa" = of his or her own ear
+suuntaan | towards, in the direction of | suunta | Illative
+uskollisuus | faithfulness |  | Noun from uskollinen "faithful"
+orjallisuutta | slavishness | orjallisuus | Partitive. From orja "slave"
+herkkyyttä | sensitivity | herkkyys | Partitive. From herkkä "sensitive"
+sille | to that | se | Allative
+mikä | which, what |  | Relative pronoun
+tekstissä | in the text | teksti | Inessive
+jätetty | left | jättää | Passive past participle: "on jätetty" = has been left
+sanomatta | unsaid | sanoa | -matta form: "without saying"
+onkin | is in fact | olla | on + -kin: something newly realised
+kuin | like |  | Used in comparisons
+pianisti | a pianist
+soittaa | plays |  | Verb, 3rd person singular. Also "calls (on the phone)"
+toisen | by another | toinen | Genitive: the person who did it
+säveltämää | composed | säveltää | Agent participle, partitive: "toisen säveltämä" = composed by someone else
+musiikkia | music | musiikki | Partitive
+nuotit | the notes | nuotti | Nominative plural. Consonant change tt → t
+kaikille | for everyone | kaikki | Allative plural
+samat | the same | sama | Nominative plural
+kukaan | nobody |  | With a negation: "kukaan ei" = nobody
+väittäisi | would claim | väittää | Conditional
+soittajalla | the player | soittaja | Adessive: "jollakin on väliä" = someone matters
+väliä | importance | väli | Partitive: "ei ole väliä" = does not matter

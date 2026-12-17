@@ -16,10 +16,6 @@ Maanantaina puhelimessa odotti kahdeksankymmentä viestiä, joista vain kolme ol
 sanna | Sanna | Sanna | A woman's name
 vilkaisevansa | that she glanced at | vilkaista | Participle construction: "huomasi vilkaisevansa" = noticed that she was glancing
 puhelintaan | her phone | puhelin | Partitive + -an "her own"
-sata | a hundred |  | Number
-kertaa | times | kerta | Partitive singular after a number
-päivässä | a day, per day | päivä | Inessive
-päätti | decided | päättää | Past tense, 3rd person singular
 tehdä | to do |  | "tehdä koe" = to do an experiment
 kokeen | an experiment | koe | Accusative. Also "exam"
 sulki | shut | sulkea | Past tense, 3rd person singular
@@ -31,7 +27,6 @@ kertoi | told | kertoa | Past tense, 3rd person singular
 läheisilleen | to her loved ones | läheinen | Allative plural + -en "her own"
 tavoitettavissa | reachable, available | tavoittaa | Passive participle: "can be reached"
 lauantaiaamu | Saturday morning |  | lauantai "Saturday" + aamu "morning"
-tuntui | felt | tuntua | Past tense, 3rd person singular
 oudolta | strange | outo | Ablative, after "tuntua". Consonant change t → d
 käsi | (her) hand
 hakeutui | found its way | hakeutua | Past tense: to move towards something as if by itself
@@ -39,9 +34,7 @@ tyhjään | (into the) empty | tyhjä | Illative, agrees with "taskuun"
 taskuun | pocket | tasku | Illative: "into"
 hiljaisuus | the silence |  | From hiljainen "quiet"
 ahdistavaa | oppressive, distressing | ahdistava | Partitive
-iltapäivällä | in the afternoon | iltapäivä | Adessive, used for time
 muuttui | changed | muuttua | Past tense, 3rd person singular
-luki | read | lukea | Past tense, 3rd person singular
 romaanin | a novel | romaani | Accusative
 loppuun | to the end | loppu | Illative: "lukea loppuun" = to finish reading
 leipoi | baked | leipoa | Past tense, 3rd person singular

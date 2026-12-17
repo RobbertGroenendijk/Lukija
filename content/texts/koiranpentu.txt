@@ -1,0 +1,98 @@
+title: Koiranpentu
+subtitle: The puppy
+level: B2
+type: conversation
+topics: family
+cover: koiranpentu
+
+--- text ---
+Milla: Isä, voisimmeko ottaa koiranpennun? Lupaan ulkoiluttaa sitä joka päivä.
+Isä: Lupasit samaa marsusta, ja arvaa, kuka sen häkin siivosi.
+Milla: Olin silloin yhdeksän! Nyt olen neljätoista ja paljon vastuullisempi.
+Isä: Koira elää jopa viisitoista vuotta. Kuka siitä huolehtii, kun lähdet opiskelemaan?
+Milla: No, sinä jäät eläkkeelle suunnilleen silloin. Tarvitset jonkun, joka vie sinut lenkille.
+Isä: Olet selvästi valmistellut perustelusi huolellisesti.
+Milla: Olen myös laskenut ruoan ja eläinlääkärin kustannukset. Voin maksaa osan viikkorahastani.
+Isä: Tehdään näin: hoidat ensin naapurin koiraa kuukauden. Jos innostus kestää sateessakin, puhutaan asiasta uudelleen.
+Milla: Sovittu! Aloitan jo huomenna, vaikka sataisi räntää.
+
+--- spoken ---
+Milla: Isä, voitaisko me ottaa koiranpentu? Mä lupaan ulkoiluttaa sitä joka päivä.
+Isä: Sä lupasit samaa marsusta, ja arvaa, kuka sen häkin siivos.
+Milla: Mä olin sillon yheksän! Nyt mä oon neljätoista ja paljon vastuullisempi.
+Isä: Koira elää jopa viistoista vuotta. Kuka siitä huolehtii, kun sä lähdet opiskelemaan?
+Milla: No, sä jäät eläkkeelle suunnilleen sillon. Sä tarviit jonkun, joka vie sut lenkille.
+Isä: Sä oot selvästi valmistellu sun perustelut huolella.
+Milla: Mä oon myös laskenu ruuan ja eläinlääkärin kustannukset. Mä voin maksaa osan mun viikkorahasta.
+Isä: Tehdään näin: sä hoidat ensin naapurin koiraa kuukauden. Jos innostus kestää sateessakin, puhutaan asiasta uudestaan.
+Milla: Sovittu! Mä alotan jo huomenna, vaikka satais räntää.
+
+--- words ---
+milla | Milla | Milla | A girl's or woman's name
+voisimmeko | could we | voida | Conditional, 1st person plural + question suffix -ko
+ottaa | to take, to get |  | Basic infinitive
+koiranpennun | a puppy | koiranpentu | Accusative. koira "dog" + pentu "young animal". Consonant change nt → nn
+lupaan | I promise | luvata | Verb, 1st person singular. Consonant change v → p
+ulkoiluttaa | to walk (a dog) |  | Basic infinitive. From ulkona "outside"
+joka | every; who |  | "joka päivä" = every day. Also the relative pronoun "who, which"
+lupasit | you promised | luvata | Past tense, 2nd person singular
+marsusta | about the guinea pig | marsu | Elative: "about"
+arvaa | guess | arvata | Imperative, to one person
+häkin | cage | häkki | Accusative. Consonant change kk → k
+yhdeksän | nine |  | Number
+neljätoista | fourteen |  | Number
+vastuullisempi | more responsible | vastuullinen | Comparative. From vastuu "responsibility"
+koira | a dog
+viisitoista | fifteen |  | Number
+siitä | (of) it | se | Elative: "huolehtia jostakin" = to look after something
+huolehtii | will look after | huolehtia | Verb, 3rd person singular. Finnish has no separate future tense
+lähdet | you leave | lähteä | Verb, 2nd person singular. Consonant change t → d
+opiskelemaan | to study | opiskella | -maan form: going somewhere to do something
+no | well
+jäät | you'll retire; you stay | jäädä | "jäädä eläkkeelle" = to retire
+eläkkeelle | into retirement | eläke | Allative. Literally "onto a pension"
+suunnilleen | roughly |  | Adverb
+tarvitset | you need | tarvita | Verb, 2nd person singular
+jonkun | someone | joku | Accusative
+vie | takes | viedä | Verb, 3rd person singular
+sinut | you | sinä | Accusative
+lenkille | for a walk, for a run | lenkki | Allative. Consonant change kk → k
+valmistellut | prepared | valmistella | Past participle: "olet valmistellut" = you have prepared
+perustelusi | your arguments | perustelu | Here plural. -si means "your"
+laskenut | calculated | laskea | Past participle: "olen laskenut" = I have calculated
+ruoan | of the food | ruoka | Genitive. The k disappears
+eläinlääkärin | of the vet | eläinlääkäri | Genitive. eläin "animal" + lääkäri "doctor"
+maksaa | to pay |  | Basic infinitive
+viikkorahastani | from my pocket money | viikkoraha | Elative + -ni "my". viikko "week" + raha "money"
+tehdään | let's do | tehdä | Passive form, used for "let's"
+näin | like this |  | Adverb
+naapurin | the neighbour's | naapuri | Genitive
+koiraa | dog | koira | Partitive: an ongoing activity
+kuukauden | for a month | kuukausi | Accusative: duration
+innostus | the enthusiasm
+kestää | lasts |  | Verb, 3rd person singular
+sateessakin | even in the rain | sade | Inessive + -kin "even, too"
+puhutaan | let's talk | puhua | Passive form, used for "let's"
+asiasta | about it | asia | Elative: "about"
+uudelleen | again |  | Adverb
+aloitan | I'll start | aloittaa | Verb, 1st person singular. Consonant change tt → t
+vaikka | even if |  | Conjunction
+sataisi | it rained, it fell | sataa | Conditional. Finnish has no word for "it" here
+räntää | sleet | räntä | Partitive
+
+--- spoken words ---
+voitaisko < voisimmeko | could we | voida | Passive conditional, used with "me" in speech
+koiranpentu < koiranpennun | a puppy | koiranpentu | With the passive form, the object has no ending
+siivos < siivosi | cleaned | siivota | Past tense: the final -i is dropped in speech
+yheksän < yhdeksän | nine | yhdeksän | The d is dropped in speech
+viistoista < viisitoista | fifteen | viisitoista | Spoken short form
+tarviit < tarvitset | you need | tarvita | Spoken form of "tarvitset"
+sut < sinut | you | sinä | Accusative
+valmistellu < valmistellut | prepared | valmistella | The final -t is dropped in speech
+perustelut < perustelusi | arguments | perustelu | Speech says "sun perustelut" without the ending -si
+huolella < huolellisesti | carefully | huoli | Literally "with care"
+laskenu < laskenut | calculated | laskea | The final -t is dropped in speech
+ruuan < ruoan | of the food | ruoka | Genitive. Also accepted in writing
+viikkorahasta < viikkorahastani | from pocket money | viikkoraha | Speech says "mun viikkorahasta" without the ending -ni
+alotan < aloitan | I'll start | aloittaa | The i in -oi- is dropped in speech
+satais < sataisi | it rained, it fell | sataa | Conditional: the final -i is dropped in speech

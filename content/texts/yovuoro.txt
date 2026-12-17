@@ -1,0 +1,56 @@
+title: Yövuoro
+subtitle: The night shift
+level: B2
+type: story
+topics: work, health
+cover: yovuoro
+
+--- text ---
+Kun kaupunki hiljenee, Saaran työpäivä alkaa. Hän on työskennellyt sairaalan yövuorossa jo kymmenen vuotta, eikä hän vaihtaisi sitä päivätyöhön.
+
+Öisin käytävillä kuuluu vain laitteiden tasainen ääni. Potilaat, jotka eivät saa unta, haluavat usein jutella. Monet kertovat pimeässä asioita, joita he eivät sanoisi päivänvalossa edes läheisilleen.
+
+Aamulla Saara pyöräilee kotiin vastavirtaan: muut kiirehtivät töihin, kun hän haaveilee sängystä. Väsymyksestä huolimatta hän pysähtyy usein sillalle katsomaan auringonnousua. Se on hänen iltansa, ja se on joka kerta erilainen.
+
+--- words ---
+hiljenee | grows quiet | hiljetä | Verb, 3rd person singular. From hiljainen "quiet"
+saaran | Saara's | Saara | Genitive. A woman's name
+työpäivä | working day |  | työ "work" + päivä "day"
+sairaalan | of a hospital | sairaala | Genitive
+yövuorossa | on the night shift | yövuoro | Inessive. yö "night" + vuoro "shift, turn"
+vaihtaisi | would (not) exchange | vaihtaa | Conditional, 3rd person singular
+päivätyöhön | for a day job | päivätyö | Illative: "vaihtaa johonkin" = to exchange for something
+käytävillä | in the corridors | käytävä | Adessive plural
+kuuluu | is heard | kuulua | Verb, 3rd person singular. Also "belongs"
+laitteiden | of the machines | laite | Genitive plural
+tasainen | steady, even |  | Adjective
+ääni | sound |  | Also "voice"
+potilaat | patients | potilas | Nominative plural
+saa | get | saada | Negative form: "eivät saa unta" = cannot fall asleep
+unta | sleep | uni | Partitive. Also "dream"
+haluavat | want | haluta | Verb, 3rd person plural
+monet | many (people) | moni | Nominative plural
+kertovat | tell | kertoa | Verb, 3rd person plural
+pimeässä | in the dark | pimeä | Inessive
+asioita | things | asia | Partitive plural
+sanoisi | would (not) say | sanoa | Conditional
+päivänvalossa | in daylight | päivänvalo | Inessive
+edes | even |  | Used with a negation
+läheisilleen | to those close to them | läheinen | Allative plural + -en "their own"
+saara | Saara | Saara | A woman's name
+pyöräilee | cycles | pyöräillä | Verb, 3rd person singular
+vastavirtaan | against the current |  | vasta- "against" + virta "stream"
+muut | the others | muu | Nominative plural
+kiirehtivät | hurry | kiirehtiä | Verb, 3rd person plural
+haaveilee | dreams of, longs for | haaveilla | Verb, 3rd person singular. Used with the elative
+sängystä | of (her) bed | sänky | Elative. Consonant change nk → ng
+väsymyksestä | (her) tiredness | väsymys | Elative, before "huolimatta"
+huolimatta | despite |  | Postposition after the elative
+pysähtyy | stops | pysähtyä | Verb, 3rd person singular
+sillalle | on the bridge | silta | Allative. Consonant change lt → ll
+katsomaan | to watch | katsoa | -maan form: going or stopping to do something
+auringonnousua | the sunrise | auringonnousu | Partitive. aurinko "sun" + nousu "rise"
+iltansa | evening | ilta | -nsa: "hänen iltansa" = her evening
+joka | every |  | Never changes its form in this meaning
+kerta | time |  | "joka kerta" = every time
+erilainen | different |  | Adjective

@@ -1,0 +1,94 @@
+title: Uutisista
+subtitle: About the news
+level: C1
+type: conversation
+topics: ideas
+cover: uutisista
+
+--- text ---
+Noora: Olen lopettanut uutisten seuraamisen lähes kokonaan. Jatkuva kriisien virta alkoi lamaannuttaa minua.
+Eero: Ymmärrän sinua, mutta eikö tietämättömyys ole vielä huolestuttavampaa? Demokratia edellyttää valistuneita kansalaisia.
+Noora: En puolusta tietämättömyyttä vaan valikointia. Luen kerran viikossa perusteellisen lehden sen sijaan, että selaisin otsikoita joka tunti.
+Eero: Se on itse asiassa järkevää. Otsikot on laadittu herättämään tunteita, ei lisäämään ymmärrystä.
+Noora: Niinpä. Huomasin tietäväni kaikesta vähän mutta en mistään kunnolla.
+Eero: Pelkään silti, että jotain olennaista menee sinulta ohi.
+Noora: Jos jotain todella merkittävää tapahtuu, kuulen siitä kyllä. Sinä nimittäin soitat minulle joka tapauksessa.
+Eero: Kieltämättä. Taidan toimia uutistoimistonasi ilman palkkaa.
+
+--- spoken ---
+Noora: Mä oon lopettanu uutisten seuraamisen melkein kokonaan. Jatkuva kriisien virta alko lamaannuttaa mua.
+Eero: Mä ymmärrän sua, mut eiks tietämättömyys oo vielä huolestuttavampaa? Demokratia edellyttää valistuneita kansalaisia.
+Noora: En mä puolusta tietämättömyyttä vaan valikointia. Mä luen kerran viikossa perusteellisen lehden sen sijaan, et mä selaisin otsikoita joka tunti.
+Eero: Se on itse asiassa järkevää. Otsikot on laadittu herättämään tunteita, ei lisäämään ymmärrystä.
+Noora: Niinpä. Mä huomasin, et mä tiedän kaikesta vähän mut en mistään kunnolla.
+Eero: Mä pelkään silti, et jotain olennaista menee sulta ohi.
+Noora: Jos jotain oikeesti merkittävää tapahtuu, mä kuulen siitä kyllä. Sä nimittäin soitat mulle joka tapauksessa.
+Eero: Kieltämättä. Mä taidan olla sun uutistoimisto ilman palkkaa.
+
+--- words ---
+lopettanut | stopped | lopettaa | Past participle: "olen lopettanut" = I have stopped
+uutisten | of the news | uutinen | Genitive plural
+seuraamisen | following | seuraaminen | Accusative. Noun made from seurata "to follow"
+kokonaan | completely |  | Adverb
+jatkuva | constant |  | Adjective
+kriisien | of crises | kriisi | Genitive plural
+virta | stream, flow
+lamaannuttaa | to paralyse |  | Basic infinitive
+eero | Eero | Eero | A man's name
+tietämättömyys | ignorance |  | Noun from tietämätön "unknowing"
+vielä | even, still |  | With a comparative: "even more"
+huolestuttavampaa | more worrying | huolestuttava | Comparative, partitive
+demokratia | democracy
+valistuneita | enlightened, informed | valistunut | Partitive plural
+kansalaisia | citizens | kansalainen | Partitive plural
+puolusta | defend | puolustaa | Negative form: "en puolusta" = I am not defending
+tietämättömyyttä | ignorance | tietämättömyys | Partitive
+valikointia | being selective | valikointi | Partitive. Noun from valikoida "to select"
+luen | I read | lukea | Verb, 1st person singular. The k disappears
+kerran | once |  | "kerran viikossa" = once a week
+perusteellisen | a thorough | perusteellinen | Accusative, agrees with "lehden"
+lehden | newspaper, magazine | lehti | Accusative. Consonant change ht → hd
+sijaan | instead |  | "sen sijaan, että" = instead of
+selaisin | I browsed | selata | Conditional, 1st person singular
+otsikoita | headlines | otsikko | Partitive plural
+joka | every |  | "joka tunti" = every hour; "joka tapauksessa" = in any case
+tunti | hour
+itse | itself |  | "itse asiassa" = actually, in fact
+asiassa | matter | asia | "itse asiassa" = actually, in fact
+järkevää | sensible | järkevä | Partitive. From järki "reason"
+otsikot | headlines | otsikko | Nominative plural. Consonant change kk → k
+laadittu | written, drawn up | laatia | Passive past participle: "on laadittu" = have been written
+herättämään | to arouse | herättää | -maan form. Literally "to wake"
+tunteita | emotions | tunne | Partitive plural
+lisäämään | to increase | lisätä | -maan form
+ymmärrystä | understanding | ymmärrys | Partitive
+huomasin | I noticed | huomata | Past tense, 1st person singular
+tietäväni | that I know | tietää | Participle + -ni: "huomasin tietäväni" = I noticed that I knew
+kaikesta | about everything | kaikki | Elative: "about"
+mistään | about anything | mikään | Elative, used with a negation
+pelkään | I am afraid | pelätä | Verb, 1st person singular
+olennaista | essential | olennainen | Partitive
+menee | goes | mennä | "mennä joltakulta ohi" = to pass someone by, to be missed
+sinulta | (from) you | sinä | Ablative
+ohi | past |  | "mennä ohi" = to pass by
+merkittävää | significant | merkittävä | Partitive
+tapahtuu | happens | tapahtua | Verb, 3rd person singular
+kuulen | I'll hear | kuulla | Verb, 1st person singular
+kyllä | all right, certainly |  | Here it adds reassurance
+nimittäin | you see, namely |  | Adverb: introduces an explanation
+soitat | you'll call | soittaa | Verb, 2nd person singular. Consonant change tt → t
+minulle | (to) me | minä | Allative
+tapauksessa | case | tapaus | Inessive: "joka tapauksessa" = in any case
+kieltämättä | undeniably |  | From kieltää "to deny" + -mättä "without"
+taidan | I think I, I seem to | taitaa | Verb, 1st person singular: softens what you say
+toimia | to act, to work |  | Basic infinitive
+uutistoimistonasi | as your news agency | uutistoimisto | Essive + -si "your". uutinen "news" + toimisto "office"
+palkkaa | pay | palkka | Partitive, after "ilman"
+
+--- spoken words ---
+lopettanu < lopettanut | stopped | lopettaa | The final -t is dropped in speech
+alko < alkoi | began | alkaa | Past tense: the final -i is dropped in speech
+tiedän < tietäväni | (I) know | tietää | Speech uses an ordinary "that" clause here
+sulta < sinulta | (from) you | sinä | Ablative
+mulle < minulle | (to) me | minä | Allative
+uutistoimisto < uutistoimistonasi | news agency | uutistoimisto | Speech says "sun uutistoimisto" without the ending -si

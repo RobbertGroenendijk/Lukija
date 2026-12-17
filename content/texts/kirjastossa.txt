@@ -1,0 +1,57 @@
+title: Kirjastossa
+subtitle: At the library
+level: A1
+type: conversation
+topics: culture
+cover: kirjastossa
+
+--- text ---
+Asiakas: Hei! Onko teillä kirjoja helpolla suomella?
+Virkailija: Hei! Kyllä on. Ne ovat tuolla, ikkunan vieressä.
+Asiakas: Kiitos. Kuinka monta kirjaa voin lainata?
+Virkailija: Voit lainata monta kirjaa. Onko sinulla kirjastokortti?
+Asiakas: Ei ole. Mitä se maksaa?
+Virkailija: Se on ilmainen. Mikä sinun nimesi on?
+Asiakas: Minun nimeni on Omar Ali.
+Virkailija: Selvä. Tässä on kortti. Laina-aika on neljä viikkoa.
+Asiakas: Kiitos paljon!
+
+--- spoken ---
+Asiakas: Moi! Onks teillä kirjoja helpolla suomella?
+Virkailija: Moi! Joo, on. Ne on tuolla, ikkunan vieressä.
+Asiakas: Kiitti. Kuinka monta kirjaa mä voin lainata?
+Virkailija: Sä voit lainata monta kirjaa. Onks sulla kirjastokorttii?
+Asiakas: Ei oo. Mitä se maksaa?
+Virkailija: Se on ilmanen. Mikä sun nimi on?
+Asiakas: Mun nimi on Omar Ali.
+Virkailija: Selvä. Täs on kortti. Laina-aika on neljä viikkoo.
+Asiakas: Kiitti paljon!
+
+--- words ---
+teillä | do you have (the library) | te | Adessive: "onko teillä" = do you have. Plural "you"
+kirjoja | books | kirja | Partitive plural: some books
+helpolla | in easy | helppo | Adessive, agrees with "suomella". Consonant change pp → p
+suomella | Finnish | suomi | Adessive: "helpolla suomella" = in easy Finnish
+virkailija | clerk |  | Someone who works at a service desk
+tuolla | over there |  | Adverb
+ikkunan | the window | ikkuna | Genitive, before "vieressä"
+monta | many | moni | Followed by the partitive singular: "monta kirjaa" = many books
+kirjaa | books | kirja | Partitive singular after "monta"
+voin | can I | voida | Verb, 1st person singular
+lainata | to borrow |  | Basic infinitive. Also "to lend"
+voit | you can | voida | Verb, 2nd person singular
+kirjastokortti | library card |  | kirjasto "library" + kortti "card"
+ilmainen | free |  | Free of charge
+sinun | your | sinä | Genitive
+nimesi | your name | nimi | -si means "your"
+nimeni | my name | nimi | -ni means "my"
+omar | Omar | Omar | A man's name
+ali | Ali | Ali | Here a surname
+kortti | a card
+laina-aika | the loan period |  | laina "loan" + aika "time"
+
+--- spoken words ---
+monta | many | moni | Followed by the partitive singular: "monta kirjaa" = many books
+kirjastokorttii < kirjastokorttia | library card | kirjastokortti | Partitive. In speech -ia becomes a long -ii
+ilmanen < ilmainen | free | ilmainen | The i in -ai- is dropped in speech
+täs < tässä | here | tämä | Spoken short form

@@ -1,0 +1,49 @@
+title: Kylässä
+subtitle: Visiting a friend
+level: A1
+type: conversation
+topics: freetime, food
+cover: kylassa
+
+--- text ---
+Mari: Hei, Liisa! Tervetuloa!
+Liisa: Hei! Kiitos. Sinulla on kaunis koti.
+Mari: Kiitos! Haluatko kahvia vai teetä?
+Liisa: Teetä, kiitos.
+Mari: Otatko maitoa tai sokeria?
+Liisa: Vähän maitoa, kiitos. Mikä tämä on?
+Mari: Se on pulla. Ota, ole hyvä!
+Liisa: Kiitos! Tämä on todella hyvää.
+Mari: Kiva kuulla. Haluatko toisen?
+Liisa: Kyllä, kiitos!
+
+--- spoken ---
+Mari: Moi, Liisa! Tervetuloo!
+Liisa: Moi! Kiitti. Sulla on kiva koti.
+Mari: Kiitti! Haluuks sä kahvii vai teetä?
+Liisa: Teetä, kiitos.
+Mari: Otaks sä maitoo tai sokerii?
+Liisa: Vähän maitoo, kiitos. Mikä tää on?
+Mari: Se on pulla. Ota vaan!
+Liisa: Kiitti! Tää on tosi hyvää.
+Mari: Kiva kuulla. Haluuks sä toisen?
+Liisa: Joo, kiitos!
+
+--- words ---
+koti | home
+haluatko | do you want | haluta | 2nd person singular + question suffix -ko
+teetä | tea | tee | Partitive: some tea
+otatko | do you take | ottaa | 2nd person singular + question suffix -ko. Consonant change tt → t
+sokeria | sugar | sokeri | Partitive: some sugar
+vähän | a little |  | Followed by the partitive: "vähän maitoa" = a little milk
+pulla | a sweet bun |  | Finnish coffee bread with cardamom
+ota | take | ottaa | Imperative: telling one person to do something
+ole | be | olla | "ole hyvä" = here you are, go ahead
+kiva | nice |  | Everyday word. "Kiva kuulla" = Nice to hear
+toisen | another one | toinen | Accusative. toinen also means "second"
+
+--- spoken words ---
+kahvii < kahvia | coffee | kahvi | In speech -ia becomes a long -ii
+otaks < otatko | do you take | ottaa | Spoken question ending -ks
+sokerii < sokeria | sugar | sokeri | In speech -ia becomes a long -ii
+vaan < vain | just, only | vain | "Ota vaan!" = Go ahead, take one!

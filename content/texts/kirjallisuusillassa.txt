@@ -41,7 +41,6 @@ mestariteokseksi | as a masterpiece | mestariteos | Translative (-ksi): "luonneh
 itsetarkoitukselliseksi | as self-indulgent | itsetarkoituksellinen | Translative. Literally "having itself as its purpose"
 kikkailuksi | as gimmickry | kikkailu | Translative. From kikkailla "to show off with tricks"
 kirjailija | author, writer |  | From kirja "book"
-myönnän | I admit | myöntää | Verb, 1st person singular. Consonant change nt → nn
 jälkimmäinen | the latter |  | Opposite: ensimmäinen "the former, the first"
 luonnehdinta | description, characterisation |  | From luonnehtia
 kirpaisi | stung, hurt | kirpaista | Verb, past tense: a short, sharp pain
@@ -73,7 +72,6 @@ kaikkea | all, anything | kaikki | Partitive: "kaikkea muuta kuin" = anything bu
 muuta | else, other | muu | Partitive
 kuin | than, but |  | "kaikkea muuta kuin X" = anything but X
 sattumaa | chance, coincidence | sattuma | Partitive
-halusin | I wanted | haluta | Past tense, 1st person singular
 kyseenalaistaa | to question, to challenge |  | Basic infinitive
 ajatuksen | the idea | ajatus | Accusative
 yhtenäisestä | (of a) unified, coherent | yhtenäinen | Elative, agrees with "minuudesta"

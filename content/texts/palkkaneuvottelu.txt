@@ -31,7 +31,6 @@ palkastasi | your salary | palkka | Elative + -si "your". Consonant change kk �
 mihin | on what | mikä | Illative: "perustaa johonkin" = to base on something
 perustat | do you base | perustaa | Verb, 2nd person singular
 pyyntösi | your request | pyyntö | Possessive ending -si: "your"
-riikka | Riikka | Riikka | A woman's name
 vastuualueeni | my area of responsibility | vastuualue | vastuu "responsibility" + alue "area" + -ni "my"
 laajentunut | expanded | laajentua | Past participle: "on laajentunut" = has expanded
 huomattavasti | considerably | huomattava | Adverb (-sti)
@@ -42,7 +41,6 @@ uudet | new | uusi | Plural object
 työntekijät | employees | työntekijä | Plural object. työ "work" + tekijä "doer"
 vastaan | I am responsible for | vastata | Verb, 1st person singular. "vastata jostakin" = to be responsible for
 käytännössä | in practice | käytäntö | Inessive. Consonant change nt → nn
-koko | the whole |  | Never changes its form
 asiakasprojektista | client project | asiakasprojekti | Elative, after "vastata"
 työsi | of your work | työ | Genitive + -si "your"
 laatu | quality
@@ -56,7 +54,6 @@ poikkeuksellisen | exceptionally | poikkeuksellinen | The genitive of an adjecti
 tiukka | tight |  | Adjective
 tilanteen | the situation | tilanne | Accusative
 palkkani | my salary | palkka | Possessive ending -ni: "my"
-selvästi | clearly | selvä | Adverb (-sti)
 alan | of the industry | ala | Genitive
 keskitasoa | the average level | keskitaso | Partitive: a comparison without "kuin"
 alempi | lower |  | Comparative: "keskitasoa alempi" = lower than average

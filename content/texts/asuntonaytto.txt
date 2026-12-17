@@ -56,7 +56,6 @@ pitää | to keep, to have |  | Here "to keep (a pet)"
 lemmikkejä | pets | lemmikki | Partitive plural
 rauhallinen | calm |  | Adjective
 sopii | is fine, suits | sopia | Verb, 3rd person singular
-milloin | when |  | Question word
 haluaisit | would you like | haluta | Conditional, 2nd person singular
 muuttaa | to move (in) |  | Basic infinitive
 mieluiten | preferably |  | Superlative adverb
@@ -85,7 +84,6 @@ hiljasta < hiljaista | quiet | hiljainen | The i in -ai- is dropped in speech
 sisältyyks < sisältyykö | is (it) included | sisältyä | Spoken question ending -ks
 pitää | must, has to; to keep |  | "pitää tehdä" = has to be made. "pitää lemmikkejä" = to keep pets
 saaks < saako | is it allowed, may one | saada | Spoken question ending -ks
-millon < milloin | when | milloin | The i in -oi- is dropped in speech
 haluisit < haluaisit | would you like | haluta | Conditional, shortened in speech
 takuuvuokra < vuokravakuus | rental deposit |  | The everyday word. takuu "guarantee" + vuokra "rent"
 kahen < kahden | of two | kaksi | The d is often dropped in speech

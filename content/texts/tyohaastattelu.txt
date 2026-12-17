@@ -78,7 +78,6 @@ aikatauluihin | (to) schedules | aikataulu | Illative plural. aika "time" + taul
 kiireisinä | busy | kiireinen | Essive plural: "kiireisinä aikoina" = at busy times
 aikoina | (at) times | aika | Essive plural: time expression
 priorisoin | I prioritise | priorisoida | Verb, 1st person singular
-huolellisesti | carefully | huolellinen | Adverb (-sti)
 kerron | I tell, I say | kertoa | Verb, 1st person singular. Consonant change rt → rr
 avoimesti | openly | avoin | Adverb (-sti)
 ehdi | have time (to) | ehtiä | "ei ehdi valmistua ajallaan" = will not be finished in time
@@ -104,7 +103,6 @@ ohessa | alongside |  | Postposition: "työn ohessa" = alongside work
 --- spoken words ---
 kertoisitteks < kertoisitteko | would you tell (us) | kertoa | Polite conditional with the spoken question ending -ks
 vähän < hieman | a little, a bit |  | The everyday word; "hieman" is more formal
-miks < miksi | why | miksi | The final -i is dropped in speech
 joo < toki | yes, yeah |  | The everyday word for "yes"
 totta | true | tosi | "totta kai" = of course
 kai | probably, surely |  | "totta kai" = of course

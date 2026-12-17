@@ -1,0 +1,116 @@
+title: Unettomuudesta
+subtitle: About insomnia
+level: C1
+type: conversation
+topics: health
+cover: unettomuudesta
+
+--- text ---
+Riikka: Olen valvonut kolmatta yötä peräkkäin. Mitä kiivaammin yritän nukahtaa, sitä virkeämmäksi tulen.
+Sami: Se onkin unettomuuden ydin: unta ei voi pakottaa. Oletko kokeillut nousta ylös, jos uni ei tule puolessa tunnissa?
+Riikka: Olen, mutta päädyn aina vastaamaan sähköposteihin.
+Sami: Siinä tapauksessa ongelma saattaa piillä työssäsi eikä sängyssäsi.
+Riikka: Ehkä. Öisin mieleen nousevat kaikki ne asiat, joita en päivällä ehdi ajatella.
+Sami: Minua auttoi huolihetki: varaan illalla vartin, jonka aikana kirjoitan huoleni paperille. Sen jälkeen ne saavat odottaa aamuun.
+Riikka: Kuulostaa lähes liian yksinkertaiselta toimiakseen.
+Sami: Niin minäkin epäilin. Ellei se auta, kannattaa kääntyä lääkärin puoleen, sillä pitkittynyt univaje syö terveyttä.
+
+--- spoken ---
+Riikka: Mä oon valvonu kolmatta yötä peräkkäin. Mitä enemmän mä yritän nukahtaa, sitä virkeemmäks mä tuun.
+Sami: Se onkin unettomuuden ydin: unta ei voi pakottaa. Ooks sä kokeillu nousta ylös, jos uni ei tuu puolessa tunnissa?
+Riikka: Oon, mut mä päädyn aina vastaamaan sähköposteihin.
+Sami: Siinä tapauksessa ongelma voi olla sun työssä eikä sängyssä.
+Riikka: Ehkä. Öisin mieleen nousee kaikki ne asiat, joita mä en päivällä ehdi ajatella.
+Sami: Mua autto huolihetki: mä varaan illalla vartin, jonka aikana mä kirjotan mun huolet paperille. Sen jälkeen ne saa odottaa aamuun.
+Riikka: Kuulostaa melkein liian yksinkertaselta toimiakseen.
+Sami: Niin mäkin epäilin. Jos se ei auta, kannattaa mennä lääkäriin, koska pitkittyny univaje syö terveyttä.
+
+--- words ---
+valvonut | been awake | valvoa | Past participle: "olen valvonut" = I have been awake
+kolmatta | for the third | kolmas | Partitive: "kolmatta yötä" = for the third night now
+yötä | night | yö | Partitive
+peräkkäin | in a row |  | Adverb
+mitä | the (more) … | mikä | "mitä …, sitä …" = the more …, the more …
+kiivaammin | harder, more intensely | kiivaasti | Comparative adverb
+yritän | I try | yrittää | Verb, 1st person singular. Consonant change tt → t
+nukahtaa | to fall asleep |  | Basic infinitive
+sitä | the (more) | se | "mitä …, sitä …" = the more …, the more …
+virkeämmäksi | more wide awake | virkeä | Comparative, translative
+tulen | I become | tulla | Verb, 1st person singular. "tulla joksikin" = to become something
+sami | Sami | Sami | A man's name
+unettomuuden | of insomnia | unettomuus | Genitive. uni "sleep" + -ton "without"
+ydin | the core
+unta | sleep | uni | Partitive, used with a negation
+voi | (one) can | voida | Without a subject: "you can"
+pakottaa | to force |  | Basic infinitive
+kokeillut | tried | kokeilla | Past participle
+nousta | to get |  | Basic infinitive. "nousta ylös" = to get up
+ylös | up |  | Adverb
+uni | sleep |  | Also "dream"
+tule | come | tulla | Negative form: "ei tule" = does not come
+puolessa | half | puoli | Inessive: "puolessa tunnissa" = within half an hour
+tunnissa | an hour | tunti | Inessive. Consonant change nt → nn
+päädyn | I end up | päätyä | Verb, 1st person singular. Consonant change t → d
+vastaamaan | answering | vastata | -maan form, used after "päätyä"
+sähköposteihin | emails | sähköposti | Illative plural: "vastata johonkin" = to answer something
+siinä | in that | se | Inessive
+ongelma | the problem
+saattaa | may |  | Verb, 3rd person singular
+piillä | to lie (hidden) |  | Basic infinitive
+työssäsi | in your work | työ | Inessive + -si "your"
+sängyssäsi | in your bed | sänky | Inessive + -si "your". Consonant change nk → ng
+mieleen | to mind | mieli | Illative: "nousta mieleen" = to come to mind
+nousevat | come up, rise | nousta | Verb, 3rd person plural
+kaikki | all
+asiat | things | asia | Nominative plural
+päivällä | during the day | päivä | Adessive, used for time
+ehdi | have time | ehtiä | Negative form. Consonant change t → d
+ajatella | to think about |  | Basic infinitive
+auttoi | helped | auttaa | Past tense, 3rd person singular
+huolihetki | worry time |  | huoli "worry" + hetki "moment". A technique used against insomnia
+varaan | I set aside | varata | Verb, 1st person singular
+vartin | a quarter of an hour | vartti | Accusative. Consonant change tt → t
+jonka | which | joka | Relative pronoun, genitive: "jonka aikana" = during which
+kirjoitan | I write | kirjoittaa | Verb, 1st person singular. Consonant change tt → t
+huoleni | my worries | huoli | Here plural. -ni means "my"
+paperille | down on paper | paperi | Allative: movement onto
+saavat | can, are allowed to | saada | Verb, 3rd person plural. "ne saavat odottaa" = they will have to wait
+odottaa | to wait |  | Basic infinitive
+aamuun | until the morning | aamu | Illative
+liian | too |  | "too" as in "too simple"
+yksinkertaiselta | simple | yksinkertainen | Ablative, used with "kuulostaa" (to sound)
+toimiakseen | to work | toimia | "liian … toimiakseen" = too … to work
+niin | so, that |  | "Niin minäkin epäilin" = That's what I suspected, too
+minäkin | I, too | minä | minä + -kin "too"
+epäilin | suspected, doubted | epäillä | Past tense, 1st person singular
+ellei | if … not, unless | ellei | jos + ei
+auta | help | auttaa | Negative form. Consonant change tt → t
+kannattaa | it is worth |  | Without a subject: "you should"
+kääntyä | to turn |  | "kääntyä jonkun puoleen" = to turn to someone for help
+lääkärin | a doctor | lääkäri | Genitive, before "puoleen"
+puoleen | to |  | "kääntyä jonkun puoleen" = to turn to someone for help
+pitkittynyt | prolonged |  | Participle of pitkittyä "to drag on"
+univaje | lack of sleep |  | uni "sleep" + vaje "deficit"
+syö | eats away at | syödä | Verb, 3rd person singular
+terveyttä | (your) health | terveys | Partitive
+
+--- spoken words ---
+valvonu < valvonut | been awake | valvoa | The final -t is dropped in speech
+enemmän < kiivaammin | (the) more |  | Comparative of paljon. "mitä enemmän …, sitä …" = the more …, the …
+virkeemmäks < virkeämmäksi | more wide awake | virkeä | Comparative. -eä- becomes -ee-, and -ksi becomes -ks
+tuun < tulen | I become | tulla | Spoken short form
+kokeillu < kokeillut | tried | kokeilla | The final -t is dropped in speech
+tuu < tule | come | tulla | Spoken short form: "ei tuu" = does not come
+voi < saattaa | may, can | voida | Verb, 3rd person singular
+työssä < työssäsi | in (your) work | työ | Speech says "sun työssä" without the ending -si
+sängyssä < sängyssäsi | in bed | sänky | Inessive. Consonant change nk → ng
+nousee < nousevat | come up, rise | nousta | Speech uses the singular verb with a plural subject
+autto < auttoi | helped | auttaa | Past tense: the final -i is dropped in speech
+kirjotan < kirjoitan | I write | kirjoittaa | The i in -oi- is dropped in speech
+huolet < huoleni | worries | huoli | Nominative plural. Speech says "mun huolet" without the ending -ni
+saa < saavat | can, are allowed to | saada | Speech uses the singular verb with a plural subject
+yksinkertaselta < yksinkertaiselta | simple | yksinkertainen | The i in -ai- is dropped in speech
+mäkin < minäkin | I, too | minä | mä + -kin "too"
+mennä | to go |  | Basic infinitive. The written version says "kääntyä lääkärin puoleen"
+lääkäriin | to the doctor | lääkäri | Illative: movement to
+pitkittyny < pitkittynyt | prolonged | pitkittynyt | The final -t is dropped in speech

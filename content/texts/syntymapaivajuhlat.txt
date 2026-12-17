@@ -26,13 +26,10 @@ Noora: Mä en tarvii mitään. Tärkeintä on, et sä tuut.
 Timo: Okei, mut mä tuon silti pienen yllätyksen.
 
 --- words ---
-noora | Noora | Noora | A woman's name
 lauantaina | on Saturday | lauantai | Essive (-na), used for days
 syntymäpäivä | birthday |  | syntymä "birth" + päivä "day"
 haluatko | do you want | haluta | 2nd person singular + question ending -ko
-tulla | to come |  | Basic infinitive
 juhliin | to the party | juhlat | Illative plural
-timo | Timo | Timo | A man's name
 monelta | at what time | moni | Literally "at how many (o'clock)"
 juhlat | party |  | Always plural
 alkavat | begin | alkaa | Verb, 3rd person plural

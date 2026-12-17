@@ -1,0 +1,104 @@
+title: Kierrätyksestä
+subtitle: About recycling
+level: B2
+type: conversation
+topics: ideas, home
+cover: kierratyksesta
+
+--- text ---
+Leena: Miksi tämä jogurttipurkki on sekajätteessä? Sehän on muovia.
+Pekka: Purkki oli likainen, enkä jaksanut pestä sitä. Onko yhdellä purkilla muka väliä?
+Leena: Yksittäin ei ehkä, mutta jos kaikki ajattelisivat noin, mitään ei kierrätettäisi.
+Pekka: Myönnetään. Minua vain epäilyttää, päätyykö muovi lopulta kuitenkin poltettavaksi.
+Leena: Osa päätyy, mutta iso osa käytetään uudelleen. Nopea huuhtelu kylmällä vedellä riittää.
+Pekka: Hyvä on. Tarvitsisimme kuitenkin kunnolliset astiat, sillä nyt kaikki kasaantuu tiskipöydälle.
+Leena: Siinä olet oikeassa. Mitä jos tyhjentäisimme alakaapin ja hankkisimme sinne lajitteluastiat?
+Pekka: Sovittu, jos sinä viet lasit ja minä hoidan pullot.
+Leena: Tietenkin sinä hoidat pullot, niistähän saa rahaa!
+
+--- spoken ---
+Leena: Miks tää jogurttipurkki on sekajätteessä? Sehän on muovii.
+Pekka: Purkki oli likanen, enkä mä jaksanu pestä sitä. Onks yhdellä purkilla muka välii?
+Leena: Yksittäin ei ehkä, mut jos kaikki ajattelis noin, mitään ei kierrätettäis.
+Pekka: Myönnetään. Mua vaan epäilyttää, päätyyks muovi lopulta kuitenkin poltettavaks.
+Leena: Osa päätyy, mut iso osa käytetään uudestaan. Nopee huuhtelu kylmällä vedellä riittää.
+Pekka: No okei. Me tarvittais kuitenkin kunnon astiat, koska nyt kaikki kasaantuu tiskipöydälle.
+Leena: Siinä sä oot oikeessa. Mitä jos me tyhjennettäis alakaappi ja hankittais sinne lajitteluastiat?
+Pekka: Sovittu, jos sä viet lasit ja mä hoidan pullot.
+Leena: Tietty sä hoidat pullot, niistähän saa rahaa!
+
+--- words ---
+leena | Leena | Leena | A woman's name
+jogurttipurkki | yoghurt pot |  | jogurtti "yoghurt" + purkki "pot, jar"
+sekajätteessä | in the mixed waste | sekajäte | Inessive. seka- "mixed" + jäte "waste"
+sehän | it (after all) | se | se + -hän, which reminds the listener of something obvious
+muovia | plastic | muovi | Partitive: the material
+purkki | the pot, jar
+likainen | dirty |  | Adjective. From lika "dirt"
+enkä | and I … not | ei | en + -kä: "and … not"
+jaksanut | could be bothered | jaksaa | Past participle: "en jaksanut" = I couldn't be bothered
+pestä | to wash |  | Basic infinitive
+onko | does (it) have | olla | "onko jollakin väliä" = does something matter
+yhdellä | one | yksi | Adessive
+purkilla | pot | purkki | Adessive. Consonant change kk → k
+muka | supposedly |  | Shows that the speaker doubts it: "does it really …?"
+väliä | importance, matter | väli | Partitive. "Onko sillä väliä?" = Does it matter?
+yksittäin | individually |  | Adverb
+kaikki | everyone; everything
+ajattelisivat | thought | ajatella | Conditional, 3rd person plural
+noin | like that |  | Also "about, approximately"
+mitään | nothing, anything | mikään | Partitive, used with a negation
+kierrätettäisi | would be recycled | kierrättää | Passive conditional: "ei kierrätettäisi" = would not be recycled
+myönnetään | granted | myöntää | Passive form: "it is admitted", used for "I admit it"
+epäilyttää | makes (me) doubt |  | "minua epäilyttää" = I have my doubts. The person is in the partitive
+päätyykö | whether (it) ends up | päätyä | 3rd person singular + question suffix -kö
+muovi | the plastic
+poltettavaksi | to be burned | polttaa | "päätyä poltettavaksi" = to end up being burned
+osa | part, some
+päätyy | ends up (there) | päätyä | Verb, 3rd person singular
+iso | a big |  | Adjective
+käytetään | is used | käyttää | Passive, present tense
+uudelleen | again |  | Adverb: "käyttää uudelleen" = to reuse
+nopea | a quick |  | Adjective
+huuhtelu | rinse |  | Noun from huuhdella "to rinse"
+kylmällä | with cold | kylmä | Adessive, agrees with "vedellä"
+vedellä | water | vesi | Adessive: the thing you use
+hyvä | all right, good |  | "Hyvä on" = All right then
+tarvitsisimme | we would need | tarvita | Conditional, 1st person plural
+kunnolliset | proper | kunnollinen | Nominative plural
+astiat | containers | astia | Nominative plural. Also "dishes"
+kasaantuu | piles up | kasaantua | Verb, 3rd person singular. From kasa "pile"
+tiskipöydälle | on the kitchen counter | tiskipöytä | Allative. tiski "washing-up" + pöytä "table"
+siinä | there, in that | se | "Siinä olet oikeassa" = You're right about that
+oikeassa | right | oikea | Inessive: "olla oikeassa" = to be right
+tyhjentäisimme | we emptied | tyhjentää | Conditional, 1st person plural. "Mitä jos …?" = What if …?
+alakaapin | the lower cupboard | alakaappi | Accusative. Consonant change pp → p
+hankkisimme | we got, acquired | hankkia | Conditional, 1st person plural
+sinne | there |  | Movement to a place
+lajitteluastiat | sorting bins | lajitteluastia | Nominative plural. lajittelu "sorting" + astia "container"
+viet | you take | viedä | Verb, 2nd person singular
+lasit | the glass | lasi | Nominative plural: glass jars and bottles
+hoidan | I'll take care of | hoitaa | Verb, 1st person singular. Consonant change t → d
+pullot | the bottles | pullo | Nominative plural
+niistähän | for them (after all) | ne | Elative + -hän. In Finland you get a deposit back for bottles
+saa | (one) gets | saada | Without a subject: "you get"
+rahaa | money | raha | Partitive
+
+--- spoken words ---
+muovii < muovia | plastic | muovi | In speech -ia becomes a long -ii
+likanen < likainen | dirty | likainen | The i in -ai- is dropped in speech
+jaksanu < jaksanut | could be bothered | jaksaa | The final -t is dropped in speech
+onks < onko | does (it) have | olla | "onks välii" = does it matter
+välii < väliä | importance, matter | väli | In speech -iä becomes a long -ii
+ajattelis < ajattelisivat | thought | ajatella | Conditional. Speech uses the singular verb with "kaikki"
+kierrätettäis < kierrätettäisi | would be recycled | kierrättää | Passive conditional: the final -i is dropped
+vaan < vain | just, only | vain | Common in speech
+päätyyks < päätyykö | whether (it) ends up | päätyä | Spoken question ending -ks
+poltettavaks < poltettavaksi | to be burned | polttaa | The ending -ksi becomes -ks in speech
+nopee < nopea | a quick | nopea | In speech -ea becomes a long -ee
+no | well |  | "No okei" = Well, all right
+tarvittais < tarvitsisimme | would need | tarvita | Passive conditional, used with "me" in speech
+kunnon < kunnolliset | proper, decent | kunto | Genitive used like an adjective. It never changes its form
+tyhjennettäis < tyhjentäisimme | emptied | tyhjentää | Passive conditional, used with "me" in speech
+alakaappi < alakaapin | the lower cupboard | alakaappi | With the passive form, the object has no ending
+hankittais < hankkisimme | got, acquired | hankkia | Passive conditional, used with "me" in speech

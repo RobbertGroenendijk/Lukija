@@ -4,18 +4,26 @@
 
 aluks < aluksi | at first, to begin with | aluksi | The ending -ksi becomes -ks in speech
 ei | not; do not |  | Speech also uses "ei" with plural subjects and with "me"
+eiks < eikö | isn't | ei | Spoken question ending -ks
 entäs < entä | what about | entä | The extra -s makes it friendlier
 et < että | that | että | The ending is dropped in speech
+euroo < euroa | euros | euro | In speech -oa becomes a long -oo
 haluuks < haluatko | do you want | haluta | Spoken question ending -ks
+hienoo < hienoa | great | hieno | In speech -oa becomes a long -oo
 iso | big |  | Everyday word
 ite < itse | (one)self | itse | ts becomes t(t) in speech
 just < juuri | just, exactly |  | Everyday word
 kaks < kaksi | two | kaksi | The final -i is dropped in speech
+kattoo < katsoa | to look at | katsoa | ts becomes tt, and -oa a long -oo in speech
 kiitti < kiitos | thanks |  | Informal
+kipee < kipeä | sore | kipeä | In speech -eä becomes a long -ee
 ku < kuin | than, as; when | kuin | In speech both kun and kuin can become "ku"
 kyl | certainly, indeed | kyllä | Spoken short form of "kyllä". Here it adds emphasis rather than meaning "yes"
+maitoo < maitoa | milk | maito | In speech -oa becomes a long -oo
 me | we |  | In speech the verb is in the passive form: "me mennään" = we go
 meidän | our; we | me | Speech leaves out the possessive ending on the noun
+miks < miksi | why | miksi | The final -i is dropped in speech
+millon < milloin | when | milloin | The i in -oi- is dropped in speech
 moi < hei | hi; bye |  | Informal greeting
 monta < useita | many, several | moni | Followed by the partitive singular
 mua < minua | me | minä | Partitive
@@ -25,6 +33,7 @@ musta < minusta | in my opinion | minä | Elative. (The adjective musta means "b
 mut < mutta | but | mutta | The ending is dropped in speech
 mä < minä | I | minä | Spoken Finnish normally keeps the pronoun, where written Finnish can leave it out
 nähään < nähdään | see you | nähdä | The d is often dropped in speech
+oikeessa < oikeassa | right | oikea | In speech -ea- becomes a long -ee-
 oikeesti < todella | really | oikeasti | In speech -ea- becomes a long -ee-
 ois < olisi | would be | olla | Conditional, spoken short form
 okei | okay |  | Informal
@@ -32,11 +41,13 @@ ollu < ollut | been | olla | The final -t is dropped in speech
 on | is; are; has | olla | Speech also uses "on" with plural subjects
 onks < onko | is there? is it? | olla | Spoken questions end in -ks instead of -ko/-kö
 oo < ole | be | olla | Negative form: "ei oo" = is not
+ooks < oletko | have you | olla | Spoken question ending -ks
 oon < olen | I am; I have | olla | Spoken short form
 oot < olet | you are; you have | olla | Spoken short form
 pitäis < pitäisi | should | pitää | Conditional: the final -i is dropped. "mun pitäis" = I should
 pitää | must, has to |  | "pitää tehdä" = has to be done
 puol < puoli | half | puoli | The final -i is dropped in speech
+sillon < silloin | then | silloin | The i in -oi- is dropped in speech
 sit < sitten | then | sitten | Spoken short form
 sua < sinua | you | sinä | Partitive
 sulla < sinulla | you have | sinä | "sulla on" = you have
@@ -45,10 +56,13 @@ sun < sinun | your; you | sinä | Speech uses this instead of the possessive end
 sä < sinä | you | sinä | Often follows the verb in questions
 te | you (polite) |  | Polite "you", also used in speech in formal situations. Speech usually keeps the pronoun
 teidän | your (plural or polite) | te | Speech leaves out the possessive ending on the noun
+tervetuloo < tervetuloa | welcome | tervetuloa | In speech -oa becomes a long -oo
 tietty < tietenkin | of course |  | Informal
 tosi | really, very |  | Everyday word for "very"
 tän < tämän | this | tämä | Genitive or accusative, spoken short form
 tää < tämä | this | tämä | Pronoun, spoken short form
+uudestaan < uudelleen | again |  | More common than "uudelleen" in speech
+viikkoo < viikkoa | weeks | viikko | In speech -oa becomes a long -oo
 viis < viisi | five | viisi | The final -i is dropped in speech
 voinks < voinko | can I | voida | Spoken question ending -ks instead of -ko
 yks < yksi | one | yksi | The final -i is dropped in speech

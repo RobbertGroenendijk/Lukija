@@ -44,10 +44,8 @@ mielelläni | gladly, I'd love to | mieli | Fixed expression with -ni "my"
 mihin | to what; where to | mikä | "Mihin aikaan?" = At what time?
 aikaan | time | aika | "Mihin aikaan?" = At what time?
 elokuva | film, movie |  | elo "life" + kuva "picture"
-alkaa | begins |  | Verb, 3rd person singular
 tapaamme | we meet | tavata | Verb, 1st person plural. Consonant change v → p
 elokuvateatterin | of the cinema | elokuvateatteri | Genitive, with "edessä"
-edessä | in front of |  | Postposition after a genitive
 nähdään | see you | nähdä | Passive form used as a goodbye
 
 --- spoken words ---

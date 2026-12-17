@@ -1,0 +1,86 @@
+title: Kuntosalilla
+subtitle: At the gym
+level: B1
+type: conversation
+topics: health
+cover: kuntosalilla
+
+--- text ---
+Ohjaaja: Tervetuloa! Oletko käynyt kuntosalilla aikaisemmin?
+Timo: Muutaman kerran, mutta siitä on jo monta vuotta. Haluaisin päästä parempaan kuntoon.
+Ohjaaja: Hienoa! Onko sinulla jotain vaivoja, jotka minun pitäisi tietää?
+Timo: Selkäni on välillä kipeä, koska istun töissä koko päivän.
+Ohjaaja: Sitten aloitamme kevyillä painoilla ja vahvistamme selän lihaksia.
+Timo: Kuinka usein minun kannattaa harjoitella?
+Ohjaaja: Kaksi kertaa viikossa riittää hyvin alussa. Muista myös levätä.
+Timo: Entä jos en jaksa tulla?
+Ohjaaja: Tule silti ja tee lyhyt harjoitus. Säännöllisyys on tärkeämpää kuin raskaat painot.
+
+--- spoken ---
+Ohjaaja: Tervetuloo! Ooks sä käyny salilla aikasemmin?
+Timo: Pari kertaa, mut siitä on jo monta vuotta. Mä haluisin päästä parempaan kuntoon.
+Ohjaaja: Hienoo! Onks sulla jotain vaivoja, jotka mun pitäis tietää?
+Timo: Mun selkä on välillä kipee, koska mä istun töissä koko päivän.
+Ohjaaja: Sit me alotetaan kevyillä painoilla ja vahvistetaan selän lihaksia.
+Timo: Kuinka usein mun kannattaa treenata?
+Ohjaaja: Kaks kertaa viikossa riittää hyvin alussa. Muista myös levätä.
+Timo: Entä jos mä en jaksa tulla?
+Ohjaaja: Tuu silti ja tee lyhyt treeni. Säännöllisyys on tärkeempää ku raskaat painot.
+
+--- words ---
+ohjaaja | instructor |  | From ohjata "to guide"
+käynyt | been | käydä | Past participle: "oletko käynyt" = have you been
+kuntosalilla | at a gym | kuntosali | Adessive. kunto "fitness" + sali "hall"
+aikaisemmin | before, earlier | aikaisin | Comparative
+kerran | times | kerta | Accusative: "muutaman kerran" = a few times
+siitä | since then | se | "siitä on monta vuotta" = that was many years ago
+haluaisin | I would like | haluta | Conditional, 1st person singular
+päästä | to get (into) |  | Basic infinitive
+parempaan | better | parempi | Illative, comparative of hyvä
+kuntoon | shape | kunto | Illative: "päästä kuntoon" = to get into shape
+hienoa | great | hieno | Partitive, used in exclamations
+jotain | any, some | jokin | Partitive
+vaivoja | complaints, ailments | vaiva | Partitive plural
+jotka | that, which | joka | Relative pronoun, plural
+tietää | to know |  | Basic infinitive
+selkäni | my back | selkä | -ni means "my"
+välillä | sometimes |  | Also "between"
+töissä | at work | työ | Plural inessive: "olla töissä" = to be at work
+koko | all, the whole |  | Never changes its form
+päivän | day | päivä | Accusative: duration
+aloitamme | we'll start | aloittaa | Verb, 1st person plural. Consonant change tt → t
+kevyillä | with light | kevyt | Adessive plural, agrees with "painoilla"
+painoilla | weights | paino | Adessive plural: the thing you use
+vahvistamme | we'll strengthen | vahvistaa | Verb, 1st person plural. From vahva "strong"
+selän | of the back | selkä | Genitive. The k disappears
+lihaksia | muscles | lihas | Partitive plural
+kannattaa | should, it is worth |  | "minun kannattaa" = I should, it is a good idea for me to
+harjoitella | to exercise, to practise |  | Basic infinitive
+alussa | in the beginning | alku | Inessive. The k disappears
+muista | remember | muistaa | Imperative, to one person
+levätä | to rest |  | Basic infinitive
+en | I don't | ei | Negative verb, 1st person singular
+jaksa | have the energy | jaksaa | Negative form: "en jaksa" = I don't have the energy
+tule | come | tulla | Imperative, to one person
+tee | do | tehdä | Imperative, to one person. (tee also means "tea")
+lyhyt | a short |  | Adjective
+harjoitus | workout, exercise
+säännöllisyys | regularity |  | Noun from säännöllinen "regular"
+tärkeämpää | more important | tärkeä | Comparative, partitive
+raskaat | heavy | raskas | Nominative plural
+painot | weights | paino | Nominative plural
+
+--- spoken words ---
+käyny < käynyt | been | käydä | The final -t is dropped in speech
+salilla < kuntosalilla | at the gym | sali | Adessive. Everyday short word for kuntosali
+aikasemmin < aikaisemmin | before, earlier | aikaisin | The i in -ai- is dropped in speech
+pari < muutaman | a couple of | pari | Followed by the partitive singular
+monta | many | moni | Followed by the partitive singular
+haluisin < haluaisin | I would like | haluta | Conditional, spoken short form
+selkä < selkäni | back | selkä | Speech says "mun selkä" without the ending -ni
+alotetaan < aloitamme | we'll start | aloittaa | Passive form used with "me". The i in -oi- is dropped in speech
+vahvistetaan < vahvistamme | we'll strengthen | vahvistaa | Passive form used with "me"
+treenata < harjoitella | to work out |  | Everyday word
+tuu < tule | come | tulla | Imperative, spoken short form
+treeni < harjoitus | workout |  | Everyday word
+tärkeempää < tärkeämpää | more important | tärkeä | In speech -eä- becomes a long -ee-

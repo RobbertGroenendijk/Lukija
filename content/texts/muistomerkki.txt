@@ -1,0 +1,110 @@
+title: Muistomerkki
+subtitle: The memorial
+level: C2
+type: conversation
+topics: ideas, culture
+cover: muistomerkki
+
+--- text ---
+Kaisa: Kaupunki aikoo siirtää kauppaneuvoksen patsaan varastoon. Eikö se ole historian pyyhkimistä?
+Lauri: Patsas ei ole historiaa vaan kannanotto siihen, ketä historiassa kuuluu kumartaa.
+Kaisa: Myönnän, ettei hänen omaisuutensa alkuperä kestä lähempää tarkastelua. Tyhjä jalusta ei silti opeta kenellekään mitään.
+Lauri: Ehkä juuri tyhjä jalusta opettaisi eniten. Se pakottaisi ohikulkijan kysymään, kuka siinä seisoi ja miksei enää seiso.
+Kaisa: Kaunis ajatus, mutta epäilen, että useimmat käyttäisivät sitä lähinnä penkkinä.
+Lauri: Sekin olisi kelpo käyttötarkoitus. Harva monumentti on palvellut kaupunkilaisia yhtä konkreettisesti.
+Kaisa: Entä jos patsas jätettäisiin paikoilleen, mutta sen viereen pystytettäisiin tehtaan työläisille omistettu teos?
+Lauri: Silloin he saisivat vihdoin katsoa häntä silmästä silmään. Sen puolesta voisin jopa äänestää.
+
+--- spoken ---
+Kaisa: Kaupunki aikoo siirtää kauppaneuvoksen patsaan varastoon. Eiks se oo historian pyyhkimistä?
+Lauri: Patsas ei oo historiaa vaan kannanotto siihen, ketä historiassa kuuluu kumartaa.
+Kaisa: Mä myönnän, ettei sen omaisuuden alkuperä kestä lähempää tarkastelua. Tyhjä jalusta ei silti opeta kenellekään mitään.
+Lauri: Ehkä just tyhjä jalusta opettais eniten. Se pakottais ohikulkijan kysymään, kuka siinä oli ja miks se ei enää oo siinä.
+Kaisa: Kaunis ajatus, mut mä epäilen, et useimmat käyttäis sitä lähinnä penkkinä.
+Lauri: Sekin ois ihan hyvä käyttötarkotus. Harva monumentti on palvellu kaupunkilaisia yhtä konkreettisesti.
+Kaisa: Entä jos patsas jätettäis paikoilleen, mut sen viereen pystytettäis tehtaan työläisille omistettu teos?
+Lauri: Sillon ne sais vihdoin kattoo sitä silmästä silmään. Sen puolesta mä voisin jopa äänestää.
+
+--- words ---
+kaisa | Kaisa | Kaisa | A woman's name
+aikoo | intends | aikoa | Verb, 3rd person singular
+siirtää | to move |  | Basic infinitive
+kauppaneuvoksen | the businessman's | kauppaneuvos | Genitive. An honorary title given by the President to business leaders
+patsaan | statue | patsas | Accusative
+varastoon | into storage | varasto | Illative
+historian | of history | historia | Genitive
+pyyhkimistä | erasing, wiping out | pyyhkiminen | Partitive. Noun made from pyyhkiä "to wipe"
+lauri | Lauri | Lauri | A man's name
+patsas | a statue
+historiaa | history | historia | Partitive
+kannanotto | a statement |  | kanta "position" + otto "taking": taking a stand
+siihen | on, to that | se | Illative
+ketä | whom | kuka | Partitive
+historiassa | in history | historia | Inessive
+kuuluu | one is supposed to | kuulua | Without a subject: "one ought to". Also "is heard, belongs"
+kumartaa | to bow to |  | Basic infinitive
+omaisuutensa | fortune's | omaisuus | Genitive + -nsa: "hänen omaisuutensa" = of his fortune
+alkuperä | origin
+kestä | bear | kestää | Negative form: "ei kestä tarkastelua" = does not bear scrutiny
+lähempää | closer | lähempi | Comparative, partitive
+tarkastelua | scrutiny | tarkastelu | Partitive
+tyhjä | an empty |  | Adjective
+jalusta | pedestal
+opeta | teach | opettaa | Negative form. Consonant change tt → t
+kenellekään | anyone | kukaan | Allative, used with a negation
+juuri | precisely |  | Adverb
+opettaisi | would teach | opettaa | Conditional
+eniten | the most |  | Superlative of paljon
+pakottaisi | would force | pakottaa | Conditional
+ohikulkijan | a passer-by | ohikulkija | Accusative. ohi "past" + kulkija "one who walks"
+kysymään | to ask | kysyä | -maan form, used after "pakottaa"
+siinä | there | se | Inessive
+seisoi | stood | seisoa | Past tense, 3rd person singular
+miksei | why … not | miksi | miksi + ei
+seiso | stand(s) | seisoa | Negative form: "ei seiso" = does not stand
+kaunis | a beautiful |  | Adjective
+ajatus | thought
+epäilen | I suspect | epäillä | Verb, 1st person singular. Also "I doubt"
+useimmat | most people | usein | Superlative: "the most"
+käyttäisivät | would use | käyttää | Conditional, 3rd person plural
+lähinnä | mainly |  | Adverb
+penkkinä | as a bench | penkki | Essive: "as"
+sekin | that, too | se | se + -kin "too"
+kelpo | a decent, worthy |  | Never changes its form
+käyttötarkoitus | purpose, use |  | käyttö "use" + tarkoitus "purpose"
+harva | few |  | Singular in form: "harva monumentti" = few monuments
+monumentti | monument
+palvellut | served | palvella | Past participle: "on palvellut" = has served
+kaupunkilaisia | the city's residents | kaupunkilainen | Partitive plural
+yhtä | as, equally | yksi | Used in comparisons
+konkreettisesti | concretely | konkreettinen | Adverb (-sti)
+jätettäisiin | were left | jättää | Passive conditional
+paikoilleen | in its place | paikka | Allative plural + -en "its own"
+viereen | next to |  | Postposition after a genitive: movement to beside something
+pystytettäisiin | were erected | pystyttää | Passive conditional
+tehtaan | the factory's | tehdas | Genitive
+työläisille | to the workers | työläinen | Allative plural
+omistettu | dedicated | omistaa | Passive past participle. omistaa also means "to own"
+teos | a work (of art)
+saisivat | would get to | saada | Conditional, 3rd person plural
+häntä | him | hän | Partitive
+silmästä | from eye | silmä | "katsoa silmästä silmään" = to look someone in the eye
+silmään | to eye | silmä | Illative
+puolesta | for, in favour of |  | Postposition after a genitive
+voisin | I could | voida | Conditional, 1st person singular
+äänestää | to vote |  | Basic infinitive. From ääni "voice, vote"
+
+--- spoken words ---
+sen | his; its, that | se | Genitive. Speech uses "se" for people, too, where the written version has "hänen"
+omaisuuden < omaisuutensa | fortune's | omaisuus | Genitive. Speech leaves out the possessive ending
+opettais < opettaisi | would teach | opettaa | Conditional: the final -i is dropped in speech
+pakottais < pakottaisi | would force | pakottaa | Conditional: the final -i is dropped in speech
+käyttäis < käyttäisivät | would use | käyttää | Conditional. Speech uses the singular verb with a plural subject
+sitä | it; him | se | Partitive. Speech uses "se" for people, too
+ihan | quite, perfectly |  | Everyday word: "ihan hyvä" = quite good
+käyttötarkotus < käyttötarkoitus | purpose, use | käyttötarkoitus | The i in -oi- is dropped in speech
+palvellu < palvellut | served | palvella | The final -t is dropped in speech
+jätettäis < jätettäisiin | were left | jättää | Passive conditional, spoken short form
+pystytettäis < pystytettäisiin | were erected | pystyttää | Passive conditional, spoken short form
+ne < he | they | ne | Speech uses "ne" for people, too
+sais < saisivat | would get to | saada | Conditional. Speech uses the singular verb with a plural subject

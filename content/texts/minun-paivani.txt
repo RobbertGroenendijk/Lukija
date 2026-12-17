@@ -1,0 +1,33 @@
+title: Minun päiväni
+subtitle: My day
+level: A1
+type: story
+topics: home
+cover: minun-paivani
+
+--- text ---
+Herään aamulla kello seitsemän. Juon kahvia ja syön leipää. Kahvi on kuumaa ja hyvää.
+
+Menen töihin bussilla. Työ alkaa kello yhdeksän. Syön lounasta ystäväni kanssa. Hän on hauska.
+
+Illalla olen kotona. Laitan ruokaa ja katson televisiota. Luen myös kirjaa. Menen nukkumaan kello kymmenen. Hyvää yötä!
+
+--- words ---
+herään | I wake up | herätä | Verb, 1st person singular
+syön | I eat | syödä | Verb, 1st person singular
+kahvi | the coffee
+kuumaa | hot | kuuma | Partitive, used to describe a liquid or substance
+töihin | to work | työ | Plural illative: "mennä töihin" = to go to work
+työ | work
+yhdeksän | nine |  | Number. "kello yhdeksän" = at nine o'clock
+lounasta | lunch | lounas | Partitive
+ystäväni | my friend | ystävä | -ni means "my"
+hauska | funny, fun |  | Adjective
+laitan | I make | laittaa | "laittaa ruokaa" = to cook. Consonant change tt → t
+ruokaa | food | ruoka | Partitive
+katson | I watch | katsoa | Verb, 1st person singular
+televisiota | television | televisio | Partitive
+luen | I read | lukea | Verb, 1st person singular. The k disappears: lukea → luen
+kirjaa | a book | kirja | Partitive: the reading is not finished
+nukkumaan | to sleep | nukkua | "mennä nukkumaan" = to go to bed
+yötä | night | yö | Partitive: "Hyvää yötä!" = Good night!
