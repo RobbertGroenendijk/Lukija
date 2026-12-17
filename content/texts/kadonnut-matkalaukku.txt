@@ -1,0 +1,89 @@
+title: Kadonnut matkalaukku
+subtitle: The lost suitcase
+level: B1
+type: conversation
+topics: travel
+cover: kadonnut-matkalaukku
+
+--- text ---
+Virkailija: Hei, miten voin auttaa?
+Antti: Matkalaukkuni ei tullut hihnalle, vaikka odotin melkein tunnin.
+Virkailija: Ikävä kuulla. Millä lennolla tulitte?
+Antti: Lensin Pariisista Frankfurtin kautta. Tässä on matkatavarakuitti.
+Virkailija: Kiitos. Millainen laukku on?
+Antti: Se on keskikokoinen ja tummansininen, ja kahvassa on punainen nauha.
+Virkailija: Järjestelmän mukaan laukku jäi Frankfurtiin. Se saapuu todennäköisesti huomenna aamulla.
+Antti: Huh, hyvä ettei se ole kadonnut! Täytyykö minun hakea se itse?
+Virkailija: Ei tarvitse. Toimitamme sen kotiinne, kun olette täyttänyt tämän lomakkeen.
+
+--- spoken ---
+Virkailija: Moi, miten mä voin auttaa?
+Antti: Mun matkalaukku ei tullu hihnalle, vaikka mä odotin melkein tunnin.
+Virkailija: Ikävä kuulla. Millä lennolla sä tulit?
+Antti: Mä lensin Pariisista Frankfurtin kautta. Tässä on matkatavarakuitti.
+Virkailija: Kiitos. Millanen laukku se on?
+Antti: Se on keskikokonen ja tummansininen, ja kahvassa on punanen nauha.
+Virkailija: Järjestelmän mukaan laukku jäi Frankfurtiin. Se tulee varmaan huomenna aamulla.
+Antti: Huh, hyvä ettei se oo kadonnu! Pitääks mun hakee se ite?
+Virkailija: Ei tarvii. Me toimitetaan se sun kotiin, kun sä oot täyttäny tän lomakkeen.
+
+--- words ---
+virkailija | clerk, service agent
+voin | can I, I can | voida | Verb, 1st person singular
+auttaa | to help |  | Basic infinitive
+antti | Antti | Antti | A man's name
+matkalaukkuni | my suitcase | matkalaukku | matka "journey" + laukku "bag" + -ni "my"
+tullut | come | tulla | Past participle: "ei tullut" = did not come
+hihnalle | onto the baggage belt | hihna | Allative: "onto"
+odotin | I waited | odottaa | Past tense, 1st person singular. Consonant change tt → t
+tunnin | (for) an hour | tunti | Accusative for an amount of time
+ikävä | unpleasant, sad |  | "Ikävä kuulla" = Sorry to hear that
+kuulla | to hear |  | Basic infinitive
+millä | on which | mikä | Adessive
+lennolla | flight | lento | Adessive. Consonant change nt → nn
+tulitte | did you come | tulla | Past tense, polite "you"
+lensin | I flew | lentää | Past tense, 1st person singular
+pariisista | from Paris | Pariisi | Elative: "from"
+frankfurtin | Frankfurt | Frankfurt | Genitive, with "kautta"
+kautta | via, through |  | Postposition after a genitive
+matkatavarakuitti | baggage receipt |  | matkatavara "luggage" + kuitti "receipt"
+laukku | bag
+keskikokoinen | medium-sized |  | keski "middle" + koko "size"
+tummansininen | dark blue |  | tumma "dark" + sininen "blue"
+kahvassa | on the handle | kahva | Inessive
+punainen | red |  | Adjective
+nauha | ribbon
+järjestelmän | the system | järjestelmä | Genitive: "järjestelmän mukaan" = according to the system
+jäi | stayed, was left | jäädä | Past tense, 3rd person singular
+frankfurtiin | in Frankfurt | Frankfurt | Illative: "jäädä johonkin" = to be left somewhere
+saapuu | will arrive | saapua | Verb, 3rd person singular
+todennäköisesti | probably | todennäköinen | Adverb (-sti)
+huh | phew |  | Expresses relief
+kadonnut | disappeared, lost | kadota | Past participle: "ei ole kadonnut" = has not been lost
+täytyykö | must (I), do I have to | täytyä | "täytyykö minun" = do I have to. The person is in the genitive
+minun | I | minä | Genitive, with "täytyä"
+hakea | to fetch, to pick up |  | Basic infinitive
+tarvitse | need | tarvita | "Ei tarvitse" = There is no need
+toimitamme | we will deliver | toimittaa | Verb, 1st person plural
+kotiinne | to your home | koti | Illative + polite -nne "your"
+olette | you have | olla | Polite "you": "olette täyttänyt" = you have filled in
+täyttänyt | filled in | täyttää | Past participle
+tämän | this | tämä | Accusative, agrees with "lomakkeen"
+lomakkeen | form | lomake | Accusative
+
+--- spoken words ---
+matkalaukku < matkalaukkuni | suitcase |  | "mun matkalaukku" = my suitcase, without the ending -ni
+tullu < tullut | come | tulla | The final -t is dropped in speech
+tulit < tulitte | did you come | tulla | Past tense, informal "you"
+millanen < millainen | what kind of | millainen | The i in -ai- is dropped in speech
+keskikokonen < keskikokoinen | medium-sized | keskikokoinen | The i in -oi- is dropped in speech
+punanen < punainen | red | punainen | The i in -ai- is dropped in speech
+tulee < saapuu | will come | tulla | More everyday than "saapua"
+varmaan < todennäköisesti | probably |  | The everyday word
+kadonnu < kadonnut | disappeared, lost | kadota | The final -t is dropped in speech
+pitääks < täytyykö | do (I) have to | pitää | "pitääks mun" = do I have to
+hakee < hakea | to fetch, to pick up | hakea | In speech -ea becomes a long -ee
+tarvii < tarvitse | need | tarvita | "Ei tarvii" = There is no need
+toimitetaan < toimitamme | we will deliver | toimittaa | Passive form used for "we"
+kotiin < kotiinne | (to your) home | koti | Illative, without the polite ending -nne
+täyttäny < täyttänyt | filled in | täyttää | The final -t is dropped in speech

@@ -1,0 +1,113 @@
+title: Muutto maalle
+subtitle: Moving to the countryside
+level: B2
+type: conversation
+topics: home, family
+cover: muutto-maalle
+
+--- text ---
+Jenna: Kuulin, että aiotte myydä asuntonne ja muuttaa maalle. Pitääkö se paikkansa?
+Olli: Pitää. Ostimme vanhan maatalon järven rannalta. Kaupungin melu alkoi käydä hermoille.
+Jenna: Rohkea päätös! Entä työt? Eihän siellä taida olla kovin hyviä yhteyksiä.
+Olli: Teen etätöitä neljä päivää viikossa, ja kylään rakennettiin juuri valokuituverkko. Suurempi haaste on koulumatka, joka pitenee melkoisesti.
+Jenna: Mitä mieltä lapset ovat?
+Olli: Nuorempi on innoissaan, koska lupasimme hankkia kanoja. Vanhempi taas pelkää menettävänsä kaverinsa.
+Jenna: Se on ymmärrettävää. Ehkä kaverit voivat tulla viikonlopuiksi kylään.
+Olli: Juuri sitä ehdotimme. Sinäkin olet tervetullut, kunhan katto on korjattu!
+
+--- spoken ---
+Jenna: Mä kuulin, et te aiotte myydä teidän asunnon ja muuttaa maalle. Pitääks se paikkansa?
+Olli: Pitää. Me ostettiin vanha maatalo järven rannalta. Kaupungin melu alko käydä hermoille.
+Jenna: Rohkee päätös! Entäs työt? Eihän siellä taida olla kovin hyviä yhteyksiä.
+Olli: Mä teen etätöitä neljä päivää viikossa, ja kylään rakennettiin just valokuitu. Isompi haaste on koulumatka, joka pitenee aika paljon.
+Jenna: Mitä mieltä lapset on?
+Olli: Nuorempi on innoissaan, koska me luvattiin hankkia kanoja. Vanhempi taas pelkää, et se menettää kaverinsa.
+Jenna: Sen ymmärtää. Ehkä kaverit voi tulla viikonlopuiks kylään.
+Olli: Just sitä me ehdotettiin. Säkin oot tervetullu, kunhan katto on korjattu!
+
+--- words ---
+jenna | Jenna | Jenna | A woman's name
+kuulin | I heard | kuulla | Past tense, 1st person singular
+aiotte | you intend to | aikoa | Verb, 2nd person plural. The k disappears: aikoa → aiotte
+asuntonne | your flat | asunto | Possessive ending -nne: "your (plural)"
+muuttaa | to move |  | Basic infinitive
+maalle | to the countryside | maa | Allative. Maa means "land, country, earth"
+pitääkö | does it hold | pitää | "Pitääkö se paikkansa?" = Is it true?
+paikkansa | its place | paikka | "pitää paikkansa" = to be true
+olli | Olli | Olli | A man's name
+pitää | holds (true) |  | Answers "yes" by repeating the verb
+ostimme | we bought | ostaa | Past tense, 1st person plural
+vanhan | an old | vanha | Accusative
+maatalon | farmhouse | maatalo | Accusative. maa "land" + talo "house"
+järven | of a lake | järvi | Genitive
+rannalta | on (from) the shore | ranta | Ablative: "ostaa jostakin" = to buy somewhere
+kaupungin | the city's | kaupunki | Genitive. Consonant change nk → ng
+melu | noise
+alkoi | began | alkaa | Past tense, 3rd person singular
+käydä | to go, to get |  | "käydä hermoille" = to get on one's nerves
+hermoille | on (our) nerves | hermo | Allative plural
+rohkea | brave, bold |  | Adjective
+päätös | decision
+työt | work, jobs | työ | Nominative plural
+eihän | not, I suppose | ei | -hän makes it a careful guess
+taida | is probably (not) | taitaa | Negative form: "ei taida olla" = there probably isn't
+kovin | very |  | Often used with a negation
+hyviä | good | hyvä | Partitive plural
+yhteyksiä | connections | yhteys | Partitive plural: transport or internet
+teen | I do | tehdä | Verb, 1st person singular
+etätöitä | remote work | etätyö | Partitive plural
+neljä | four |  | Number
+kylään | in the village | kylä | Illative, because something is brought there
+rakennettiin | was built | rakentaa | Passive, past tense. Consonant change nt → nn
+juuri | just, recently
+valokuituverkko | fibre-optic network |  | valokuitu "optical fibre" + verkko "network"
+suurempi | a bigger | suuri | Comparative
+haaste | challenge
+koulumatka | the trip to school |  | koulu "school" + matka "journey"
+pitenee | gets longer | pidetä | Verb, 3rd person singular. From pitkä "long"
+melkoisesti | considerably | melkoinen | Adverb (-sti)
+mieltä | opinion | mieli | "Mitä mieltä olet?" = What do you think?
+lapset | the children | lapsi | Nominative plural
+nuorempi | the younger one | nuori | Comparative
+innoissaan | excited | into | Fixed expression: "olla innoissaan" = to be excited
+lupasimme | we promised | luvata | Past tense, 1st person plural
+hankkia | to get, to acquire |  | Basic infinitive
+kanoja | chickens | kana | Partitive plural
+vanhempi | the older one | vanha | Comparative. Also "parent"
+taas | on the other hand |  | Also "again"
+pelkää | is afraid | pelätä | Verb, 3rd person singular
+menettävänsä | that he or she will lose | menettää | Participle construction: "pelkää menettävänsä" = is afraid of losing
+kaverinsa | his or her friends | kaveri | Plural + -nsa "his/her own"
+ymmärrettävää | understandable | ymmärrettävä | Partitive. From ymmärtää "to understand"
+kaverit | the friends | kaveri | Nominative plural
+voivat | can | voida | Verb, 3rd person plural
+tulla | to come |  | "tulla kylään" = to come to visit
+viikonlopuiksi | for weekends | viikonloppu | Translative plural
+ehdotimme | we suggested | ehdottaa | Past tense, 1st person plural
+sinäkin | you too | sinä | sinä + -kin "too"
+tervetullut | welcome |  | Adjective
+korjattu | repaired | korjata | Passive past participle: "on korjattu" = has been repaired
+
+--- spoken words ---
+te | you |  | Plural "you", also the polite form for one person
+asunnon < asuntonne | flat | asunto | Accusative, without the possessive ending: "teidän asunnon" = your flat
+pitääks < pitääkö | does it hold | pitää | Spoken question ending -ks
+se < hän | he, she |  | In speech "se" is commonly used for people as well
+pitää | holds (true) |  | Answers "yes" by repeating the verb
+ostettiin < ostimme | we bought | ostaa | Past passive form used for "we"
+vanha < vanhan | an old |  | After a passive form the object has no -n
+maatalo < maatalon | farmhouse |  | After a passive form the object has no -n
+alko < alkoi | began | alkaa | The final -i is dropped in speech
+rohkee < rohkea | brave, bold | rohkea | In speech -ea becomes a long -ee
+valokuitu < valokuituverkko | optical fibre |  | valo "light" + kuitu "fibre"
+isompi < suurempi | a bigger | iso | Comparative of "iso"
+aika | quite, rather |  | "aika paljon" = quite a lot. As a noun, aika means "time"
+luvattiin < lupasimme | we promised | luvata | Past passive form used for "we"
+menettää | will lose |  | Verb, 3rd person singular
+sen | that, it | se | "Sen ymmärtää" = That's understandable
+ymmärtää | (one) understands |  | Without a subject: "one understands"
+voi < voivat | can | voida | Speech uses the singular verb with plural subjects
+viikonlopuiks < viikonlopuiksi | for weekends | viikonloppu | The ending -ksi becomes -ks in speech
+ehdotettiin < ehdotimme | we suggested | ehdottaa | Past passive form used for "we"
+säkin < sinäkin | you too | sinä | sä + -kin "too"
+tervetullu < tervetullut | welcome | tervetullut | The final -t is dropped in speech

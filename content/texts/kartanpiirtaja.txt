@@ -1,0 +1,74 @@
+title: Kartanpiirtäjä
+subtitle: The mapmaker
+level: C2
+type: story
+topics: ideas
+cover: kartanpiirtaja
+
+--- text ---
+Vanhan tarinan mukaan muuan kartanpiirtäjä sai tehtäväkseen laatia valtakunnasta kartan, josta ei puuttuisi mitään. Hän ryhtyi työhön tunnontarkasti, mutta mitä yksityiskohtaisemmaksi kartta kävi, sitä vaikeampaa sitä oli lukea. Lopulta arkki oli yhtä laaja kuin maa, jota sen oli määrä kuvata.
+
+Tarinaa on tapana siteerata varoituksena turhantarkkuudesta, mutta sen voi ymmärtää toisinkin. Jokainen esitys on valinta, ja valitseminen edellyttää luopumista. Se, mikä kartasta jätetään pois, kertoo tekijästään usein enemmän kuin se, mikä siihen on merkitty.
+
+Kenties juuri siksi vanhojen karttojen valkoiset läikät kiehtovat meitä yhä. Ne eivät ole puutteita vaan tunnustuksia: tähän asti tiedämme, tästä eteenpäin vain kuvittelemme.
+
+--- words ---
+vanhan | an old | vanha | Genitive, agrees with "tarinan"
+tarinan | story | tarina | Genitive, with "mukaan"
+muuan | a certain |  | Old-fashioned, literary word, typical of tales
+kartanpiirtäjä | mapmaker |  | kartta "map" + piirtäjä "one who draws"
+sai | was given, got | saada | Past tense, 3rd person singular
+tehtäväkseen | as his task | tehtävä | Translative + -en: "saada tehtäväkseen" = to be given the task of
+laatia | to draw up |  | Basic infinitive
+valtakunnasta | of the kingdom | valtakunta | Elative. Consonant change nt → nn
+kartan | a map | kartta | Accusative. Consonant change tt → t
+josta | from which | joka | Relative pronoun, elative
+puuttuisi | would be missing | puuttua | Conditional: "josta ei puuttuisi mitään" = from which nothing would be missing
+ryhtyi | set about | ryhtyä | Past tense. "ryhtyä johonkin" = to set about something
+työhön | the work | työ | Illative, after "ryhtyä"
+tunnontarkasti | scrupulously | tunnontarkka | Adverb. tunto "conscience" + tarkka "exact"
+mitä | the (more) … | mikä | "mitä …, sitä …" = the more …, the more …
+yksityiskohtaisemmaksi | more detailed | yksityiskohtainen | Comparative, translative
+kartta | the map
+kävi | became | käydä | "käydä joksikin" = to become something
+sitä | the (more); it | se | "mitä …, sitä …" = the more …, the more …
+vaikeampaa | more difficult | vaikea | Comparative, partitive
+lukea | to read |  | Basic infinitive
+arkki | the sheet (of paper) |  | Also "ark"
+yhtä | as, equally | yksi | "yhtä laaja kuin" = as vast as
+laaja | extensive, vast |  | Adjective
+maa | the land
+määrä | intention; amount |  | "sen oli määrä kuvata" = it was meant to depict
+kuvata | to depict |  | Basic infinitive
+tarinaa | the story | tarina | Partitive
+siteerata | to quote |  | Basic infinitive
+varoituksena | as a warning | varoitus | Essive: "as"
+turhantarkkuudesta | about pedantry | turhantarkkuus | Elative. turhan "needlessly" + tarkkuus "precision"
+voi | (one) can | voida | Without a subject: "one can"
+ymmärtää | to understand |  | Basic infinitive
+toisinkin | differently, too | toisin | toisin + -kin "too"
+esitys | representation |  | Also "performance"
+valinta | a choice
+valitseminen | choosing |  | Noun made from valita "to choose"
+luopumista | giving things up | luopuminen | Partitive. From luopua "to give up"
+kartasta | from the map | kartta | Elative
+jätetään | is left | jättää | Passive: "jätetään pois" = is left out
+pois | out, away
+kertoo | tells | kertoa | Verb, 3rd person singular
+tekijästään | about its maker | tekijä | Elative + -än "its own"
+kenties | perhaps |  | More literary than "ehkä"
+juuri | precisely |  | "juuri siksi" = for that very reason
+vanhojen | of old | vanha | Genitive plural
+karttojen | maps | kartta | Genitive plural
+valkoiset | white | valkoinen | Nominative plural
+läikät | patches | läikkä | Nominative plural. Consonant change kk → k
+kiehtovat | fascinate | kiehtoa | Verb, 3rd person plural
+meitä | us | me | Partitive
+puutteita | shortcomings | puute | Partitive plural
+tunnustuksia | confessions | tunnustus | Partitive plural. Also "recognition"
+tähän | to here | tämä | "tähän asti" = up to this point
+asti | until, as far as |  | Postposition with the illative
+tiedämme | we know | tietää | Verb, 1st person plural. Consonant change t → d
+tästä | from here | tämä | Elative
+eteenpäin | onwards |  | "tästä eteenpäin" = from here on
+kuvittelemme | we imagine | kuvitella | Verb, 1st person plural

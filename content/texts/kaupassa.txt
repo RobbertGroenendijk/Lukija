@@ -1,0 +1,39 @@
+title: Kaupassa
+subtitle: At the shop
+level: A1
+type: story
+topics: food
+cover: kaupassa
+
+--- text ---
+Tänään on lauantai. Pekka menee kauppaan. Hän tarvitsee maitoa, leipää ja juustoa.
+
+Kaupassa on paljon ihmisiä. Pekka ottaa korin. Hän ostaa myös kolme omenaa ja yhden suklaan. Suklaa ei ole listalla, mutta Pekka rakastaa suklaata.
+
+Kassalla Pekka maksaa kortilla. Sitten hän kävelee kotiin ja syö suklaan heti.
+
+--- words ---
+lauantai | Saturday
+pekka | Pekka | Pekka | A man's name
+menee | goes | mennä | Verb, 3rd person singular
+kauppaan | to the shop | kauppa | Illative: movement into
+tarvitsee | needs | tarvita | Verb, 3rd person singular
+leipää | bread | leipä | Partitive: some bread
+juustoa | cheese | juusto | Partitive: some cheese
+kaupassa | in the shop | kauppa | Inessive: "in"
+ihmisiä | people | ihminen | Partitive plural, after "paljon"
+ottaa | takes |  | Verb, 3rd person singular
+korin | a basket | kori | Accusative (-n): the whole object
+ostaa | buys |  | Verb, 3rd person singular
+omenaa | apples | omena | Partitive singular after a number
+suklaan | a chocolate (bar) | suklaa | Accusative (-n): a whole bar
+suklaa | chocolate
+listalla | on the list | lista | Adessive: "on"
+rakastaa | loves |  | Verb, 3rd person singular
+suklaata | chocolate | suklaa | Partitive: things you love take the partitive
+kassalla | at the checkout | kassa | Adessive: "at"
+maksaa | pays |  | Verb, 3rd person singular
+kortilla | by card | kortti | Adessive: means. Consonant change tt → t
+kävelee | walks | kävellä | Verb, 3rd person singular
+kotiin | home | koti | Illative: movement to
+syö | eats | syödä | Verb, 3rd person singular

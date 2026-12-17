@@ -1,0 +1,90 @@
+title: Muuttolinnut
+subtitle: Migratory birds
+level: C1
+type: story
+topics: nature
+cover: muuttolinnut
+
+--- text ---
+Isäni sanoi usein, että ihminen tunnistaa kotinsa vasta lähdettyään sieltä. Nuorena pidin lausetta pelkkänä vanhan miehen haikailuna, eräänlaisena tekosyynä sille, ettei hän itse ollut koskaan uskaltanut muuttaa kotiseudultaan.
+
+Vasta vuosikymmenen ulkomailla asuttuani ymmärsin, mitä hän oli tarkoittanut. Kaipuu ei kohdistunut niinkään maisemiin tai ihmisiin, vaan johonkin vaikeammin sanoitettavaan: tapaan, jolla syksyn valo lankesi pihakoivujen lomitse, tai siihen hiljaisuuteen, joka laskeutui kylän ylle ensilumen jälkeen.
+
+Kun lopulta palasin, kaikki oli ennallaan ja silti peruuttamattomasti muuttunut. Muutos ei ollut tapahtunut kylässä vaan minussa. Kurjet lähtivät etelään kuten ennenkin, mutta nyt katsoin niitä kuin vanhoja tuttaviani, jotka tiesivät jotakin, mitä minä olin vasta oppimassa.
+
+--- words ---
+isäni | my father | isä | Possessive suffix -ni: "my"
+sanoi | said | sanoa | Verb, past tense, 3rd person singular
+ihminen | a person, people (in general) |  | Often used for general statements, like English "one"
+tunnistaa | recognises |  | Verb, 3rd person singular
+kotinsa | their home | koti | Accusative + possessive -nsa
+vasta | only, not until |  | "vasta lähdettyään" = only after leaving; "olin vasta oppimassa" = I was only just learning
+lähdettyään | after leaving | lähteä | Temporal construction (-tua + possessive): "after (having) done". Replaces "kun hän on lähtenyt"
+sieltä | from there |  | Adverb (ablative of "siellä")
+nuorena | when (I was) young | nuori | Essive (-na): a state or a time of life
+pidin | I considered | pitää | Past tense. "pitää jotakin jonakin" = to regard something as something
+lausetta | the saying, the sentence | lause | Partitive: the object of "pitää"
+pelkkänä | (as) mere | pelkkä | Essive, agrees with "haikailuna"
+vanhan | old | vanha | Genitive, agrees with "miehen"
+miehen | man's | mies | Genitive (-hen)
+haikailuna | (as) wistful longing, nostalgia | haikailu | Essive (-na) after "pitää jotakin jonakin"
+eräänlaisena | (as) a kind of | eräänlainen | Essive, agrees with "tekosyynä"
+tekosyynä | (as) an excuse | tekosyy | Essive. teko "made" + syy "reason"
+sille | for (the fact) | se | Allative: "tekosyy sille, että…" = an excuse for the fact that…
+itse | himself, herself |  | Emphatic pronoun
+ollut | been; had | olla | Past participle: "ei ollut uskaltanut" = had not dared
+uskaltanut | dared | uskaltaa | Past participle
+muuttaa | to move (away) |  | Basic infinitive. Also "to change something"
+kotiseudultaan | from his home region | kotiseutu | Ablative (-lta) + possessive -an. koti "home" + seutu "region". Consonant change t → d
+vuosikymmenen | (for) a decade | vuosikymmen | Accusative used for duration. vuosi "year" + kymmen "ten"
+ulkomailla | abroad | ulkomaat | Adessive plural: "olla ulkomailla" = to be abroad
+asuttuani | after living | asua | Temporal construction + -ni: "vuosikymmenen ulkomailla asuttuani" = after I had lived abroad for a decade
+ymmärsin | I understood | ymmärtää | Past tense, 1st person singular
+oli | was; had | olla | Forms the past perfect: "oli tarkoittanut" = had meant
+tarkoittanut | meant | tarkoittaa | Past participle
+kaipuu | longing, yearning |  | From kaivata "to miss, to long for"
+kohdistunut | been directed (at) | kohdistua | Past participle: "ei kohdistunut johonkin" = was not aimed at something
+niinkään | so much |  | "ei niinkään X vaan Y" = not so much X as Y
+maisemiin | (at) landscapes | maisema | Illative plural, after "kohdistua"
+ihmisiin | (at) people | ihminen | Illative plural
+vaan | but (rather) |  | Used after a negation: "ei X vaan Y" = not X but Y
+johonkin | (at) something | jokin | Illative of jokin
+vaikeammin | more difficult(ly) | vaikea | Comparative adverb
+sanoitettavaan | to put into words | sanoittaa | Passive present participle, illative: "vaikeammin sanoitettava" = harder to put into words
+tapaan | (at) the way | tapa | Illative of tapa "way, manner". "tapa, jolla…" = the way in which…
+jolla | in which, by which | joka | Relative pronoun, adessive
+syksyn | autumn's | syksy | Genitive (-n)
+valo | light
+lankesi | fell | langeta | Past tense: light or a shadow falling. Literary
+pihakoivujen | of the birches in the yard | pihakoivu | Genitive plural. piha "yard" + koivu "birch"
+lomitse | through, between |  | Postposition after a genitive. Literary
+siihen | (at) that | se | Illative of se, agrees with "hiljaisuuteen"
+hiljaisuuteen | (at) the silence | hiljaisuus | Illative (-teen)
+joka | which, that |  | Relative pronoun
+laskeutui | descended, settled | laskeutua | Verb, past tense, 3rd person singular
+kylän | of the village | kylä | Genitive, with "ylle"
+ylle | over |  | Postposition expressing movement: "kylän ylle" = over the village
+ensilumen | the first snow | ensilumi | Genitive, with "jälkeen". ensi "first" + lumi "snow"
+lopulta | finally, eventually |  | Adverb
+palasin | I returned | palata | Past tense, 1st person singular
+ennallaan | as before, unchanged |  | Adverb: "olla ennallaan" = to be as it was
+peruuttamattomasti | irreversibly | peruuttamaton | Adverb (-sti). peruuttaa "to reverse" + -maton "un-"
+muuttunut | changed | muuttua | Past participle: "oli muuttunut" = had changed
+muutos | the change
+tapahtunut | happened | tapahtua | Past participle: "ei ollut tapahtunut" = had not happened
+kylässä | in the village | kylä | Inessive (-ssä)
+minussa | in me | minä | Inessive of minä
+kurjet | the cranes | kurki | Nominative plural. Cranes migrating south are a sign of autumn in Finland
+lähtivät | left | lähteä | Verb, past tense, 3rd person plural
+etelään | (to the) south | etelä | Illative (-än): direction
+kuten | as, like |  | Conjunction
+ennenkin | before (too) | ennen | ennen + -kin "also": "kuten ennenkin" = as before
+katsoin | I looked at | katsoa | Past tense, 1st person singular
+kuin | like, as |  | Comparison: "katsoa jotakin kuin…" = to look at something as if it were…
+vanhoja | old | vanha | Partitive plural, agrees with "tuttaviani"
+tuttaviani | my acquaintances | tuttava | Partitive plural + possessive -ni
+tiesivät | knew | tietää | Verb, past tense, 3rd person plural
+jotakin | something | jokin | Partitive of jokin
+minä | I |  | Personal pronoun (here for emphasis)
+olin | I was | olla | Past tense, 1st person singular
+oppimassa | learning | oppia | MA-infinitive, inessive: "olla oppimassa" = to be in the process of learning

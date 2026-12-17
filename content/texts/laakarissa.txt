@@ -1,0 +1,103 @@
+title: Lääkärissä
+subtitle: At the doctor's
+level: B1
+type: conversation
+topics: health
+cover: laakarissa
+
+--- text ---
+Lääkäri: Päivää. Mikä teitä vaivaa?
+Juha: Päivää. Minulla on ollut kurkku kipeä jo kolme päivää, ja eilen illalla nousi kuume.
+Lääkäri: Ymmärrän. Kuinka korkea kuume oli?
+Juha: Mittasin sen ennen nukkumaanmenoa, ja se oli melkein 39 astetta.
+Lääkäri: Onko teillä yskää tai nuhaa?
+Juha: Vähän yskää, mutta nenä ei ole tukossa.
+Lääkäri: Katsotaanpa kurkkua. Avatkaa suu ja sanokaa "aa".
+Juha: Aa…
+Lääkäri: Nielurisat ovat turvoksissa. Otan nielusta näytteen, jotta näemme, onko kyseessä bakteeri-infektio.
+Juha: Saanko sitten antibiootteja?
+Lääkäri: Vain jos testi on positiivinen. Sillä välin levätkää, juokaa paljon ja ottakaa tarvittaessa kipulääkettä.
+Juha: Selvä. Kiitos paljon.
+
+--- spoken ---
+Lääkäri: Päivää. Mikäs teitä vaivaa?
+Juha: Päivää. Mulla on ollu kurkku kipee jo kolme päivää, ja eilen illalla nous kuume.
+Lääkäri: Ymmärrän. Kuinka korkee kuume oli?
+Juha: Mä mittasin sen ennen nukkumaanmenoo, ja se oli melkein 39 astetta.
+Lääkäri: Onks teillä yskää tai nuhaa?
+Juha: Vähän yskää, mut nenä ei oo tukossa.
+Lääkäri: Katotaanpa kurkkua. Avatkaa suu ja sanokaa "aa".
+Juha: Aa…
+Lääkäri: Nielurisat on turvoksissa. Mä otan nielusta näytteen, niin nähdään, onks kyseessä bakteeri-infektio.
+Juha: Saanks mä sit antibiootteja?
+Lääkäri: Vaan jos testi on positiivinen. Sillä välin levätkää, juokaa paljon ja ottakaa tarvittaessa kipulääkettä.
+Juha: Selvä. Kiitos paljon.
+
+--- words ---
+lääkäri | doctor
+päivää | good day; days | päivä | Partitive. As a greeting "Päivää!" = Good day / Hello; after a number "kolme päivää" = three days
+mikä | what |  | Question word
+teitä | you (polite) | te | Partitive of te. Te is the polite "you", used with doctors and strangers
+vaivaa | bothers, troubles | vaivata | "Mikä teitä vaivaa?" = What seems to be the problem?
+juha | Juha | Juha | A man's name
+minulla | I have | minä | Adessive: "minulla on" = I have
+on | is, has | olla | "on ollut" = has been (perfect tense)
+ollut | been | olla | Past participle: "minulla on ollut" = I have had
+kurkku | throat |  | Also "cucumber"
+kipeä | sore, painful |  | "kurkku kipeä" = a sore throat
+jo | already; for |  | "jo kolme päivää" = for three days already
+nousi | rose, went up | nousta | Verb, past tense: "nousi kuume" = I got a fever
+kuume | fever, temperature
+korkea | high |  | Adjective
+mittasin | I measured | mitata | Verb, past tense, 1st person singular
+sen | it | se | Accusative of se
+nukkumaanmenoa | going to bed | nukkumaanmeno | Partitive after "ennen". nukkumaan "to sleep" + meno "going"
+yskää | a cough | yskä | Partitive (-ää)
+nuhaa | a runny nose, a cold | nuha | Partitive (-aa)
+vähän | a little |  | Adverb
+nenä | nose
+tukossa | blocked, stuffy |  | "nenä on tukossa" = my nose is blocked
+katsotaanpa | let's have a look | katsoa | Passive used as "let's…", + softening suffix -pa
+kurkkua | throat | kurkku | Partitive: the object of "katsoa"
+avatkaa | open | avata | Polite/plural imperative: "Please open"
+suu | mouth
+sanokaa | say | sanoa | Polite/plural imperative
+aa | "ah" |  | The sound you make at the doctor's
+nielurisat | the tonsils | nielurisa | Plural. nielu "throat, pharynx" + risa "tonsil"
+ovat | are | olla | Verb, 3rd person plural
+turvoksissa | swollen |  | "olla turvoksissa" = to be swollen
+nielusta | from the throat | nielu | Elative (-sta): "from (inside)"
+näytteen | a sample | näyte | Accusative (-en)
+jotta | so that |  | Conjunction
+näemme | we (will) see | nähdä | Verb, 1st person plural
+kyseessä | in question |  | "onko kyseessä…" = whether it is…
+bakteeri-infektio | bacterial infection |  | Compound: bakteeri "bacterium" + infektio "infection"
+saanko | will I get, may I | saada | Verb, 1st person singular + question suffix -ko
+antibiootteja | antibiotics | antibiootti | Partitive plural (-eja)
+vain | only |  | Adverb
+testi | the test
+positiivinen | positive |  | Adjective
+sillä | (at) that | se | "Sillä välin" = Meanwhile
+välin | interval | väli | "Sillä välin" = Meanwhile
+levätkää | rest | levätä | Polite/plural imperative
+juokaa | drink | juoda | Polite/plural imperative
+paljon | a lot |  | Adverb
+ottakaa | take | ottaa | Polite/plural imperative
+tarvittaessa | if needed, as needed | tarvita | Fixed form meaning "when necessary"
+kipulääkettä | painkiller(s) | kipulääke | Partitive (-ttä). kipu "pain" + lääke "medicine"
+kiitos | thank you |  | "Kiitos paljon" = Thank you very much
+
+--- spoken words ---
+mikäs < mikä | what | mikä | The extra -s makes the question sound friendlier
+on | is, has; are | olla | "mulla on ollu" = I have had. Speech also uses "on" with plural subjects: written "nielurisat ovat" → spoken "nielurisat on"
+ollu < ollut | been | olla | Past participle: the final -t is dropped in speech
+kipee < kipeä | sore, painful | kipeä | In speech -eä becomes a long -ee
+nous < nousi | rose, went up | nousta | Past tense: the final -i is dropped. "nous kuume" = I got a fever
+korkee < korkea | high | korkea | In speech -ea becomes a long -ee
+nukkumaanmenoo < nukkumaanmenoa | going to bed | nukkumaanmeno | Partitive after "ennen". In speech -oa becomes a long -oo
+onks < onko | do (you) have? is it? | olla | Spoken question ending -ks instead of -ko
+katotaanpa < katsotaanpa | let's have a look | katsoa | ts is shortened to t in this verb in speech
+niin | so, then |  | "I'll take a sample, then we'll see…". The written version uses "jotta" (so that)
+nähdään < näemme | we'll see | nähdä | Speech uses the passive form for "we": "(me) nähdään" = we see
+saanks < saanko | will I get, may I | saada | Spoken question ending -ks instead of -ko
+vaan < vain | only | vain | In speech vain is usually pronounced "vaan". In written Finnish vaan means "but (rather)"

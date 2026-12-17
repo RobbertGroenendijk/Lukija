@@ -1,0 +1,33 @@
+title: Minun perheeni
+subtitle: My family
+level: A1
+type: story
+topics: family
+cover: minun-perheeni
+
+--- text ---
+Minun nimeni on Emma. Olen kymmenen vuotta vanha. Minulla on äiti, isä ja pikkuveli.
+
+Äiti on opettaja. Isä on kokki. Hän tekee hyvää ruokaa. Pikkuveli on kolme vuotta vanha. Hän leikkii paljon.
+
+Meillä on myös kissa. Sen nimi on Misu. Misu on musta ja valkoinen. Se nukkuu aina minun sängyssäni.
+
+--- words ---
+minun | my | minä | Genitive: "minun nimeni" = my name
+nimeni | my name | nimi | Possessive ending -ni: "my"
+emma | Emma | Emma | A girl's name
+kymmenen | ten |  | Number
+vanha | old |  | "kymmenen vuotta vanha" = ten years old
+äiti | mother, mum
+pikkuveli | little brother |  | pikku "little" + veli "brother"
+opettaja | teacher |  | From opettaa "to teach"
+kokki | cook, chef
+tekee | makes, does | tehdä | Verb, 3rd person singular
+ruokaa | food | ruoka | Partitive: an unspecified amount
+leikkii | plays | leikkiä | Verb, 3rd person singular. Used for children's play
+meillä | we have | me | Adessive: "meillä on" = we have
+misu | Misu | Misu | A common name for a cat
+musta | black |  | Adjective
+valkoinen | white |  | Adjective
+nukkuu | sleeps | nukkua | Verb, 3rd person singular
+sängyssäni | in my bed | sänky | Inessive -ssä "in" + -ni "my". Consonant change nk → ng

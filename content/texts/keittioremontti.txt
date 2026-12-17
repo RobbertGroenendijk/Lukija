@@ -1,0 +1,98 @@
+title: Keittiöremontti
+subtitle: The kitchen renovation
+level: B2
+type: conversation
+topics: home
+cover: keittioremontti
+
+--- text ---
+Outi: Olen miettinyt, että meidän pitäisi vihdoin remontoida keittiö. Kaapit ovat peräisin 80-luvulta.
+Kari: Periaatteessa olen samaa mieltä, mutta kustannukset huolestuttavat minua. Mistä saamme rahat?
+Outi: Voisimme tehdä osan työstä itse. Maalaaminen ja purkaminen eivät vaadi ammattilaista.
+Kari: Muistatko, miten kylpyhuoneen kanssa kävi? Sen piti kestää kaksi viikkoa, ja siihen meni puoli vuotta.
+Outi: Siitä on opittu. Tällä kertaa laadimme aikataulun ja pyydämme useita tarjouksia.
+Kari: Hyvä on, kunhan sähkötyöt jätetään sähköasentajalle.
+Outi: Tietysti. Sehän on jopa lain mukaan pakollista.
+Kari: Sitten ehdotan, että aloitamme budjetista emmekä kaakeleiden väristä.
+
+--- spoken ---
+Outi: Mä oon miettiny, et meidän pitäis vihdoin remontoida keittiö. Kaapit on 80-luvulta.
+Kari: Periaatteessa mä oon samaa mieltä, mut kustannukset huolestuttaa mua. Mistä me saadaan rahat?
+Outi: Me voitais tehdä osa työstä ite. Maalaaminen ja purkaminen ei vaadi ammattilaista.
+Kari: Muistaks sä, miten kylppärin kanssa kävi? Sen piti kestää kaks viikkoo, ja siihen meni puol vuotta.
+Outi: Siitä on opittu. Tällä kertaa me tehdään aikataulu ja pyydetään monta tarjousta.
+Kari: No okei, kunhan sähkötyöt jätetään sähkärille.
+Outi: Tietty. Sehän on jopa lain mukaan pakollista.
+Kari: Sit mä ehdotan, et me alotetaan budjetista eikä kaakeleiden väristä.
+
+--- words ---
+outi | Outi | Outi | A woman's name
+miettinyt | thought, been thinking | miettiä | Past participle: "olen miettinyt" = I have been thinking
+meidän | we | me | Genitive: "meidän pitäisi" = we should
+remontoida | to renovate |  | Basic infinitive
+keittiö | the kitchen
+kaapit | the cupboards | kaappi | Nominative plural. Consonant change pp → p
+peräisin | originating (from) |  | "olla peräisin jostakin" = to date from something
+luvulta | from the (19)80s | luku | "80-luku" = the 1980s. Ablative: "from"
+kari | Kari | Kari | A man's name
+periaatteessa | in principle | periaate | Inessive
+samaa | the same | sama | Partitive: "olla samaa mieltä" = to agree
+mieltä | opinion, mind | mieli | Partitive: "olla samaa mieltä" = to agree
+kustannukset | the costs | kustannus | Nominative plural
+huolestuttavat | worry | huolestuttaa | Verb, 3rd person plural
+mistä | from where |  | Question word
+saamme | do we get | saada | Verb, 1st person plural
+rahat | the money | raha | Plural: the money needed for something
+voisimme | we could | voida | Conditional, 1st person plural
+osan | a part | osa | Accusative
+työstä | of the work | työ | Elative
+maalaaminen | painting |  | Noun made from maalata "to paint"
+purkaminen | demolition, taking apart |  | Noun made from purkaa "to dismantle"
+vaadi | require | vaatia | Negative form. Consonant change t → d
+ammattilaista | a professional | ammattilainen | Partitive. From ammatti "profession"
+muistatko | do you remember | muistaa | 2nd person singular + question ending -ko
+kylpyhuoneen | the bathroom | kylpyhuone | Genitive, with "kanssa"
+kanssa | with |  | "miten X:n kanssa kävi" = how things went with X
+kävi | went, happened | käydä | Past tense
+piti | was supposed to | pitää | Past tense: "sen piti kestää" = it was supposed to take
+kestää | to take, to last |  | Basic infinitive
+viikkoa | weeks | viikko | Partitive singular after a number
+meni | took, went | mennä | Past tense: "siihen meni" = it took
+puoli | half |  | "puoli vuotta" = half a year
+opittu | learned | oppia | Passive: "Siitä on opittu" = Lessons have been learned
+tällä | this | tämä | "tällä kertaa" = this time
+kertaa | time | kerta | "tällä kertaa" = this time
+laadimme | we'll draw up | laatia | Verb, 1st person plural. Consonant change t → d
+aikataulun | a schedule | aikataulu | Accusative
+pyydämme | we'll ask for | pyytää | Verb, 1st person plural. Consonant change t → d
+tarjouksia | quotes, offers | tarjous | Partitive plural
+hyvä | good |  | "Hyvä on" = All right then
+sähkötyöt | the electrical work | sähkötyö | Plural. sähkö "electricity" + työ "work"
+jätetään | are left | jättää | Passive, present tense
+sähköasentajalle | to an electrician | sähköasentaja | Allative
+tietysti | of course |  | Adverb
+sehän | it (is), after all | se | -hän adds "after all, you know"
+lain | the law | laki | Genitive: "lain mukaan" = by law. The k disappears
+pakollista | compulsory | pakollinen | Partitive
+aloitamme | we start | aloittaa | Verb, 1st person plural
+budjetista | with the budget | budjetti | Elative: "aloittaa jostakin" = to start with something
+emmekä | and not | ei | emme + -kä: "and we don't"
+kaakeleiden | of the tiles | kaakeli | Genitive plural
+väristä | the colour | väri | Elative, after "aloittaa"
+
+--- spoken words ---
+miettiny < miettinyt | thought, been thinking | miettiä | The final -t is dropped in speech
+huolestuttaa < huolestuttavat | worry |  | Speech uses the singular verb with plural subjects
+saadaan < saamme | do we get | saada | Passive form used for "we"
+voitais < voisimme | we could | voida | Conditional passive used for "we": "me voitais" = we could
+osa < osan | a part |  | After a passive form the object has no -n
+muistaks < muistatko | do you remember | muistaa | Spoken question ending -ks
+kylppärin < kylpyhuoneen | the bathroom | kylppäri | Informal word, genitive
+viikkoo < viikkoa | weeks | viikko | In speech -oa becomes a long -oo
+tehdään < laadimme | we'll make | tehdä | Passive form used for "we"
+aikataulu < aikataulun | a schedule |  | After a passive form the object has no -n
+pyydetään < pyydämme | we'll ask for | pyytää | Passive form used for "we"
+tarjousta < tarjouksia | quotes, offers | tarjous | Partitive singular, after "monta"
+no | well |  | Filler word: "No okei" = Well, okay
+sähkärille < sähköasentajalle | to an electrician | sähkäri | Informal word, allative
+alotetaan < aloitamme | we start | aloittaa | Passive form used for "we". The i in -oi- is dropped in speech

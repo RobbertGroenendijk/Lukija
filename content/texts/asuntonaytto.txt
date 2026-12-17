@@ -1,0 +1,91 @@
+title: Asuntonäyttö
+subtitle: Viewing a flat
+level: B1
+type: conversation
+topics: home
+cover: asuntonaytto
+
+--- text ---
+Vuokranantaja: Tervetuloa katsomaan asuntoa! Tässä on olohuone ja keittiö.
+Mari: Tämä on valoisa. Kuinka suuri asunto on?
+Vuokranantaja: Neljäkymmentäviisi neliötä. Makuuhuone on pihan puolella, joten siellä on hiljaista.
+Mari: Sisältyykö vesi vuokraan?
+Vuokranantaja: Vesi sisältyy, mutta sähkösopimus täytyy tehdä itse.
+Mari: Saako täällä pitää lemmikkejä? Minulla on vanha ja rauhallinen kissa.
+Vuokranantaja: Kissa sopii hyvin. Milloin haluaisit muuttaa?
+Mari: Mieluiten kuun alussa, jos se on mahdollista.
+Vuokranantaja: Se onnistuu. Vuokravakuus on kahden kuukauden vuokra.
+Mari: Hyvä. Mietin asiaa ja soitan sinulle huomenna.
+
+--- spoken ---
+Vuokranantaja: Tervetuloa kattoon asuntoo! Tässä on olkkari ja keittiö.
+Mari: Tää on valosa. Kuinka iso tää asunto on?
+Vuokranantaja: Neljäkytviis neliöö. Makkari on pihan puolella, joten siellä on hiljasta.
+Mari: Sisältyyks vesi vuokraan?
+Vuokranantaja: Vesi sisältyy, mut sähkösopimus pitää tehdä ite.
+Mari: Saaks täällä pitää lemmikkejä? Mulla on vanha ja rauhallinen kissa.
+Vuokranantaja: Kissa sopii hyvin. Millon sä haluisit muuttaa?
+Mari: Mieluiten kuun alussa, jos se on mahdollista.
+Vuokranantaja: Se onnistuu. Takuuvuokra on kahen kuukauden vuokra.
+Mari: Hyvä. Mä mietin asiaa ja soitan sulle huomenna.
+
+--- words ---
+vuokranantaja | landlord |  | vuokra "rent" + antaja "giver"
+tervetuloa | welcome |  | Greeting
+katsomaan | to look at | katsoa | MA-infinitive: "(come) to look at"
+asuntoa | the flat | asunto | Partitive, after "katsoa"
+olohuone | living room |  | olo "being" + huone "room"
+keittiö | kitchen
+valoisa | bright, full of light |  | From valo "light"
+suuri | big, large |  | Adjective
+asunto | flat, home |  | From asua "to live"
+neljäkymmentäviisi | forty-five |  | neljä "four" + kymmentä "tens" + viisi "five"
+neliötä | square metres | neliö | Partitive singular after a number
+makuuhuone | bedroom |  | makuu "lying down" + huone "room"
+pihan | of the courtyard | piha | Genitive, with "puolella"
+puolella | on the side of | puoli | Postposition after a genitive
+hiljaista | quiet | hiljainen | Partitive: "siellä on hiljaista" = it is quiet there
+sisältyykö | is (it) included | sisältyä | 3rd person singular + question ending -kö
+vuokraan | in the rent | vuokra | Illative, after "sisältyä"
+sisältyy | is included | sisältyä | "sisältyä johonkin" = to be included in something
+sähkösopimus | electricity contract |  | sähkö "electricity" + sopimus "contract"
+täytyy | must, has to | täytyä | Followed by the infinitive
+tehdä | to make |  | "tehdä sopimus" = to sign a contract
+saako | is it allowed, may one | saada | 3rd person singular + question ending -ko
+pitää | to keep, to have |  | Here "to keep (a pet)"
+lemmikkejä | pets | lemmikki | Partitive plural
+rauhallinen | calm |  | Adjective
+sopii | is fine, suits | sopia | Verb, 3rd person singular
+milloin | when |  | Question word
+haluaisit | would you like | haluta | Conditional, 2nd person singular
+muuttaa | to move (in) |  | Basic infinitive
+mieluiten | preferably |  | Superlative adverb
+kuun | of the month | kuu | Genitive. Kuu means both "moon" and "month"
+alussa | at the beginning | alku | Inessive. Consonant change: the k disappears
+mahdollista | possible | mahdollinen | Partitive
+onnistuu | works, is possible | onnistua | "Se onnistuu" = That can be arranged
+vuokravakuus | rental deposit |  | vuokra "rent" + vakuus "security"
+kahden | of two | kaksi | Genitive
+kuukauden | month(s) | kuukausi | Genitive: "kahden kuukauden vuokra" = two months' rent
+vuokra | rent
+mietin | I'll think about | miettiä | Verb, 1st person singular
+asiaa | it, the matter | asia | Partitive
+soitan | I'll call | soittaa | Verb, 1st person singular
+sinulle | you | sinä | Allative: "soittaa jollekin" = to call someone
+
+--- spoken words ---
+kattoon < katsomaan | to look at | katsoa | ts becomes tt, and the ending -maan is shortened
+asuntoo < asuntoa | the flat | asunto | In speech -oa becomes a long -oo
+olkkari < olohuone | living room |  | Informal word
+valosa < valoisa | bright, full of light | valoisa | The i in -oi- is dropped in speech
+neljäkytviis < neljäkymmentäviisi | forty-five | neljäkymmentäviisi | In speech -kymmentä becomes -kyt
+neliöö < neliötä | square metres | neliö | Partitive, spoken form
+makkari < makuuhuone | bedroom |  | Informal word
+hiljasta < hiljaista | quiet | hiljainen | The i in -ai- is dropped in speech
+sisältyyks < sisältyykö | is (it) included | sisältyä | Spoken question ending -ks
+pitää | must, has to; to keep |  | "pitää tehdä" = has to be made. "pitää lemmikkejä" = to keep pets
+saaks < saako | is it allowed, may one | saada | Spoken question ending -ks
+millon < milloin | when | milloin | The i in -oi- is dropped in speech
+haluisit < haluaisit | would you like | haluta | Conditional, shortened in speech
+takuuvuokra < vuokravakuus | rental deposit |  | The everyday word. takuu "guarantee" + vuokra "rent"
+kahen < kahden | of two | kaksi | The d is often dropped in speech

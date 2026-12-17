@@ -1,0 +1,126 @@
+title: Työhaastattelu
+subtitle: The job interview
+level: B2
+type: conversation
+topics: work
+cover: tyohaastattelu
+
+--- text ---
+Haastattelija: Kertoisitteko aluksi hieman itsestänne ja siitä, miksi haitte tätä paikkaa?
+Laura: Toki. Olen työskennellyt viisi vuotta markkinoinnin parissa, viimeksi pienessä ohjelmistoyrityksessä. Haen nyt uusia haasteita, ja teidän yrityksenne arvot vastaavat hyvin omiani.
+Haastattelija: Mitä pidätte suurimpana vahvuutenanne?
+Laura: Sanoisin, että osaan yhdistää luovuuden ja analyyttisen ajattelun. Esimerkiksi edellisessä työssäni kehitin kampanjan, joka kasvatti verkkosivujen kävijämäärää lähes kolmanneksella.
+Haastattelija: Vaikuttavaa. Entä miten suhtaudutte kiireeseen ja tiukkoihin aikatauluihin?
+Laura: Kiireisinä aikoina priorisoin tehtävät huolellisesti ja kerron avoimesti, jos jokin ei ehdi valmistua ajallaan. Mielestäni rehellisyys säästää lopulta kaikkien aikaa.
+Haastattelija: Hyvä vastaus. Onko teillä kysyttävää meiltä?
+Laura: On. Millaisia mahdollisuuksia työntekijöillänne on kouluttautua työn ohessa?
+
+--- spoken ---
+Haastattelija: Kertoisitteks te aluks vähän itsestänne ja siitä, miks te haitte tätä paikkaa?
+Laura: Joo, totta kai. Mä oon työskennelly viis vuotta markkinoinnin parissa, viimeks pienessä ohjelmistoyrityksessä. Mä haen nyt uusia haasteita, ja teidän yrityksen arvot vastaa hyvin mun omia.
+Haastattelija: Mitä te pidätte teidän suurimpana vahvuutena?
+Laura: Mä sanoisin, et mä osaan yhdistää luovuuden ja analyyttisen ajattelun. Esimerkiks edellisessä työssä mä kehitin kampanjan, joka kasvatti verkkosivujen kävijämäärää melkein kolmanneksella.
+Haastattelija: Vaikuttavaa. Entä miten te suhtaudutte kiireeseen ja tiukkoihin aikatauluihin?
+Laura: Kiireisinä aikoina mä priorisoin tehtävät huolellisesti ja kerron avoimesti, jos joku ei ehdi valmistua ajoissa. Musta rehellisyys säästää lopulta kaikkien aikaa.
+Haastattelija: Hyvä vastaus. Onks teillä kysyttävää meiltä?
+Laura: On. Millasia mahdollisuuksia teidän työntekijöillä on kouluttautua työn ohessa?
+
+--- words ---
+haastattelija | interviewer |  | From haastatella "to interview"
+kertoisitteko | would you tell (us) | kertoa | Conditional (-isi-) + polite "you" (-tte) + question suffix -ko: a polite request
+aluksi | to begin with, first |  | Adverb
+hieman | a little, a bit |  | Adverb, slightly more formal than "vähän"
+itsestänne | about yourself | itse | Elative (-stä) + polite possessive -nne
+siitä | about (the fact) | se | Elative of se: "siitä, miksi…" = about why…
+haitte | you applied (for) | hakea | Past tense, 2nd person plural / polite "you"
+tätä | this | tämä | Partitive, agrees with "paikkaa"
+paikkaa | position, job | paikka | Partitive: the object of "hakea". Paikka also means "place"
+laura | Laura | Laura | A woman's name
+olen | I have; I am | olla | Forms the perfect tense: "olen työskennellyt" = I have worked
+markkinoinnin | marketing | markkinointi | Genitive, with "parissa"
+parissa | working with, in the field of |  | Postposition after a genitive: "markkinoinnin parissa" = in marketing
+viimeksi | most recently, last |  | Adverb
+pienessä | small | pieni | Inessive, agrees with "ohjelmistoyrityksessä"
+ohjelmistoyrityksessä | at a software company | ohjelmistoyritys | Inessive. ohjelmisto "software" + yritys "company"
+haen | I'm looking for | hakea | Verb, 1st person singular. Consonant change k disappears: hakea → haen
+uusia | new | uusi | Partitive plural
+haasteita | challenges | haaste | Partitive plural
+teidän | your (polite) | te | Genitive of te
+yrityksenne | your company's | yritys | Genitive + polite possessive -nne
+arvot | values | arvo | Nominative plural
+vastaavat | match, correspond to | vastata | Verb, 3rd person plural. "vastata jotakin" = to correspond to something
+hyvin | well |  | Adverb
+omiani | my own (ones) | oma | Partitive plural + possessive -ni: "omiani" = mine
+pidätte | do you consider | pitää | "pitää jotakin jonakin" = to consider something (as) something
+suurimpana | (as) the greatest | suurin | Essive (-na): agrees with "vahvuutenanne"
+vahvuutenanne | (as) your strength | vahvuus | Essive (-na) + polite possessive -nne
+osaan | I can, I know how to | osata | Verb, 1st person singular: skill, ability
+yhdistää | to combine |  | Basic infinitive
+luovuuden | creativity | luovuus | Accusative
+analyyttisen | analytical | analyyttinen | Accusative, agrees with "ajattelun"
+ajattelun | thinking | ajattelu | Accusative
+edellisessä | previous | edellinen | Inessive, agrees with "työssäni"
+työssäni | in my job | työ | Inessive (-ssä) + possessive -ni
+kehitin | I developed | kehittää | Past tense, 1st person singular. Consonant change tt → t
+kampanjan | a campaign | kampanja | Accusative
+joka | which |  | Relative pronoun
+kasvatti | increased, grew | kasvattaa | Verb, past tense, 3rd person singular
+verkkosivujen | of the website | verkkosivut | Genitive plural. verkko "net" + sivu "page"
+kävijämäärää | the number of visitors | kävijämäärä | Partitive: the object of a change. kävijä "visitor" + määrä "amount"
+lähes | nearly, almost |  | Adverb
+kolmanneksella | by a third | kolmannes | Adessive (-lla): the amount of a change
+vaikuttavaa | impressive | vaikuttava | Partitive: "(That is) impressive"
+entä | and what about |  | Introduces a new question
+suhtaudutte | do you feel about, deal with | suhtautua | Polite "you". "suhtautua johonkin" = to have an attitude towards something
+kiireeseen | (to) time pressure, being busy | kiire | Illative (-seen), after "suhtautua"
+tiukkoihin | tight | tiukka | Illative plural, agrees with "aikatauluihin"
+aikatauluihin | (to) schedules | aikataulu | Illative plural. aika "time" + taulu "board"
+kiireisinä | busy | kiireinen | Essive plural: "kiireisinä aikoina" = at busy times
+aikoina | (at) times | aika | Essive plural: time expression
+priorisoin | I prioritise | priorisoida | Verb, 1st person singular
+huolellisesti | carefully | huolellinen | Adverb (-sti)
+kerron | I tell, I say | kertoa | Verb, 1st person singular. Consonant change rt → rr
+avoimesti | openly | avoin | Adverb (-sti)
+ehdi | have time (to) | ehtiä | "ei ehdi valmistua ajallaan" = will not be finished in time
+valmistua | to be finished, completed |  | Basic infinitive
+ajallaan | on time | aika | Adessive + possessive -an: fixed expression
+mielestäni | in my opinion | mieli | Elative + possessive -ni: "mielestäni" = in my mind
+rehellisyys | honesty |  | From rehellinen "honest"
+säästää | saves |  | Verb, 3rd person singular
+lopulta | in the end |  | Adverb
+kaikkien | everyone's | kaikki | Genitive plural
+aikaa | time | aika | Partitive (-a)
+vastaus | answer
+kysyttävää | questions (to ask) | kysyä | Passive participle in the partitive: "something to ask"
+meiltä | (from) us | me | Ablative (-ltä): "kysyä joltakin" = to ask someone
+on | yes (I do); is, has | olla | Answering a yes/no question by repeating the verb: "Onko…?" – "On."
+millaisia | what kind of | millainen | Partitive plural
+mahdollisuuksia | opportunities | mahdollisuus | Partitive plural
+työntekijöillänne | your employees (have) | työntekijä | Adessive plural + polite -nne: "työntekijöillänne on" = your employees have
+kouluttautua | to get further training |  | Reflexive verb: to train oneself
+työn | (the) work | työ | Genitive, with "ohessa"
+ohessa | alongside |  | Postposition: "työn ohessa" = alongside work
+
+--- spoken words ---
+kertoisitteks < kertoisitteko | would you tell (us) | kertoa | Polite conditional with the spoken question ending -ks
+vähän < hieman | a little, a bit |  | The everyday word; "hieman" is more formal
+miks < miksi | why | miksi | The final -i is dropped in speech
+joo < toki | yes, yeah |  | The everyday word for "yes"
+totta | true | tosi | "totta kai" = of course
+kai | probably, surely |  | "totta kai" = of course
+työskennelly < työskennellyt | worked | työskennellä | Past participle: the final -t is dropped in speech
+viimeks < viimeksi | most recently, last | viimeksi | The ending -ksi becomes -ks in speech
+yrityksen < yrityksenne | company's | yritys | Genitive, without the possessive suffix: "teidän yrityksen" = your company's
+vastaa < vastaavat | match, correspond to | vastata | Speech uses the singular verb with plural subjects: "arvot vastaa"
+mun | my | minä | Spoken form of "minun". "mun omia" = my own, written "omiani"
+omia < omiani | own (ones) | oma | Partitive plural, without the possessive suffix -ni
+vahvuutena < vahvuutenanne | (as) strength | vahvuus | Essive (-na), without the possessive suffix -nne
+esimerkiks < esimerkiksi | for example | esimerkki | The ending -ksi becomes -ks in speech
+työssä < työssäni | in (my) job | työ | Inessive (-ssä), without the possessive suffix -ni
+melkein < lähes | almost |  | The everyday word; "lähes" is more formal
+joku < jokin | something |  | In written Finnish joku is "someone" and jokin "something"; speech often uses joku for both
+ajoissa < ajallaan | in time, on time |  | Adverb
+musta < mielestäni | in my opinion | minä | Short for "minusta". (The adjective musta means "black")
+on | yes (I do); is, has | olla | Answering a yes/no question by repeating the verb: "Onko…?" – "On."
+millasia < millaisia | what kind of | millainen | Partitive plural. The i in -ai- is dropped in speech
+työntekijöillä < työntekijöillänne | employees (have) | työntekijä | Adessive plural, without the possessive suffix -nne

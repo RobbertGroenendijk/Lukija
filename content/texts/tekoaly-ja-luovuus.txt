@@ -1,0 +1,88 @@
+title: Tekoäly ja luovuus
+subtitle: Artificial intelligence and creativity
+level: C2
+type: conversation
+topics: ideas, culture
+cover: tekoaly-ja-luovuus
+
+--- text ---
+Toimittaja: Väitöskirjassanne esitätte, ettei tekoälyä tulisi kutsua luovaksi. Eikö kyse ole lopulta pelkästä määritelmästä?
+Tutkija: Määritelmät eivät ole viattomia. Se, mitä nimitämme luovuudeksi, ohjaa sitä, kenen työtä pidämme korvaamattomana.
+Toimittaja: Kriitikkonne huomauttavat, että myös ihminen ammentaa väistämättä aiemmin kuulemastaan ja näkemästään.
+Tutkija: Epäilemättä. Ihminen panee kuitenkin teoksessaan jotain alttiiksi: maineensa, vakaumuksensa, joskus jopa vapautensa. Kone ei voi hävetä.
+Toimittaja: Kärjistäen sanottuna taide edellyttää siis mahdollisuutta epäonnistua?
+Tutkija: Sanoisin pikemminkin, että se edellyttää jotakuta, jolle epäonnistumisella on väliä.
+
+--- spoken ---
+Toimittaja: Te esitätte teidän väitöskirjassa, ettei tekoälyä pitäis kutsua luovaks. Eiks kyse oo lopulta pelkästä määritelmästä?
+Tutkija: Määritelmät ei oo viattomia. Se, mitä me nimitetään luovuudeks, ohjaa sitä, kenen työtä me pidetään korvaamattomana.
+Toimittaja: Teidän kriitikot huomauttaa, et ihminenkin ammentaa väistämättä siitä, mitä se on aiemmin kuullu ja nähny.
+Tutkija: Epäilemättä. Ihminen panee kuitenkin teoksessaan jotain alttiiks: maineensa, vakaumuksensa, joskus jopa vapautensa. Kone ei voi hävetä.
+Toimittaja: Kärjistäen sanottuna taide siis edellyttää mahdollisuutta epäonnistua?
+Tutkija: Mä sanoisin ennemmin, et se edellyttää jotakuta, jolle epäonnistumisella on väliä.
+
+--- words ---
+toimittaja | journalist |  | Also "editor"
+väitöskirjassanne | in your doctoral thesis | väitöskirja | Inessive + polite -nne "your"
+esitätte | you argue, you present | esittää | Polite "you" form
+tekoälyä | artificial intelligence | tekoäly | Partitive. teko- "artificial" + äly "intelligence"
+tulisi | should | tulla | Conditional. A formal alternative to "pitäisi"
+kutsua | be called |  | "kutsua joksikin" = to call something
+luovaksi | creative | luova | Translative, after "kutsua"
+eikö | isn't (it) | ei | ei + question ending -kö
+pelkästä | (of) a mere | pelkkä | Elative. Consonant change kk → k
+määritelmästä | definition | määritelmä | Elative, after "kyse on"
+tutkija | researcher |  | From tutkia "to study, to research"
+määritelmät | definitions | määritelmä | Nominative plural
+viattomia | innocent | viaton | Partitive plural. Literally "without fault"
+nimitämme | we call, we term | nimittää | Verb, 1st person plural
+luovuudeksi | creativity | luovuus | Translative, after "nimittää"
+ohjaa | guides, steers | ohjata | Verb, 3rd person singular
+kenen | whose | kuka | Genitive
+pidämme | we consider | pitää | "pitää jotakin jonakin" = to consider something as something
+korvaamattomana | irreplaceable | korvaamaton | Essive. From korvata "to replace"
+kriitikkonne | your critics | kriitikko | Plural + polite -nne "your"
+huomauttavat | point out | huomauttaa | Verb, 3rd person plural
+ihminen | a human being
+ammentaa | draws (on) |  | Literally "to ladle": "ammentaa jostakin" = to draw on something
+väistämättä | inevitably | väistää | Literally "without dodging"
+aiemmin | previously |  | Adverb
+kuulemastaan | from what they have heard | kuulla | Agent participle, elative + -an
+näkemästään | from what they have seen | nähdä | Agent participle, elative + -än
+epäilemättä | undoubtedly | epäillä | Literally "without doubting"
+panee | puts | panna | "panna alttiiksi" = to put at stake
+teoksessaan | in their work | teos | Inessive + -an "their own"
+alttiiksi | at stake, exposed | altis | Translative: "panna alttiiksi" = to put at stake
+maineensa | their reputation | maine | Accusative + -nsa
+vakaumuksensa | their convictions | vakaumus | Accusative + -nsa
+joskus | sometimes |  | Adverb
+vapautensa | their freedom | vapaus | Accusative + -nsa
+kone | a machine
+hävetä | to feel shame |  | Basic infinitive
+kärjistäen | exaggerating | kärjistää | "kärjistäen sanottuna" = to put it bluntly
+sanottuna | said, put | sanoa | Passive participle, essive
+taide | art
+mahdollisuutta | the possibility | mahdollisuus | Partitive
+epäonnistua | to fail |  | epä- "un-" + onnistua "to succeed"
+pikemminkin | rather | pikemmin | Adverb
+jotakuta | someone | joku | Partitive
+jolle | to whom | joka | Relative pronoun, allative
+epäonnistumisella | failure | epäonnistuminen | Adessive: "jollakin on väliä" = something matters
+väliä | importance, difference | väli | Partitive: "on väliä" = matters
+
+--- spoken words ---
+väitöskirjassa < väitöskirjassanne | in (your) doctoral thesis | väitöskirja | Inessive, without the polite ending -nne
+pitäis < tulisi | should | pitää | More everyday than "tulisi". The final -i is dropped
+luovaks < luovaksi | creative | luova | The ending -ksi becomes -ks in speech
+eiks < eikö | isn't (it) | ei | Spoken question ending -ks
+se | it; he, she |  | In speech "se" is commonly used for people as well
+nimitetään < nimitämme | we call, we term | nimittää | Passive form used for "we"
+luovuudeks < luovuudeksi | creativity | luovuus | The ending -ksi becomes -ks in speech
+pidetään < pidämme | we consider | pitää | Passive form used for "we"
+kriitikot < kriitikkonne | critics | kriitikko | Nominative plural, without the polite ending -nne
+huomauttaa < huomauttavat | point out |  | Speech uses the singular verb with plural subjects
+ihminenkin | a human being, too | ihminen | ihminen + -kin "too". The written version has "myös ihminen"
+kuullu < kuullut | heard | kuulla | The final -t is dropped. Speech uses a full clause instead of written "kuulemastaan"
+nähny < nähnyt | seen | nähdä | The final -t is dropped. Speech uses a full clause instead of written "näkemästään"
+alttiiks < alttiiksi | at stake, exposed | altis | The ending -ksi becomes -ks in speech
+ennemmin < pikemminkin | rather |  | Everyday alternative

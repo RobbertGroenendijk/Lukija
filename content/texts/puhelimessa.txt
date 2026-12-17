@@ -1,0 +1,60 @@
+title: Puhelimessa
+subtitle: On the phone
+level: A1
+type: conversation
+topics: freetime
+cover: puhelimessa
+
+--- text ---
+Liisa: Hei, Ville! Mitä kuuluu?
+Ville: Hei, Liisa! Kiitos, hyvää. Entä sinulle?
+Liisa: Hyvää. Mitä sinä teet tänään?
+Ville: En mitään. Olen kotona.
+Liisa: Minä menen elokuviin. Tuletko mukaan?
+Ville: Joo, mielelläni! Mihin aikaan?
+Liisa: Elokuva alkaa kello seitsemän.
+Ville: Hyvä. Missä me tapaamme?
+Liisa: Elokuvateatterin edessä.
+Ville: Selvä. Nähdään illalla!
+
+--- spoken ---
+Liisa: Moi, Ville! Mitä kuuluu?
+Ville: Moi, Liisa! Kiitti, hyvää. Entäs sulle?
+Liisa: Hyvää. Mitä sä teet tänään?
+Ville: En mitään. Mä oon kotona.
+Liisa: Mä meen leffaan. Tuuks sä mukaan?
+Ville: Joo, mielelläni! Mihin aikaan?
+Liisa: Leffa alkaa seittemältä.
+Ville: Hyvä. Missä me tavataan?
+Liisa: Leffateatterin edessä.
+Ville: Selvä. Nähään illalla!
+
+--- words ---
+ville | Ville | Ville | A man's name
+kuuluu | is heard | kuulua | "Mitä kuuluu?" = How are you?
+sinulle | to you | sinä | Allative: "Entä sinulle?" = And how are you?
+teet | you do | tehdä | Verb, 2nd person singular
+en | no; I do not | ei | "En mitään" = Nothing
+kotona | at home | koti | Special form: "at home"
+menen | I go, I'm going | mennä | Verb, 1st person singular
+elokuviin | to the cinema | elokuva | Illative plural: "mennä elokuviin" = to go to the cinema
+tuletko | are you coming | tulla | 2nd person singular + question ending -ko
+mukaan | along, with me |  | "tulla mukaan" = to come along
+mielelläni | gladly, I'd love to | mieli | Fixed expression with -ni "my"
+mihin | to what; where to | mikä | "Mihin aikaan?" = At what time?
+aikaan | time | aika | "Mihin aikaan?" = At what time?
+elokuva | film, movie |  | elo "life" + kuva "picture"
+alkaa | begins |  | Verb, 3rd person singular
+tapaamme | we meet | tavata | Verb, 1st person plural. Consonant change v → p
+elokuvateatterin | of the cinema | elokuvateatteri | Genitive, with "edessä"
+edessä | in front of |  | Postposition after a genitive
+nähdään | see you | nähdä | Passive form used as a goodbye
+
+--- spoken words ---
+meen < menen | I go, I'm going | mennä | Spoken short form
+leffaan < elokuviin | to the cinema | leffa | Illative. "Leffa" is the everyday word for a film
+tuuks < tuletko | are you coming | tulla | Spoken short form with the question ending -ks
+leffa < elokuva | film, movie |  | Everyday word
+seittemältä < seitsemän | at seven | seitsemän | Ablative for clock times: "seitsemältä". ts becomes tt in speech
+tavataan < tapaamme | we meet | tavata | Passive form used for "we"
+leffateatterin < elokuvateatterin | of the cinema | leffateatteri | Genitive, with "edessä"

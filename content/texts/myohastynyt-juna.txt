@@ -1,0 +1,56 @@
+title: Myöhästynyt juna
+subtitle: The late train
+level: B1
+type: story
+topics: travel
+cover: myohastynyt-juna
+
+--- text ---
+Marko istui rautatieasemalla ja katsoi kelloaan. Juna oli jo tunnin myöhässä, koska radalla oli lunta. Hänellä oli tärkeä kokous Tampereella, ja puhelimen akku oli melkein tyhjä.
+
+Viereisellä penkillä istuva vanha nainen huomasi Markon hermostuneen ilmeen ja tarjosi hänelle kahvia termospullosta. He alkoivat jutella. Nainen kertoi, että hän oli ennen työskennellyt veturinkuljettajana.
+
+Kun juna vihdoin saapui, Marko tajusi, ettei ollut ajatellut kokousta pitkään aikaan. Hän myöhästyi kokouksesta, mutta sai uuden ystävän.
+
+--- words ---
+marko | Marko | Marko | A man's name
+rautatieasemalla | at the railway station | rautatieasema | Adessive: "at"
+kelloaan | his watch | kello | Partitive + -an "his/her own"
+juna | train
+tunnin | (by) an hour | tunti | Accusative for an amount of time. Consonant change nt → nn
+myöhässä | late |  | "tunnin myöhässä" = an hour late
+radalla | on the track | rata | Adessive. Consonant change t → d
+hänellä | he had | hän | Adessive: "hänellä oli" = he had
+tärkeä | important |  | Adjective
+kokous | meeting
+tampereella | in Tampere | Tampere | Adessive: some Finnish cities use -lla instead of -ssa
+puhelimen | of the phone | puhelin | Genitive
+akku | battery
+tyhjä | empty |  | Adjective
+viereisellä | on the next | viereinen | Adessive, agrees with "penkillä"
+penkillä | bench | penkki | Adessive: "on". Consonant change kk → k
+istuva | sitting | istua | Present participle: "penkillä istuva nainen" = a woman sitting on the bench
+nainen | woman
+markon | Marko's | Marko | Genitive
+hermostuneen | nervous | hermostunut | Genitive/accusative, agrees with "ilmeen"
+ilmeen | expression, look | ilme | Accusative
+tarjosi | offered | tarjota | Past tense, 3rd person singular
+hänelle | to him | hän | Allative
+kahvia | coffee | kahvi | Partitive: some coffee
+termospullosta | from a thermos flask | termospullo | Elative: "from inside"
+alkoivat | began | alkaa | Past tense, 3rd person plural
+jutella | to chat |  | Basic infinitive
+kertoi | told, said | kertoa | Past tense, 3rd person singular
+ennen | before, in the past
+veturinkuljettajana | as a train driver | veturinkuljettaja | Essive (-na): "as". veturi "locomotive" + kuljettaja "driver"
+saapui | arrived | saapua | Past tense, 3rd person singular
+tajusi | realised | tajuta | Past tense, 3rd person singular
+ajatellut | thought (about) | ajatella | Past participle: "ettei ollut ajatellut" = that he had not thought about
+kokousta | the meeting | kokous | Partitive, after "ajatella"
+pitkään | for a long | pitkä | "pitkään aikaan" = for a long time (with a negation)
+aikaan | time | aika | "pitkään aikaan" = for a long time
+myöhästyi | was late | myöhästyä | Past tense. "myöhästyä jostakin" = to be late for something
+kokouksesta | for the meeting | kokous | Elative, after "myöhästyä"
+sai | got | saada | Past tense, 3rd person singular
+uuden | a new | uusi | Accusative
+ystävän | friend | ystävä | Accusative

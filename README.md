@@ -1,2 +1,87 @@
-# Lukija
-React app for learning finnish by reading.
+# Lukija – learn Finnish by reading
+
+Read Finnish texts and see the English translation of any word by **hovering** over it (mouse) or
+**pressing and holding** it (touch screen; keep holding and slide to other words). A quick tap also works,
+and on desktop the ← → arrow keys step through the words.
+
+## Run it
+
+```bash
+npm install
+npm run dev            # http://localhost:5173
+npm run dev -- --host  # also reachable from your phone on the same Wi-Fi
+npm run build          # production build in dist/
+```
+
+## Publishing
+
+Every push to `main` checks the texts, builds the app and publishes it on GitHub Pages
+(`.github/workflows/deploy.yml`). This needs one setting in the repository on GitHub:
+**Settings → Pages → Source → GitHub Actions**. If a text contains a mistake, nothing is published and the
+previous version stays online.
+
+## How translations work
+
+1. **Glossary**: the sample texts in `content/` have a hand-written glossary with
+   the translation, base form and a grammar note for every word form. Instant and offline.
+2. **Wiktionary** (for your own pasted texts): recognises inflected forms (`talossa` → inessive singular of
+   `talo` → "house") and shows the base word's meaning.
+3. **MyMemory machine translation** as a last resort.
+
+Online results are cached in `localStorage`. Your own texts are stored there too; they can be edited and
+deleted from the library, or edited from the text's own page.
+
+The **Offline / Online** toggle above a text chooses between the glossary (1) and the online sources (2 and 3).
+An option is greyed out when it isn't available: offline for texts without a glossary, and
+online when there is no internet connection.
+
+### Your own translations
+
+For a text you added, you can also type your own translation under each word (**Add your own translations** on the
+text's page, or **Save and add translations** when adding it). They are saved as you type, on this device. The
+toggle above the text then reads **My own / Online**; words you left empty are looked up online. A translation
+belongs to a word form, so it applies everywhere that form appears in the text.
+
+## Written and spoken Finnish
+
+The sample conversations can be switched between written (*kirjakieli*) and spoken (*puhekieli*) Finnish. The
+spoken versions are hand-written, in the same file as the text; their glossary entries also give the written
+equivalent (`mä` → `minä`). Conversations you add yourself have no spoken version, so they don't show the toggle.
+
+## Adding sample texts
+
+Each sample text is one file in `content/texts/`. Its file name is its address in the app. To add one, copy an
+existing file and change it:
+
+- **At the top:** title, English subtitle, `level` (A1–C2), `type` (`story` or `conversation`) and one or more
+  `topics` (see `src/lib/topics.ts`). `cover` is optional: without it, the picture follows from the first topic.
+- **`--- text ---`**, and for a conversation optionally **`--- spoken ---`** with the same turns in spoken Finnish.
+- **`--- words ---`** and **`--- spoken words ---`**: one line per word form:
+  `form | translation | base form | note`, or `spoken form < written form | translation | base form | note`.
+
+Words that several texts share are in `content/dictionary.txt` and `content/dictionary-spoken.txt`. A text only needs
+to list a word that isn't there, or that means something else in that text.
+
+Run `npm run check-texts` afterwards. It reports words without a translation (these also stop `npm run build`) and
+gives tips, such as words that can move to the dictionary.
+
+The app only loads the list of texts at startup, and each text when it is opened. The built app then saves everything
+on the device in the background (`sw.js`), so it also works without internet. This needs https or localhost.
+
+## Project layout
+
+- `content/`: the sample texts and shared dictionaries
+- `tools/`: checks `content/` and packages it for the app
+- `src/config/languages.ts`: reading language and base language (Finnish → English for now)
+- `src/components/Reader.tsx`: renders the text, handles hover / hold / tap / keyboard
+- `src/components/Settings.tsx`: the settings page; popup options are defined in `src/lib/popupSettings.ts`
+- `src/components/WordPopup.tsx`: the translation bubble
+- `src/components/Cover.tsx`: the cover illustration of each text (optional for a new sample text)
+- `src/styles.css`: all styling; the colours and font for light and dark mode are at the top
+- `src/lib/translate.ts`: the lookup chain and cache
+- `src/lib/tokenize.ts`: splits text into words
+
+## Turning it into an app later
+
+The UI is already touch-first and responsive, so the simplest path is [Capacitor](https://capacitorjs.com/),
+which wraps this web app as an iOS/Android app. Alternatively, it can be made installable as a PWA.

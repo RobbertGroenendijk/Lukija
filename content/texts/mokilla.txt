@@ -1,0 +1,48 @@
+title: Mökillä
+subtitle: At the summer cottage
+level: A2
+type: story
+topics: nature, family
+cover: mokilla
+
+--- text ---
+Kesällä perheemme lähtee aina mökille. Mökki sijaitsee järven rannalla, keskellä metsää. Siellä ei ole sähköä eikä juoksevaa vettä, mutta se ei haittaa.
+
+Isä lämmittää saunan joka ilta. Saunan jälkeen hyppäämme järveen uimaan. Vesi on kylmää, mutta virkistävää.
+
+Illalla istumme laiturilla ja kuuntelemme lintuja. Aurinko ei laske juuri ollenkaan, koska on keskikesä.
+
+--- words ---
+kesällä | in summer | kesä | Adessive case (-llä), used for seasons
+perheemme | our family | perhe | Possessive suffix -mme: "our"
+lähtee | leaves, goes | lähteä | Verb, 3rd person singular
+mökille | to the cottage | mökki | Allative case (-lle): "to / onto"
+mökki | cottage, summer cabin
+sijaitsee | is located | sijaita | Verb, 3rd person singular
+järven | of the lake | järvi | Genitive (-n)
+rannalla | on the shore | ranta | Adessive (-lla). Consonant change nt → nn
+keskellä | in the middle of |  | Preposition/postposition, usually with partitive
+metsää | forest | metsä | Partitive (-ä), after "keskellä"
+ole | be | olla | Negative form of "olla": "ei ole" = there is no / is not
+sähköä | electricity | sähkö | Partitive (-ä), used after a negation
+juoksevaa | running | juokseva | Partitive. Present participle of juosta "to run"
+haittaa | matter, bother | haitata | "se ei haittaa" = it doesn't matter
+lämmittää | heats (up) |  | Verb, 3rd person singular. "lämmittää sauna" = to heat the sauna
+saunan | the sauna | sauna | Accusative/genitive (-n)
+joka | every |  | "joka ilta" = every evening
+ilta | evening
+jälkeen | after |  | Postposition, follows a genitive: "saunan jälkeen" = after the sauna
+hyppäämme | we jump | hypätä | Verb, 1st person plural
+järveen | into the lake | järvi | Illative case (-en): "into"
+uimaan | (to go) swimming | uida | MA-infinitive in illative: expresses going to do something
+on | is | olla | Verb "to be", 3rd person singular
+kylmää | cold | kylmä | Partitive: describes a substance (water)
+virkistävää | refreshing | virkistävä | Partitive, agrees with "kylmää"
+istumme | we sit | istua | Verb, 1st person plural
+laiturilla | on the pier / jetty | laituri | Adessive (-lla): "on"
+kuuntelemme | we listen to | kuunnella | Verb, 1st person plural
+lintuja | birds | lintu | Partitive plural (-ja)
+laske | set (go down) | laskea | Negative form: "aurinko ei laske" = the sun does not set
+juuri | hardly (with a negation); just |  | "ei juuri ollenkaan" = hardly at all
+ollenkaan | at all |  | Used with a negation
+keskikesä | midsummer |  | keski "middle" + kesä "summer"

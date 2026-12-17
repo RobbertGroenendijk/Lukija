@@ -1,0 +1,74 @@
+title: Kellosepän perintö
+subtitle: The watchmaker's legacy
+level: C1
+type: story
+topics: family
+cover: kellosepan-perinto
+
+--- text ---
+Kun kelloseppä Aalto kuoli, hänen liikkeensä ovi pysyi suljettuna lähes vuoden. Ohikulkijat pysähtyivät silti näyteikkunan eteen, sillä seinäkellot kävivät edelleen, vaikkei kukaan ollut nähnyt kenenkään vetävän niitä.
+
+Tyttärentytär Iiris peri liikkeen vastahakoisesti. Hän oli aikonut myydä sen ensimmäiselle tarjoajalle, mutta löysi työpöydän laatikosta vihkon, johon isoisä oli kirjannut jokaisen korjaamansa kellon tarinan.
+
+Kävi ilmi, että naapurin leskirouva oli käynyt joka sunnuntai vetämässä kellot, koska oli luvannut niin. Iiris ei enää kyennyt luopumaan liikkeestä. Hän ripusti oveen kyltin, jossa luki: avoinna, kunnes toisin ilmoitetaan.
+
+--- words ---
+kelloseppä | watchmaker |  | kello "clock" + seppä "smith"
+aalto | Aalto | Aalto | A surname. Literally "wave"
+kuoli | died | kuolla | Past tense, 3rd person singular
+liikkeensä | of his shop | liike | Genitive + -nsä "his/her"
+ovi | the door
+pysyi | stayed | pysyä | Past tense, 3rd person singular
+suljettuna | closed | sulkea | Passive participle in the essive: a state
+vuoden | (for) a year | vuosi | Accusative for an amount of time
+ohikulkijat | passers-by | ohikulkija | Nominative plural. ohi "past" + kulkija "walker"
+pysähtyivät | stopped | pysähtyä | Past tense, 3rd person plural
+näyteikkunan | the shop window | näyteikkuna | Genitive, with "eteen"
+eteen | in front of |  | Postposition expressing movement
+seinäkellot | the wall clocks | seinäkello | Nominative plural
+kävivät | were running | käydä | Past tense. "kello käy" = the clock is running
+edelleen | still |  | Adverb
+vaikkei | although … not | vaikka + ei | Contraction of "vaikka ei"
+nähnyt | seen | nähdä | Past participle: "ei ollut nähnyt" = had not seen
+kenenkään | anyone | kukaan | Genitive: the subject of "vetävän"
+vetävän | winding | vetää | Participle construction: "nähdä jonkun vetävän" = to see someone wind
+tyttärentytär | granddaughter |  | Literally "daughter's daughter"
+iiris | Iiris | Iiris | A woman's name
+peri | inherited | periä | Past tense, 3rd person singular
+liikkeen | the shop | liike | Accusative
+vastahakoisesti | reluctantly | vastahakoinen | Adverb (-sti)
+aikonut | intended | aikoa | Past participle: "oli aikonut" = had intended
+ensimmäiselle | to the first | ensimmäinen | Allative
+tarjoajalle | bidder | tarjoaja | Allative. From tarjota "to offer"
+työpöydän | of the desk | työpöytä | Genitive. Consonant change t → d
+laatikosta | in the drawer | laatikko | Elative: "löytää jostakin" = to find somewhere
+vihkon | a notebook | vihko | Accusative
+isoisä | (her) grandfather |  | iso "big" + isä "father"
+kirjannut | recorded | kirjata | Past participle: "oli kirjannut" = had written down
+jokaisen | of every | jokainen | Genitive
+korjaamansa | that he had repaired | korjata | Agent participle + -nsa: "korjaamansa kello" = a clock he had repaired
+kellon | clock | kello | Genitive
+tarinan | the story | tarina | Accusative
+kävi | turned | käydä | "Kävi ilmi" = It turned out
+ilmi | out, to light |  | "käydä ilmi" = to turn out
+naapurin | the neighbour's, next-door | naapuri | Genitive
+leskirouva | widow |  | leski "widow(er)" + rouva "lady, Mrs"
+käynyt | gone, been | käydä | Past participle: "oli käynyt vetämässä" = had gone to wind
+joka | every |  | "joka sunnuntai" = every Sunday
+sunnuntai | Sunday
+vetämässä | to wind | vetää | MA-infinitive: "käydä vetämässä" = to go and wind
+kellot | the clocks | kello | Plural object
+luvannut | promised | luvata | Past participle: "oli luvannut" = had promised
+niin | so |  | "luvannut niin" = promised to do so
+kyennyt | was able | kyetä | Past participle: "ei kyennyt" = was not able
+luopumaan | to give up | luopua | MA-infinitive, after "kyetä". "luopua jostakin" = to give something up
+liikkeestä | the shop | liike | Elative, after "luopua"
+ripusti | hung | ripustaa | Past tense, 3rd person singular
+oveen | on the door | ovi | Illative
+kyltin | a sign | kyltti | Accusative. Consonant change tt → t
+jossa | on which | joka | "kyltti, jossa luki" = a sign that said
+luki | it said | lukea | Past tense. Of a text: "to be written, to say"
+avoinna | open | avoin | Fixed form, used for opening hours
+kunnes | until |  | Conjunction
+toisin | otherwise |  | Adverb
+ilmoitetaan | is announced | ilmoittaa | Passive: "kunnes toisin ilmoitetaan" = until further notice

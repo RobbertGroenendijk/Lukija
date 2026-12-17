@@ -1,0 +1,63 @@
+title: Puhelimeton viikonloppu
+subtitle: A weekend without a phone
+level: B2
+type: story
+topics: freetime, ideas
+cover: puhelimeton-viikonloppu
+
+--- text ---
+Kun Sanna huomasi vilkaisevansa puhelintaan yli sata kertaa päivässä, hän päätti tehdä kokeen. Hän sulki puhelimen laatikkoon koko viikonlopuksi ja kertoi läheisilleen, ettei olisi tavoitettavissa.
+
+Lauantaiaamu tuntui oudolta. Käsi hakeutui jatkuvasti tyhjään taskuun, ja hiljaisuus oli lähes ahdistavaa. Iltapäivällä jokin kuitenkin muuttui. Sanna luki romaanin loppuun, leipoi pullaa ja huomasi, miten hitaasti aika kului.
+
+Maanantaina puhelimessa odotti kahdeksankymmentä viestiä, joista vain kolme oli tärkeitä. Siitä lähtien Sanna on pitänyt yhden puhelimettoman päivän viikossa, eikä hän ole vielä katunut päätöstään.
+
+--- words ---
+sanna | Sanna | Sanna | A woman's name
+vilkaisevansa | that she glanced at | vilkaista | Participle construction: "huomasi vilkaisevansa" = noticed that she was glancing
+puhelintaan | her phone | puhelin | Partitive + -an "her own"
+sata | a hundred |  | Number
+kertaa | times | kerta | Partitive singular after a number
+päivässä | a day, per day | päivä | Inessive
+päätti | decided | päättää | Past tense, 3rd person singular
+tehdä | to do |  | "tehdä koe" = to do an experiment
+kokeen | an experiment | koe | Accusative. Also "exam"
+sulki | shut | sulkea | Past tense, 3rd person singular
+puhelimen | the phone | puhelin | Accusative
+laatikkoon | in a drawer | laatikko | Illative: "into". Also "box"
+koko | whole |  | Never changes its form
+viikonlopuksi | for the weekend | viikonloppu | Translative (-ksi): "for (a period)"
+kertoi | told | kertoa | Past tense, 3rd person singular
+läheisilleen | to her loved ones | läheinen | Allative plural + -en "her own"
+tavoitettavissa | reachable, available | tavoittaa | Passive participle: "can be reached"
+lauantaiaamu | Saturday morning |  | lauantai "Saturday" + aamu "morning"
+tuntui | felt | tuntua | Past tense, 3rd person singular
+oudolta | strange | outo | Ablative, after "tuntua". Consonant change t → d
+käsi | (her) hand
+hakeutui | found its way | hakeutua | Past tense: to move towards something as if by itself
+tyhjään | (into the) empty | tyhjä | Illative, agrees with "taskuun"
+taskuun | pocket | tasku | Illative: "into"
+hiljaisuus | the silence |  | From hiljainen "quiet"
+ahdistavaa | oppressive, distressing | ahdistava | Partitive
+iltapäivällä | in the afternoon | iltapäivä | Adessive, used for time
+muuttui | changed | muuttua | Past tense, 3rd person singular
+luki | read | lukea | Past tense, 3rd person singular
+romaanin | a novel | romaani | Accusative
+loppuun | to the end | loppu | Illative: "lukea loppuun" = to finish reading
+leipoi | baked | leipoa | Past tense, 3rd person singular
+pullaa | sweet buns | pulla | Partitive. Finnish cardamom bun
+kului | passed | kulua | Past tense, 3rd person singular
+maanantaina | on Monday | maanantai | Essive, used for days
+puhelimessa | on the phone | puhelin | Inessive
+odotti | were waiting | odottaa | Past tense. Singular verb, because the subject is a number
+kahdeksankymmentä | eighty |  | kahdeksan "eight" + kymmentä "tens"
+viestiä | messages | viesti | Partitive singular after a number
+joista | of which | joka | Relative pronoun, elative plural
+tärkeitä | important | tärkeä | Partitive plural
+siitä | from that | se | "siitä lähtien" = since then
+lähtien | since |  | "siitä lähtien" = since then
+pitänyt | kept, had | pitää | Past participle: "on pitänyt" = has kept
+puhelimettoman | phone-free | puhelimeton | Accusative. The ending -ton means "without"
+päivän | day | päivä | Accusative
+katunut | regretted | katua | Past participle
+päätöstään | her decision | päätös | Partitive + -än "her own"

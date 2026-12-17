@@ -1,0 +1,77 @@
+title: Hiljaisuuden arvo
+subtitle: The value of silence
+level: C1
+type: story
+topics: nature, ideas
+cover: hiljaisuuden-arvo
+
+--- text ---
+Suomalaisten sanotaan viihtyvän hiljaisuudessa paremmin kuin monien muiden kansojen. Väite on tietenkin yleistys, mutta siinä piilee totuuden siemen: keskustelun tauko ei Suomessa automaattisesti merkitse kiusallisuutta, vaan se voidaan tulkita harkitsevuudeksi tai jopa kunnioitukseksi.
+
+Viime vuosina hiljaisuudesta on tullut myös kauppatavaraa. Matkailuyritykset markkinoivat erämaita paikkoina, joissa stressaantunut kaupunkilainen voi vapautua jatkuvasta melusta. Samalla aidosti hiljaiset alueet käyvät yhä harvinaisemmiksi, sillä liikenteen ääni kantautuu kymmenien kilometrien päähän.
+
+Ehkä hiljaisuuden arvo ymmärretäänkin vasta silloin, kun se on katoamassa. Se ei ole pelkkää äänten puutetta, vaan tila, jossa omat ajatukset tulevat kuuluviin.
+
+--- words ---
+suomalaisten | Finns | suomalainen | Genitive plural: the subject of "viihtyvän"
+sanotaan | are said to | sanoa | Passive: "sanotaan viihtyvän" = are said to feel comfortable
+viihtyvän | feel comfortable | viihtyä | Participle construction after "sanotaan"
+hiljaisuudessa | in silence | hiljaisuus | Inessive
+paremmin | better | hyvin | Comparative adverb
+monien | of many | moni | Genitive plural
+muiden | other | muu | Genitive plural
+kansojen | peoples, nations | kansa | Genitive plural
+väite | the claim
+yleistys | a generalisation |  | From yleinen "general"
+piilee | lies (hidden) | piillä | Verb, 3rd person singular
+totuuden | of truth | totuus | Genitive: "totuuden siemen" = a grain of truth
+siemen | seed
+keskustelun | in a conversation | keskustelu | Genitive
+tauko | pause
+suomessa | in Finland | Suomi | Inessive
+automaattisesti | automatically | automaattinen | Adverb (-sti)
+merkitse | mean | merkitä | Negative form
+kiusallisuutta | awkwardness | kiusallisuus | Partitive
+voidaan | can be | voida | Passive
+tulkita | interpreted |  | Basic infinitive. "tulkita joksikin" = to interpret as something
+harkitsevuudeksi | as thoughtfulness | harkitsevuus | Translative (-ksi)
+kunnioitukseksi | as respect | kunnioitus | Translative (-ksi)
+viime | recent, last |  | Never changes its form
+vuosina | in (recent) years | vuosi | Essive plural
+hiljaisuudesta | silence | hiljaisuus | Elative: "X:stä on tullut Y" = X has become Y
+tullut | become | tulla | Past participle
+kauppatavaraa | a commodity | kauppatavara | Partitive. kauppa "trade" + tavara "goods"
+matkailuyritykset | travel companies | matkailuyritys | Nominative plural
+markkinoivat | market | markkinoida | Verb, 3rd person plural
+erämaita | wilderness areas | erämaa | Partitive plural
+paikkoina | as places | paikka | Essive plural: "as"
+joissa | where, in which | joka | Relative pronoun, inessive plural
+stressaantunut | stressed |  | Participle used as an adjective
+kaupunkilainen | city dweller |  | From kaupunki "city"
+vapautua | to be freed |  | "vapautua jostakin" = to be freed from something
+jatkuvasta | (from) constant | jatkuva | Elative, agrees with "melusta"
+melusta | noise | melu | Elative
+aidosti | genuinely | aito | Adverb (-sti). Consonant change t → d
+hiljaiset | quiet | hiljainen | Nominative plural
+alueet | areas | alue | Nominative plural
+käyvät | are becoming | käydä | "käydä joksikin" = to become something
+harvinaisemmiksi | rarer | harvinainen | Comparative, translative plural: "yhä harvinaisemmiksi" = rarer and rarer
+liikenteen | of traffic | liikenne | Genitive
+ääni | the sound
+kantautuu | carries, travels | kantautua | Verb, 3rd person singular
+kymmenien | tens of | kymmenen | Genitive plural
+kilometrien | kilometres | kilometri | Genitive plural
+päähän | away, to a distance of | pää | "kymmenien kilometrien päähän" = tens of kilometres away
+hiljaisuuden | of silence | hiljaisuus | Genitive
+arvo | value
+ymmärretäänkin | is indeed understood | ymmärtää | Passive + -kin for emphasis
+silloin | then |  | "vasta silloin, kun" = only when
+katoamassa | disappearing | kadota | MA-infinitive: "on katoamassa" = is about to disappear
+pelkkää | mere, just | pelkkä | Partitive
+äänten | of sounds | ääni | Genitive plural
+puutetta | lack, absence | puute | Partitive
+tila | a state; a space
+omat | one's own | oma | Nominative plural
+ajatukset | thoughts | ajatus | Nominative plural
+tulevat | become | tulla | "tulla kuuluviin" = to become audible
+kuuluviin | audible |  | "tulla kuuluviin" = to become audible, to be heard

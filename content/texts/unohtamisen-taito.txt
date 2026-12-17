@@ -1,0 +1,75 @@
+title: Unohtamisen taito
+subtitle: The art of forgetting
+level: C2
+type: story
+topics: ideas
+cover: unohtamisen-taito
+
+--- text ---
+Muistia on tapana pitää hyveenä ja unohtamista sen vajavaisuutena. Harvemmin tullaan ajatelleeksi, millaiseen umpikujaan joutuisi ihminen, jonka mielestä mikään ei koskaan haihtuisi: jokainen loukkaus säilyisi yhtä kirvelevänä ja jokainen menetys yhtä tuoreena kuin ensi hetkellä.
+
+Unohtaminen ei siis ole pelkkää rappeutumista, vaan se karsii ja järjestää. Vasta kun yksityiskohdat hälvenevät, kokemuksesta voi kiteytyä jotain, mitä uskallamme kutsua ymmärrykseksi.
+
+Digitaalinen aikakausi koettelee tätä hienovaraista tasapainoa. Kun jokainen harkitsematon lause jää arkistoihin, menneisyys ei enää väisty nykyisyyden tieltä. Siksi oikeus tulla unohdetuksi ei ole ainoastaan juridinen kysymys, vaan se koskettaa sitä, mitä inhimillisyydellä ylipäätään tarkoitamme.
+
+--- words ---
+muistia | memory | muisti | Partitive, after "pitää jonakin"
+pitää | to regard (as) |  | "pitää jotakin jonakin" = to regard something as something
+hyveenä | as a virtue | hyve | Essive: "as"
+unohtamista | forgetting | unohtaminen | Partitive
+vajavaisuutena | as a deficiency | vajavaisuus | Essive: "as"
+harvemmin | more rarely | harvoin | Comparative adverb
+tullaan | do we come to | tulla | Passive: "tullaan ajatelleeksi" = one happens to think
+ajatelleeksi | to think | ajatella | "tulla ajatelleeksi" = to happen to think of something
+millaiseen | into what kind of | millainen | Illative
+umpikujaan | dead end | umpikuja | Illative
+joutuisi | would end up | joutua | Conditional, 3rd person singular
+ihminen | a person
+jonka | whose | joka | Relative pronoun, genitive
+mielestä | from (whose) mind | mieli | Elative. Elsewhere "jonkun mielestä" = in someone's opinion
+mikään | anything |  | Used with a negation: "mikään ei" = nothing
+koskaan | ever |  | Used with a negation: "ei koskaan" = never
+haihtuisi | would fade, evaporate | haihtua | Conditional, 3rd person singular
+loukkaus | insult |  | From loukata "to hurt, to offend"
+säilyisi | would remain | säilyä | Conditional, 3rd person singular
+yhtä | as, equally | yksi | "yhtä … kuin" = as … as
+kirvelevänä | stinging | kirvelevä | Essive: a state
+menetys | loss |  | From menettää "to lose"
+tuoreena | fresh | tuore | Essive: a state
+ensi | (at) first |  | "ensi hetkellä" = at the first moment. Also "next"
+unohtaminen | forgetting |  | Noun made from unohtaa "to forget"
+pelkkää | mere | pelkkä | Partitive
+rappeutumista | decay | rappeutuminen | Partitive
+karsii | prunes | karsia | Verb, 3rd person singular
+järjestää | organises |  | Verb, 3rd person singular
+yksityiskohdat | details | yksityiskohta | Nominative plural. Consonant change t → d
+hälvenevät | fade, disperse | hälvetä | Verb, 3rd person plural
+kokemuksesta | out of an experience | kokemus | Elative: "from"
+kiteytyä | to crystallise |  | Basic infinitive
+uskallamme | we dare | uskaltaa | Verb, 1st person plural. Consonant change lt → ll
+kutsua | to call |  | "kutsua joksikin" = to call something
+ymmärrykseksi | understanding | ymmärrys | Translative, after "kutsua"
+digitaalinen | digital |  | Adjective
+aikakausi | era |  | aika "time" + kausi "period"
+koettelee | tests, strains | koetella | Verb, 3rd person singular
+tätä | this | tämä | Partitive
+hienovaraista | delicate | hienovarainen | Partitive
+tasapainoa | balance | tasapaino | Partitive. tasa- "even" + paino "weight"
+harkitsematon | ill-considered |  | The ending -maton means "un-, not done"
+lause | sentence
+jää | stays | jäädä | Verb, 3rd person singular
+arkistoihin | in the archives | arkisto | Illative plural
+menneisyys | the past |  | From mennyt "gone"
+väisty | give way | väistyä | Negative form
+nykyisyyden | of the present | nykyisyys | Genitive
+tieltä | out of the way | tie | Ablative: "väistyä jonkin tieltä" = to make way for something
+oikeus | the right
+tulla | to be |  | "tulla unohdetuksi" = to be forgotten
+unohdetuksi | forgotten | unohtaa | Passive participle, translative. The legal term is "the right to be forgotten"
+ainoastaan | only |  | More formal than "vain"
+juridinen | legal |  | Adjective
+kysymys | question
+koskettaa | touches, concerns |  | Verb, 3rd person singular
+inhimillisyydellä | by humanity | inhimillisyys | Adessive: "tarkoittaa jollakin" = to mean by something
+ylipäätään | at all, in general |  | Adverb
+tarkoitamme | we mean | tarkoittaa | Verb, 1st person plural

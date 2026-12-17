@@ -1,0 +1,101 @@
+title: Uusi naapuri
+subtitle: The new neighbour
+level: A2
+type: conversation
+topics: home
+cover: uusi-naapuri
+
+--- text ---
+Mikko: Hei! Oletko sinä uusi naapuri?
+Sara: Hei! Joo, muutin tähän taloon eilen. Minä olen Sara.
+Mikko: Hauska tutustua, Sara. Minä olen Mikko. Asun tuossa vieressä.
+Sara: Hauska tutustua. Asutko sinä täällä yksin?
+Mikko: En, asun vaimoni ja kahden lapseni kanssa. Entä sinä?
+Sara: Minä asun yksin, mutta minulla on koira. Sen nimi on Nappi.
+Mikko: Kiva! Lapset rakastavat koiria. Tarvitsetko apua jossain?
+Sara: Itse asiassa kyllä. Tiedätkö, missä on lähin kauppa?
+Mikko: Se on aivan lähellä. Mene suoraan ja käänny vasemmalle. Kauppa on kirjaston vieressä.
+Sara: Kiitos paljon! Nähdään!
+Mikko: Nähdään!
+
+--- spoken ---
+Mikko: Moi! Ooks sä uus naapuri?
+Sara: Moi! Joo, mä muutin tähän taloon eilen. Mä oon Sara.
+Mikko: Hauska tutustua, Sara. Mä oon Mikko. Mä asun tossa vieressä.
+Sara: Hauska tutustua. Asuks sä täällä yksin?
+Mikko: En, mä asun mun vaimon ja kahen lapsen kanssa. Entäs sä?
+Sara: Mä asun yksin, mut mulla on koira. Sen nimi on Nappi.
+Mikko: Kiva! Lapset rakastaa koiria. Tarviiks sä apua jossain?
+Sara: Itse asiassa joo. Tiiäks sä, missä on lähin kauppa?
+Mikko: Se on ihan lähellä. Mee suoraan ja käänny vasemmalle. Kauppa on kirjaston vieressä.
+Sara: Kiitti! Nähään!
+Mikko: Nähään!
+
+--- words ---
+mikko | Mikko | Mikko | A man's name
+hei | hi |  | Informal greeting
+oletko | are you | olla | Verb, 2nd person singular + question suffix -ko
+uusi | new |  | Adjective
+sara | Sara | Sara | A woman's name
+joo | yeah |  | Spoken Finnish for "yes"
+muutin | I moved | muuttaa | Verb, past tense, 1st person singular. Consonant change tt → t
+tähän | (in)to this | tämä | Illative of tämä, agrees with "taloon"
+taloon | into the building | talo | Illative (-on): movement into
+olen | I am | olla | Verb, 1st person singular
+hauska | nice, fun |  | "Hauska tutustua" = Nice to meet you
+tutustua | to get to know |  | Basic infinitive
+tuossa | there (close by) | tuo | Inessive of tuo "that": "tuossa vieressä" = right next door
+vieressä | next to, beside |  | Postposition / adverb
+asutko | do you live | asua | Verb, 2nd person singular + question suffix -ko
+yksin | alone |  | Adverb
+en | no; (I) don't | ei | Negative verb, 1st person singular. On its own it answers "no"
+vaimoni | my wife | vaimo | Possessive suffix -ni: "my". Here in the genitive, with "kanssa"
+kahden | two | kaksi | Genitive of kaksi, with "kanssa"
+lapseni | my children | lapsi | Possessive -ni. After a number the noun stays singular: "kaksi lasta"
+kanssa | with |  | Postposition after a genitive: "vaimoni kanssa" = with my wife
+entä | what about, and |  | "Entä sinä?" = What about you?
+minulla | I have | minä | Adessive of minä: "minulla on" = I have
+on | is; has | olla | "minulla on" = I have
+koira | dog
+sen | its | se | Genitive of se
+nappi | Nappi (a dog's name) |  | Literally "button"
+kiva | nice, cool |  | Common informal adjective
+lapset | the children, the kids | lapsi | Nominative plural (-t)
+rakastavat | love | rakastaa | Verb, 3rd person plural
+koiria | dogs | koira | Partitive plural: things you love take the partitive
+tarvitsetko | do you need | tarvita | Verb, 2nd person singular + question suffix -ko
+apua | help | apu | Partitive (-a)
+jossain | with something | jokin | Inessive of jokin: "apua jossain" = help with anything
+itse | self |  | "Itse asiassa" = Actually, as a matter of fact
+asiassa | in (the) matter | asia | "Itse asiassa" = Actually
+tiedätkö | do you know | tietää | Verb, 2nd person singular + -kö. Consonant change t → d
+lähin | nearest |  | Superlative: "the nearest"
+kauppa | shop, store
+aivan | quite, right, very |  | "aivan lähellä" = really close
+lähellä | near, close by |  | Adverb
+mene | go | mennä | Imperative, 2nd person singular: "Go!"
+suoraan | straight (ahead) |  | Adverb
+käänny | turn | kääntyä | Imperative, 2nd person singular: "Turn!"
+vasemmalle | (to the) left | vasen | Allative (-lle): direction
+kirjaston | of the library | kirjasto | Genitive (-n), with "vieressä"
+kiitos | thanks |  | "Kiitos paljon" = Thanks a lot
+nähdään | see you | nähdä | Passive form, used as "let's see each other": "Nähdään!" = See you!
+
+--- spoken words ---
+moi < hei | hi |  | Informal greeting
+ooks < oletko | are you | olla | Spoken short form with the question ending -ks
+uus < uusi | new | uusi | The final -i is dropped in speech
+joo | yeah |  | The everyday word for "yes"
+tossa < tuossa | there (close by) | tuo | tuo becomes toi in speech, and tuossa becomes tossa
+asuks < asutko | do you live | asua | Spoken question ending -ks, followed by "sä"
+mun | my | minä | Spoken form of "minun". Speech says "mun vaimo", without the possessive suffix -ni of written "vaimoni"
+vaimon < vaimoni | wife | vaimo | Genitive: "mun vaimon kanssa" = with my wife
+kahen < kahden | two | kaksi | Genitive. The d is often dropped in speech
+lapsen < lapseni | children | lapsi | Genitive singular after a number, with "kanssa"
+entäs < entä | what about | entä | The extra -s makes it friendlier: "Entäs sä?" = What about you?
+on | is; has | olla | "minulla on" = I have
+rakastaa < rakastavat | love |  | Speech uses the singular verb with plural subjects: "lapset rakastaa"
+tarviiks < tarvitsetko | do you need | tarvita | Spoken short form with the question ending -ks
+tiiäks < tiedätkö | do you know | tietää | The d is dropped, and -tkö becomes -ks
+ihan < aivan | quite, really |  | "ihan lähellä" = really close
+mee < mene | go | mennä | Imperative, spoken short form

@@ -1,0 +1,65 @@
+title: Ensimmäinen talvi
+subtitle: The first winter
+level: B1
+type: story
+topics: nature
+cover: ensimmainen-talvi
+
+--- text ---
+Kun Diego muutti Espanjasta Ouluun, hän ei tiennyt paljon Suomen talvesta. Ystävät varoittivat häntä pimeydestä ja kylmyydestä, mutta hän ajatteli, ettei se voisi olla niin paha.
+
+Joulukuussa aurinko nousi vasta kymmenen jälkeen ja laski jo ennen kahta. Pakkasta oli välillä yli kaksikymmentä astetta. Diego osti paksun takin, villasukat ja hyvät talvikengät.
+
+Vähitellen hän alkoi nauttia talvesta. Hän opetteli hiihtämään, kävi avannossa uimassa ja näki ensimmäistä kertaa revontulet. Keväällä hän huomasi yllättäen, että hän oli alkanut odottaa seuraavaa talvea.
+
+--- words ---
+diego | Diego | Diego | A man's name
+muutti | moved | muuttaa | Verb, past tense, 3rd person singular. "muuttaa" = to move (house)
+espanjasta | from Spain | Espanja | Elative (-sta): "from (inside)"
+ouluun | to Oulu | Oulu | Illative (-un). Oulu is a city in northern Finland
+hän | he, she |  | Personal pronoun for both "he" and "she"
+tiennyt | known | tietää | Past participle: "ei tiennyt" = did not know
+paljon | much, a lot |  | Adverb
+suomen | Finland's | Suomi | Genitive (-n): "Suomen talvi" = the Finnish winter
+talvesta | about / of the winter | talvi | Elative (-sta). "tietää jostakin" = to know about something; "nauttia jostakin" = to enjoy something
+ystävät | (the) friends | ystävä | Nominative plural (-t)
+varoittivat | warned | varoittaa | Verb, past tense, 3rd person plural. "varoittaa jostakin" = to warn about something
+häntä | him, her | hän | Partitive of hän
+pimeydestä | about the darkness | pimeys | Elative (-stä), after "varoittaa"
+kylmyydestä | about the cold | kylmyys | Elative (-stä). kylmä "cold" → kylmyys "coldness"
+ajatteli | thought | ajatella | Verb, past tense, 3rd person singular
+voisi | could | voida | Conditional mood (-isi): "would be able to"
+niin | so |  | Adverb
+paha | bad |  | Adjective
+joulukuussa | in December | joulukuu | Inessive (-ssa), used for months. joulu "Christmas" + kuu "month"
+nousi | rose | nousta | Verb, past tense, 3rd person singular
+vasta | not until, only |  | "vasta kymmenen jälkeen" = not until after ten
+kymmenen | ten |  | Number (here genitive, before "jälkeen")
+laski | set (went down) | laskea | Verb, past tense, 3rd person singular
+kahta | two (o'clock) | kaksi | Partitive after "ennen": "ennen kahta" = before two
+pakkasta | frost, below-zero cold | pakkanen | Partitive: "pakkasta oli 20 astetta" = it was 20 degrees below zero
+välillä | at times, sometimes |  | Adverb
+paksun | thick | paksu | Accusative (-n), agrees with "takin"
+takin | coat, jacket | takki | Accusative (-n). Consonant change kk → k
+villasukat | woollen socks | villasukka | Plural object. villa "wool" + sukka "sock"
+hyvät | good | hyvä | Plural, agrees with "talvikengät"
+talvikengät | winter boots | talvikenkä | Plural. talvi "winter" + kenkä "shoe". Consonant change nk → ng
+vähitellen | gradually, little by little |  | Adverb
+alkoi | began, started | alkaa | Verb, past tense, 3rd person singular
+nauttia | to enjoy |  | Basic infinitive. Takes the elative: "nauttia talvesta"
+opetteli | learned, practised | opetella | Verb, past tense. "opetella tekemään" = to learn to do
+hiihtämään | to ski | hiihtää | MA-infinitive in illative, after "opetella"
+kävi | went (and came back) | käydä | "käydä uimassa" = to go for a swim
+avannossa | in an ice hole | avanto | Inessive (-ssa). An avanto is a hole cut in a frozen lake for winter swimming
+uimassa | swimming | uida | MA-infinitive in inessive: "kävi uimassa" = went swimming
+näki | saw | nähdä | Verb, past tense, 3rd person singular
+ensimmäistä | first | ensimmäinen | Partitive: "ensimmäistä kertaa" = for the first time
+kertaa | time (occasion) | kerta | Partitive (-a)
+revontulet | the northern lights |  | Literally "fox fires", from a folk tale about a fox sweeping snow into the sky
+keväällä | in spring | kevät | Adessive (-llä), used for seasons
+huomasi | noticed, realised | huomata | Verb, past tense, 3rd person singular
+yllättäen | surprisingly, unexpectedly |  | Adverb
+alkanut | begun, started | alkaa | Past participle: "oli alkanut" = had begun (past perfect)
+odottaa | to look forward to, to wait for |  | Basic infinitive
+seuraavaa | next | seuraava | Partitive, agrees with "talvea"
+talvea | winter | talvi | Partitive (-ea): the object of "odottaa"

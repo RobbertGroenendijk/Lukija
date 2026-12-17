@@ -1,0 +1,48 @@
+title: Uusi harrastus
+subtitle: A new hobby
+level: A2
+type: story
+topics: freetime
+cover: uusi-harrastus
+
+--- text ---
+Aino halusi uuden harrastuksen. Hän kokeili ensin joogaa, mutta se oli hänestä tylsää. Sitten hän osti vanhan kitaran kirpputorilta.
+
+Aluksi soittaminen oli vaikeaa, ja sormet olivat kipeät. Naapurikaan ei ollut iloinen. Aino harjoitteli silti joka päivä töiden jälkeen.
+
+Nyt hän osaa soittaa viisi laulua. Viime viikolla naapuri koputti oveen. Aino pelkäsi, että hän oli vihainen, mutta naapuri kysyi: "Voitko opettaa minuakin?"
+
+--- words ---
+aino | Aino | Aino | A woman's name
+uuden | a new | uusi | Accusative, agrees with "harrastuksen"
+harrastuksen | hobby | harrastus | Accusative
+kokeili | tried | kokeilla | Past tense, 3rd person singular
+joogaa | yoga | jooga | Partitive: "kokeilla jotakin" = to try something
+hänestä | in her opinion | hän | Elative: "se oli hänestä tylsää" = she found it boring
+tylsää | boring | tylsä | Partitive
+vanhan | an old | vanha | Accusative, agrees with "kitaran"
+kitaran | guitar | kitara | Accusative
+kirpputorilta | from a flea market | kirpputori | Ablative. kirppu "flea" + tori "market"
+soittaminen | playing (an instrument) |  | Noun made from soittaa "to play"
+vaikeaa | difficult | vaikea | Partitive
+sormet | (her) fingers | sormi | Nominative plural
+kipeät | sore | kipeä | Plural, agrees with "sormet"
+naapurikaan | the neighbour … either | naapuri | -kaan with a negation: "not … either"
+iloinen | happy |  | Adjective
+harjoitteli | practised | harjoitella | Past tense, 3rd person singular
+joka | every |  | "joka päivä" = every day
+päivä | day
+töiden | work | työ | Genitive plural: "töiden jälkeen" = after work
+osaa | can, knows how to | osata | A skill you have learned
+soittaa | to play (an instrument) |  | Basic infinitive. Also "to call (by phone)"
+laulua | songs | laulu | Partitive singular after a number
+viime | last |  | "viime viikolla" = last week. Never changes its form
+viikolla | week | viikko | Adessive, used for time. Consonant change kk → k
+koputti | knocked | koputtaa | Past tense, 3rd person singular
+oveen | on the door | ovi | Illative: "koputtaa oveen" = to knock on the door
+pelkäsi | was afraid | pelätä | Past tense, 3rd person singular
+vihainen | angry |  | Adjective
+kysyi | asked | kysyä | Past tense, 3rd person singular
+voitko | can you | voida | 2nd person singular + question ending -ko
+opettaa | to teach |  | Basic infinitive
+minuakin | me too | minä | Partitive minua + -kin "too"

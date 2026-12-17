@@ -1,0 +1,46 @@
+title: Suomen kieli
+subtitle: The Finnish language
+level: B1
+type: story
+topics: culture
+cover: suomen-kieli
+
+--- text ---
+Suomen kieli kuuluu uralilaisiin kieliin. Se ei ole sukua ruotsille eikä venäjälle, vaikka niitä puhutaan lähellä.
+
+Suomen kielessä on paljon pitkiä sanoja, koska sanoja voi yhdistää. Esimerkiksi lentokenttä tarkoittaa paikkaa, jossa lentokoneet laskeutuvat.
+
+Lisäksi siinä on viisitoista sijamuotoa. Se kuulostaa vaikealta, mutta harjoittelemalla oppii.
+
+--- words ---
+suomen | Finnish; of Finland | Suomi | Genitive (-n): "Suomen kieli" = the Finnish language
+kieli | language; tongue
+kuuluu | belongs | kuulua | Verb, 3rd person singular. "kuulua johonkin" = to belong to something
+uralilaisiin | (to the) Uralic | uralilainen | Illative plural (-iin), agrees with "kieliin"
+kieliin | (to) languages | kieli | Illative plural (-iin)
+ole | be | olla | Negative form of "olla"
+sukua | related | suku | Partitive of suku "family, kin": "olla sukua jollekin" = to be related to something
+ruotsille | to Swedish | ruotsi | Allative (-lle). ruotsi = the Swedish language, Ruotsi = Sweden
+venäjälle | to Russian | venäjä | Allative (-lle). venäjä = the Russian language
+niitä | them | ne | Partitive plural of "ne" (they)
+puhutaan | are spoken | puhua | Passive voice: "someone speaks them"
+lähellä | nearby, close |  | Adverb
+kielessä | in the language | kieli | Inessive (-ssä): "in"
+on | is; there is / are | olla | "X:ssä on Y" = X has Y / there is Y in X
+paljon | a lot of, many |  | Followed by partitive
+pitkiä | long | pitkä | Partitive plural (-iä)
+sanoja | words | sana | Partitive plural (-oja)
+voi | (one) can | voida | Verb, 3rd person singular. Used without a subject it means "one can"
+yhdistää | to combine, to join |  | Basic (A-)infinitive
+lentokenttä | airport |  | Compound: lento "flight" + kenttä "field"
+tarkoittaa | means |  | Verb, 3rd person singular
+paikkaa | a place | paikka | Partitive (-a), the object of "tarkoittaa"
+lentokoneet | airplanes | lentokone | Nominative plural (-t). lento "flight" + kone "machine"
+laskeutuvat | (they) land | laskeutua | Verb, 3rd person plural
+lisäksi | in addition, also |  | Adverb
+siinä | in it | se | Inessive of "se" (it)
+viisitoista | fifteen |  | viisi "five" + toista "of the second (ten)"
+sijamuotoa | grammatical cases | sijamuoto | Partitive singular: nouns after numbers take the partitive singular
+vaikealta | difficult | vaikea | Ablative (-lta): "kuulostaa vaikealta" = sounds difficult
+harjoittelemalla | by practising | harjoitella | MA-infinitive in adessive (-malla): "by doing"
+oppii | (one) learns | oppia | Verb, 3rd person singular, here without subject = "one learns"

@@ -1,0 +1,51 @@
+title: Kadonnut avain
+subtitle: The lost key
+level: A2
+type: story
+topics: home
+cover: kadonnut-avain
+
+--- text ---
+Liisa tuli kotiin myöhään illalla. Hän oli väsynyt ja halusi vain nukkua. Oven edessä hän avasi laukkunsa, mutta avainta ei ollut siellä.
+
+Hän etsi taskuista ja laukun pohjalta. Ei mitään! Marilla, Liisan ystävällä, on vara-avain. Liisa soitti Marille, mutta Mari ei vastannut.
+
+Liisa istui portailla ja mietti. Sitten hän muisti: avain oli töissä, pöydällä tietokoneen vieressä. Hän huokaisi ja lähti takaisin bussipysäkille.
+
+--- words ---
+tuli | came | tulla | Verb, past tense, 3rd person singular
+kotiin | home (to home) | koti | Illative (-iin): movement into. "tulla kotiin" = to come home
+myöhään | late |  | Adverb
+hän | she, he |  | Personal pronoun: Finnish uses the same word for "she" and "he"
+oli | was | olla | Verb "to be", past tense, 3rd person singular
+väsynyt | tired |  | Adjective
+nukkua | to sleep |  | Basic (A-)infinitive
+oven | of the door | ovi | Genitive (-n), used with "edessä"
+edessä | in front of |  | Postposition after a genitive: "oven edessä" = in front of the door
+avasi | opened | avata | Verb, past tense, 3rd person singular
+laukkunsa | her bag | laukku | Possessive suffix -nsa: "her / his"
+avainta | key | avain | Partitive (-ta): used after a negation, "avainta ei ollut" = there was no key
+ollut | been | olla | Past participle: "ei ollut" = was not
+etsi | searched, looked | etsiä | Verb, past tense, 3rd person singular
+taskuista | in / from the pockets | tasku | Elative plural (-ista): "etsiä jostakin" = to search in something
+laukun | of the bag | laukku | Genitive (-n). Consonant change kk → k
+pohjalta | (from) the bottom | pohja | Ablative (-lta): "laukun pohjalta" = at the bottom of the bag
+mitään | anything | mikään | Partitive, used with a negation: "Ei mitään!" = Nothing!
+marilla | Mari has | Mari | Adessive (-lla): "Marilla on" = Mari has
+liisan | Liisa's | Liisa | Genitive (-n): possession
+ystävällä | friend | ystävä | Adessive, agrees with "Marilla": "Mari, Liisa's friend, has…"
+on | has, is | olla | "X:llä on" = X has
+vara-avain | spare key |  | Compound: vara "spare, reserve" + avain "key"
+soitti | called, phoned | soittaa | Verb, past tense. "soittaa jollekin" = to call someone
+marille | (to) Mari | Mari | Allative (-lle): the person you call
+vastannut | answered | vastata | Past participle: "ei vastannut" = did not answer
+portailla | on the stairs | portaat | Adessive plural (-illa): "on"
+mietti | thought, wondered | miettiä | Verb, past tense, 3rd person singular
+muisti | remembered | muistaa | Verb, past tense, 3rd person singular
+avain | key
+töissä | at work | työ | Inessive plural (-issä): "olla töissä" = to be at work
+pöydällä | on the desk / table | pöytä | Adessive (-llä): "on". Consonant change t → d
+tietokoneen | of the computer | tietokone | Genitive, used with "vieressä". tieto "information" + kone "machine"
+vieressä | next to |  | Postposition after a genitive
+lähti | left, set off | lähteä | Verb, past tense, 3rd person singular
+bussipysäkille | to the bus stop | bussipysäkki | Allative (-lle): "to". bussi "bus" + pysäkki "stop"

@@ -1,0 +1,90 @@
+title: Kielen rajoilla
+subtitle: At the borders of language
+level: C2
+type: story
+topics: culture
+cover: kielen-rajoilla
+
+--- text ---
+Kääntäjä elää alituisessa kahden maailman välitilassa, jossa jokainen ratkaisu on samanaikaisesti sekä uskollisuuden osoitus että petos. Kun suomalainen kirjailija kuvaa marraskuun räntäsadetta, hän ei pelkästään raportoi säätilaa, vaan kutsuu esiin kokonaisen kulttuurisen muistin: pimenevät iltapäivät, märät villasukat eteisen patterilla ja sen erityislaatuisen alakulon, jota ei ole syytä sekoittaa masennukseen.
+
+Tällaisen merkityskerrostuman siirtäminen toiseen kieleen edellyttää enemmän kuin sanakirjan hallintaa. Kääntäjän on punnittava, tavoitteleeko hän lähdetekstin tunnelmaa vai sen kirjaimellista sisältöä, ja hyväksyttävä, että kumpikin valinta jättää jälkeensä aukon.
+
+Ehkäpä juuri tuo väistämätön vajavaisuus tekee kääntämisestä taiteenlajin, ei pelkkää mekaanista suorittamista.
+
+--- words ---
+kääntäjä | translator |  | From kääntää "to translate, to turn"
+elää | lives |  | Verb, 3rd person singular
+alituisessa | constant, perpetual | alituinen | Inessive, agrees with "välitilassa". Literary
+kahden | two | kaksi | Genitive of kaksi
+maailman | worlds | maailma | Genitive singular after "kahden"
+välitilassa | in the space in between | välitila | Inessive. väli "between" + tila "space, state"
+jokainen | every |  | Pronoun
+ratkaisu | decision, solution |  | From ratkaista "to solve, to decide"
+on | is | olla | Also forms the necessive: "kääntäjän on punnittava" = the translator must weigh
+samanaikaisesti | simultaneously, at the same time | samanaikainen | Adverb (-sti)
+uskollisuuden | of faithfulness, fidelity | uskollisuus | Genitive
+osoitus | proof, demonstration |  | From osoittaa "to show, to point"
+että | and (in "sekä … että"); that |  | "sekä X että Y" = both X and Y; also the conjunction "that"
+petos | betrayal, deception |  | Echoes the Italian saying "traduttore, traditore" (translator, traitor)
+suomalainen | Finnish |  | Adjective/noun: a Finn, Finnish
+kirjailija | writer, author |  | From kirja "book"
+kuvaa | describes, depicts | kuvata | Verb, 3rd person singular
+marraskuun | November's | marraskuu | Genitive. marras is an old word for "dead": the dead month
+räntäsadetta | sleet | räntäsade | Partitive. räntä "wet snow" + sade "rain, fall"
+pelkästään | merely, only | pelkkä | Adverb: "ei pelkästään X vaan Y" = not merely X but Y
+raportoi | report | raportoida | Negative form after "ei"
+säätilaa | the weather | säätila | Partitive. sää "weather" + tila "state"
+vaan | but (rather) |  | Used after a negation
+kutsuu | calls | kutsua | "kutsua esiin" = to evoke, to call forth
+esiin | forth, out |  | "kutsua esiin" = to evoke
+kokonaisen | an entire, a whole | kokonainen | Accusative, agrees with "muistin"
+kulttuurisen | cultural | kulttuurinen | Accusative, agrees with "muistin"
+muistin | memory | muisti | Accusative
+pimenevät | darkening | pimetä | Present participle, plural: "afternoons that are getting dark"
+iltapäivät | afternoons | iltapäivä | Plural object. ilta "evening" + päivä "day"
+märät | wet | märkä | Plural. Consonant change rk → r
+villasukat | woollen socks | villasukka | Plural. villa "wool" + sukka "sock"
+eteisen | of the hallway | eteinen | Genitive
+patterilla | on the radiator | patteri | Adessive (-lla): "on"
+sen | that, the | se | Accusative of se, used like a determiner
+erityislaatuisen | peculiar, unique | erityislaatuinen | Accusative. erityinen "special" + laatu "quality"
+alakulon | melancholy, low spirits | alakulo | Accusative
+ole | be | olla | Negative form: "ei ole syytä" = there is no reason
+syytä | reason | syy | Partitive: "ei ole syytä tehdä jotakin" = there is no reason to do something
+sekoittaa | to confuse, mix up |  | "sekoittaa johonkin" = to confuse with something
+masennukseen | with depression | masennus | Illative, after "sekoittaa"
+tällaisen | such a, this kind of | tällainen | Genitive
+merkityskerrostuman | of a layer of meaning | merkityskerrostuma | Genitive. merkitys "meaning" + kerrostuma "layer, deposit"
+siirtäminen | transferring, moving | siirtää | Verbal noun (-minen): "the transferring"
+toiseen | (into) another | toinen | Illative, agrees with "kieleen"
+kieleen | (into) a language | kieli | Illative (-een)
+edellyttää | requires, presupposes |  | Verb, 3rd person singular
+kuin | than |  | Comparison
+sanakirjan | of a dictionary | sanakirja | Genitive. sana "word" + kirja "book"
+hallintaa | command, mastery | hallinta | Partitive
+kääntäjän | the translator (must) | kääntäjä | Genitive: the necessive construction "X:n on tehtävä" = X must do
+punnittava | (must) weigh, consider | punnita | Passive present participle (-ttava) in a necessive construction: "on punnittava" = must weigh
+tavoitteleeko | whether (they) aim for | tavoitella | Verb + question suffix -ko in an indirect question: "whether"
+lähdetekstin | of the source text | lähdeteksti | Genitive. lähde "source" + teksti "text"
+tunnelmaa | atmosphere, mood | tunnelma | Partitive, the object of "tavoitella"
+vai | or |  | "Or" in questions and choices (tai is used elsewhere)
+kirjaimellista | literal | kirjaimellinen | Partitive, agrees with "sisältöä". From kirjain "letter"
+sisältöä | content | sisältö | Partitive
+hyväksyttävä | (must) accept | hyväksyä | Necessive, continuing "kääntäjän on…": the translator must accept
+kumpikin | each (of the two), both |  | Pronoun for one of two
+valinta | choice |  | From valita "to choose"
+jättää | leaves |  | Verb, 3rd person singular
+jälkeensä | behind it | jälkeen | Possessive -nsä: "jättää jälkeensä" = to leave behind
+aukon | a gap, a hole | aukko | Accusative
+ehkäpä | perhaps | ehkä | ehkä + emphatic suffix -pä
+juuri | precisely, exactly |  | Adverb
+tuo | that |  | Demonstrative pronoun
+väistämätön | inevitable |  | From väistää "to avoid" + -mätön "un-"
+vajavaisuus | incompleteness, shortcoming |  | From vajaa "incomplete"
+tekee | makes | tehdä | "tehdä jostakin jotakin" = to make something into something
+kääntämisestä | (of) translating | kääntäminen | Elative (-stä), after "tehdä"
+taiteenlajin | an art form | taiteenlaji | Accusative. taide "art" + laji "kind"
+pelkkää | mere | pelkkä | Partitive, after the contrastive "ei"
+mekaanista | mechanical | mekaaninen | Partitive
+suorittamista | execution, performing | suorittaminen | Partitive. From suorittaa "to carry out"

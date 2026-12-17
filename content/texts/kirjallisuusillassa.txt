@@ -1,0 +1,136 @@
+title: Kirjallisuusillassa
+subtitle: At a literary evening
+level: C2
+type: conversation
+topics: culture
+cover: kirjallisuusillassa
+
+--- text ---
+Juontaja: Uusin romaaninne on saanut osakseen sekä ylistystä että ankaraa kritiikkiä. Miten itse suhtaudutte siihen, että teosta on luonnehdittu sekä mestariteokseksi että itsetarkoitukselliseksi kikkailuksi?
+Kirjailija: Myönnän, että jälkimmäinen luonnehdinta kirpaisi aluksi. Toisaalta, jos teos ei herätä minkäänlaisia ristiriitaisia tuntemuksia, se on luultavasti jäänyt lukijalle yhdentekeväksi.
+Juontaja: Kriitikot ovat kiinnittäneet huomiota erityisesti siihen, että kertoja vaihtuu kesken lauseen. Oliko ratkaisu harkittu vai syntyikö se kirjoitusprosessin myötä?
+Kirjailija: Se oli kaikkea muuta kuin sattumaa. Halusin kyseenalaistaa ajatuksen yhtenäisestä minuudesta. Ihmisen sisäinen puhe on harvoin johdonmukaista, ja muistikuvamme sekoittuvat toisten kertomuksiin huomaamattamme.
+Juontaja: Ette siis pelännyt, että lukijat putoavat kärryiltä?
+Kirjailija: Pelkäsin toki. Mutta luotan siihen, että lukija on yhteistyökumppani eikä passiivinen vastaanottaja. Jos kaikki pureskellaan valmiiksi, lukemisesta katoaa löytämisen ilo.
+
+--- spoken ---
+Juontaja: Teidän uusin romaani on saanu osakseen sekä ylistystä että ankaraa kritiikkiä. Miten te itse suhtaudutte siihen, et teosta on luonnehdittu sekä mestariteokseks että itsetarkoitukselliseks kikkailuks?
+Kirjailija: Mä myönnän, et jälkimmäinen luonnehdinta kirpas aluks. Toisaalta, jos teos ei herätä minkäänlaisia ristiriitasia tuntemuksia, se on luultavasti jääny lukijalle yhdentekeväks.
+Juontaja: Kriitikot on kiinnittäny huomiota erityisesti siihen, et kertoja vaihtuu kesken lauseen. Oliks ratkasu harkittu vai syntyiks se kirjotusprosessin myötä?
+Kirjailija: Se oli kaikkee muuta ku sattumaa. Mä halusin kyseenalaistaa ajatuksen yhtenäisestä minuudesta. Ihmisen sisäinen puhe on harvoin johdonmukasta, ja meidän muistikuvat sekottuu toisten kertomuksiin meidän huomaamatta.
+Juontaja: Te ette siis pelänny, et lukijat putoo kärryiltä?
+Kirjailija: Kyl mä pelkäsin. Mut mä luotan siihen, et lukija on yhteistyökumppani eikä passiivinen vastaanottaja. Jos kaikki pureskellaan valmiiks, lukemisesta katoo löytämisen ilo.
+
+--- words ---
+juontaja | host, presenter |  | From juontaa "to host (a show)"
+uusin | newest, latest | uusi | Superlative of uusi "new"
+romaaninne | your novel | romaani | Polite possessive suffix -nne
+on | has; is | olla | Forms the perfect tense: "on saanut" = has received
+saanut | received, got | saada | Past participle
+osakseen | (as) its share | osa | "saada osakseen jotakin" = to meet with, to receive (praise, criticism)
+ylistystä | praise | ylistys | Partitive
+että | and (in "sekä … että"); that |  | Conjunction
+ankaraa | harsh, severe | ankara | Partitive, agrees with "kritiikkiä"
+kritiikkiä | criticism | kritiikki | Partitive
+itse | yourself |  | Emphatic pronoun
+suhtaudutte | do you feel about, react to | suhtautua | Polite "you". "suhtautua johonkin" = to have an attitude towards something
+siihen | to (the fact) | se | Illative of se: "siihen, että…" = to the fact that…
+teosta | the work | teos | Partitive of teos "work (of art)": the object of a passive
+luonnehdittu | characterised, described | luonnehtia | Passive past participle: "on luonnehdittu" = has been described
+mestariteokseksi | as a masterpiece | mestariteos | Translative (-ksi): "luonnehtia joksikin" = to describe as something
+itsetarkoitukselliseksi | as self-indulgent | itsetarkoituksellinen | Translative. Literally "having itself as its purpose"
+kikkailuksi | as gimmickry | kikkailu | Translative. From kikkailla "to show off with tricks"
+kirjailija | author, writer |  | From kirja "book"
+myönnän | I admit | myöntää | Verb, 1st person singular. Consonant change nt → nn
+jälkimmäinen | the latter |  | Opposite: ensimmäinen "the former, the first"
+luonnehdinta | description, characterisation |  | From luonnehtia
+kirpaisi | stung, hurt | kirpaista | Verb, past tense: a short, sharp pain
+teos | a work (of art) |  | A book, painting, film etc.
+herätä | evoke, awaken | herättää | Negative form of herättää: "ei herätä tunteita" = does not evoke feelings
+minkäänlaisia | any kind of | minkäänlainen | Partitive plural, used with a negation
+ristiriitaisia | conflicting, mixed | ristiriitainen | Partitive plural. ristiriita "contradiction"
+tuntemuksia | feelings, sensations | tuntemus | Partitive plural
+luultavasti | probably | luultava | Adverb (-sti)
+jäänyt | remained, been left | jäädä | Past participle: "on jäänyt jollekin yhdentekeväksi" = has left someone indifferent
+lukijalle | (to) the reader | lukija | Allative (-lle)
+yhdentekeväksi | (as) indifferent, unimportant | yhdentekevä | Translative. Literally "doing the same"
+kriitikot | the critics | kriitikko | Nominative plural
+ovat | have; are | olla | Perfect tense: "ovat kiinnittäneet" = have paid
+kiinnittäneet | paid (attention) | kiinnittää | Past participle, plural. "kiinnittää huomiota johonkin" = to pay attention to something
+huomiota | attention | huomio | Partitive
+erityisesti | especially | erityinen | Adverb (-sti)
+kertoja | the narrator |  | From kertoa "to tell"
+vaihtuu | changes | vaihtua | Verb, 3rd person singular
+kesken | in the middle of |  | Preposition/postposition with a genitive: "kesken lauseen" = mid-sentence
+lauseen | sentence | lause | Genitive
+oliko | was (it) | olla | Past tense + question suffix -ko
+ratkaisu | decision, choice
+harkittu | deliberate, considered | harkita | Passive past participle used as an adjective
+syntyikö | did it come about | syntyä | Past tense + question suffix -kö
+kirjoitusprosessin | of the writing process | kirjoitusprosessi | Genitive, with "myötä"
+myötä | in the course of, through |  | Postposition after a genitive
+kaikkea | all, anything | kaikki | Partitive: "kaikkea muuta kuin" = anything but
+muuta | else, other | muu | Partitive
+kuin | than, but |  | "kaikkea muuta kuin X" = anything but X
+sattumaa | chance, coincidence | sattuma | Partitive
+halusin | I wanted | haluta | Past tense, 1st person singular
+kyseenalaistaa | to question, to challenge |  | Basic infinitive
+ajatuksen | the idea | ajatus | Accusative
+yhtenäisestä | (of a) unified, coherent | yhtenäinen | Elative, agrees with "minuudesta"
+minuudesta | (of) the self, selfhood | minuus | Elative: "ajatus jostakin" = the idea of something. From minä "I"
+ihmisen | a person's | ihminen | Genitive
+sisäinen | inner, internal |  | Adjective
+puhe | speech |  | "sisäinen puhe" = inner voice
+harvoin | rarely, seldom |  | Adverb
+johdonmukaista | consistent, logical | johdonmukainen | Partitive (describing a substance-like noun "puhe")
+muistikuvamme | our memories | muistikuva | Plural + possessive -mme. muisti "memory" + kuva "image"
+sekoittuvat | get mixed up | sekoittua | Verb, 3rd person plural
+toisten | other people's | toinen | Genitive plural
+kertomuksiin | (with) stories | kertomus | Illative plural
+huomaamattamme | without our noticing | huomata | MA-infinitive abessive (-matta) + possessive -mme: "without (us) noticing"
+ette | you (polite) didn't | ei | Negative verb, 2nd person plural / polite "you"
+pelännyt | feared, been afraid | pelätä | Past participle: "ette pelännyt" = you were not afraid
+lukijat | readers | lukija | Nominative plural
+putoavat | fall | pudota | Verb, 3rd person plural. Idiom: "pudota kärryiltä" = to lose track
+kärryiltä | off the cart | kärryt | Ablative plural. Idiom: "pudota kärryiltä" = to be unable to follow
+pelkäsin | I was afraid | pelätä | Past tense, 1st person singular
+luotan | I trust | luottaa | "luottaa johonkin" = to trust in something. Consonant change tt → t
+lukija | the reader |  | From lukea "to read"
+yhteistyökumppani | partner, collaborator |  | yhteistyö "cooperation" + kumppani "partner"
+eikä | and not | ei | ei + -kä: "and … not"
+passiivinen | passive |  | Adjective
+vastaanottaja | recipient, receiver |  | From ottaa vastaan "to receive"
+pureskellaan | is chewed | pureskella | Passive. "pureskella valmiiksi" = to spoon-feed (lit. pre-chew)
+valmiiksi | ready, in advance | valmis | Translative: "pureskella valmiiksi" = to pre-chew
+lukemisesta | from reading | lukeminen | Elative (-sta): "from"
+katoaa | disappears | kadota | Verb, 3rd person singular
+löytämisen | of discovery | löytäminen | Genitive. Verbal noun of löytää "to find"
+ilo | joy |  | "löytämisen ilo" = the joy of discovery
+
+--- spoken words ---
+romaani < romaaninne | novel |  | Without the possessive suffix -nne: "teidän romaani" = your novel
+on | has; is; have | olla | Forms the perfect tense: "on saanu" = has received. Speech also uses it with plural subjects: "kriitikot on"
+saanu < saanut | received, got | saada | Past participle: the final -t is dropped in speech
+mestariteokseks < mestariteokseksi | as a masterpiece | mestariteos | Translative: -ksi becomes -ks in speech
+itsetarkoitukselliseks < itsetarkoitukselliseksi | as self-indulgent | itsetarkoituksellinen | Translative: -ksi becomes -ks in speech
+kikkailuks < kikkailuksi | as gimmickry | kikkailu | Translative: -ksi becomes -ks in speech
+kirpas < kirpaisi | stung, hurt | kirpaista | Past tense, shortened in speech
+ristiriitasia < ristiriitaisia | conflicting, mixed | ristiriitainen | Partitive plural. The i in -ai- is dropped in speech
+jääny < jäänyt | remained, been left | jäädä | Past participle: the final -t is dropped in speech
+yhdentekeväks < yhdentekeväksi | (as) indifferent, unimportant | yhdentekevä | Translative: -ksi becomes -ks in speech
+kiinnittäny < kiinnittäneet | paid (attention) | kiinnittää | Past participle. Speech uses the singular form with plural subjects
+oliks < oliko | was (it) | olla | Past tense with the spoken question ending -ks
+ratkasu < ratkaisu | decision, choice | ratkaisu | The i in -ai- is dropped in speech
+syntyiks < syntyikö | did it come about | syntyä | Past tense with the spoken question ending -ks
+kirjotusprosessin < kirjoitusprosessin | of the writing process | kirjoitusprosessi | Genitive, with "myötä". The i in -oi- is dropped in speech
+kaikkee < kaikkea | all, anything | kaikki | Partitive. In speech -ea becomes a long -ee
+ku < kuin | than, but | kuin | "kaikkee muuta ku X" = anything but X
+johdonmukasta < johdonmukaista | consistent, logical | johdonmukainen | Partitive. The i in -ai- is dropped in speech
+meidän | our; us | me | "meidän muistikuvat" = our memories; "meidän huomaamatta" = without us noticing
+muistikuvat < muistikuvamme | memories | muistikuva | Plural, without the possessive suffix -mme
+sekottuu < sekoittuvat | get mixed up | sekoittua | Singular verb with a plural subject, and the i in -oi- is dropped
+huomaamatta < huomaamattamme | without noticing | huomata | MA-infinitive abessive (-matta): "without"
+pelänny < pelännyt | feared, been afraid | pelätä | Past participle: the final -t is dropped in speech
+putoo < putoavat | fall | pudota | Singular verb with a plural subject. Idiom: "pudota kärryiltä" = to lose track
+valmiiks < valmiiksi | ready, in advance | valmis | Translative: -ksi becomes -ks in speech
+katoo < katoaa | disappears | kadota | In speech -oaa becomes a long -oo

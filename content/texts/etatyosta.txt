@@ -1,0 +1,147 @@
+title: Etätyöstä
+subtitle: About remote work
+level: C1
+type: conversation
+topics: work
+cover: etatyosta
+
+--- text ---
+Petri: Luitko sen tutkimuksen, jonka mukaan etätyö heikentää työyhteisön luovuutta?
+Hanna: Luin, mutta en ole vakuuttunut. Otos oli suppea, ja tulokset perustuivat lähinnä esihenkilöiden omiin arvioihin.
+Petri: Totta, mutta kyllä minäkin olen huomannut, että spontaanit ideat syntyvät useimmiten kahvipöydässä eivätkä videopalaverissa.
+Hanna: Siinä on perää. Toisaalta moni saa keskittymistä vaativat tehtävät tehtyä kotona huomattavasti tehokkaammin kuin avokonttorissa, jossa keskeytyksiä tulee jatkuvasti.
+Petri: Eli kyse on pikemminkin siitä, millaista työtä milloinkin tehdään, kuin siitä, missä se tehdään.
+Hanna: Juuri niin. Ongelmat syntyvät, kun sama malli pakotetaan kaikille. Joustavuus olisi minusta avainasemassa.
+Petri: Ehdotetaanko sitä seuraavassa tiimipalaverissa? Pahimmassa tapauksessa saamme ainakin aikaan kiivaan keskustelun.
+Hanna: Sopii. Valmistelen muutaman perustellun esimerkin, ettei ehdotus jää pelkäksi mielipiteeksi.
+
+--- spoken ---
+Petri: Luiks sä sen tutkimuksen, jonka mukaan etätyö heikentää työyhteisön luovuutta?
+Hanna: Luin, mut mä en oo vakuuttunu. Otos oli suppee, ja tulokset perustu lähinnä esihenkilöiden omiin arvioihin.
+Petri: Totta, mut kyl mäkin oon huomannu, et spontaanit ideat syntyy useimmiten kahvipöydässä eikä videopalaverissa.
+Hanna: Siinä on perää. Toisaalta moni saa keskittymistä vaativat tehtävät tehtyä kotona paljon tehokkaammin ku avokonttorissa, missä keskeytyksiä tulee koko ajan.
+Petri: Eli kyse on enemmän siitä, millasta työtä millonkin tehdään, ku siitä, missä se tehdään.
+Hanna: Just niin. Ongelmat syntyy, kun sama malli pakotetaan kaikille. Joustavuus ois musta avainasemassa.
+Petri: Ehdotetaanks sitä seuraavassa tiimipalaverissa? Pahimmassa tapauksessa me saadaan ainakin aikaan kiivas keskustelu.
+Hanna: Sopii. Mä valmistelen pari hyvin perusteltua esimerkkiä, ettei ehdotus jää pelkäks mielipiteeks.
+
+--- words ---
+petri | Petri | Petri | A man's name
+luitko | did you read | lukea | Past tense, 2nd person singular + question suffix -ko
+sen | that, the | se | Accusative of se, used like "that"
+tutkimuksen | study, research | tutkimus | Accusative
+jonka | which (whose) | joka | Relative pronoun, genitive: "jonka mukaan" = according to which
+mukaan | according to |  | Postposition after a genitive
+etätyö | remote work |  | etä "distance" + työ "work"
+heikentää | weakens |  | Verb, 3rd person singular. From heikko "weak"
+työyhteisön | of the work community, workplace | työyhteisö | Genitive
+luovuutta | creativity | luovuus | Partitive (-tta)
+hanna | Hanna | Hanna | A woman's name
+luin | I did (read it) | lukea | Past tense, 1st person singular. Repeating the verb answers "yes"
+en | (I) am not | ei | Negative verb, 1st person singular
+ole | be | olla | Negative form: "en ole vakuuttunut" = I am not convinced
+vakuuttunut | convinced | vakuuttua | Past participle used as an adjective
+otos | the sample |  | In statistics: the group that was studied
+suppea | narrow, limited |  | Adjective
+tulokset | the results | tulos | Nominative plural
+perustuivat | were based | perustua | Past tense, 3rd person plural. "perustua johonkin" = to be based on something
+lähinnä | mainly, mostly |  | Adverb
+esihenkilöiden | of managers | esihenkilö | Genitive plural. The modern gender-neutral word for "supervisor"
+omiin | own | oma | Illative plural, agrees with "arvioihin"
+arvioihin | (on) assessments | arvio | Illative plural, after "perustua"
+totta | true | tosi | "Totta" = That's true
+kyllä | (I) certainly (have) |  | Here not "yes" but emphasis: "kyllä minäkin…" = I have certainly also…
+minäkin | I too, I also | minä | minä + -kin "also"
+olen | I have | olla | Perfect tense: "olen huomannut" = I have noticed
+huomannut | noticed | huomata | Past participle
+spontaanit | spontaneous | spontaani | Nominative plural
+ideat | ideas | idea | Nominative plural
+syntyvät | come about, arise | syntyä | Verb, 3rd person plural. Literally "are born"
+useimmiten | most often |  | Adverb
+kahvipöydässä | at the coffee table | kahvipöytä | Inessive. Coffee breaks are an important part of Finnish work culture
+eivätkä | and not | ei | eivät + -kä: "and … not"
+videopalaverissa | in a video meeting | videopalaveri | Inessive. Palaveri is everyday Finnish for "meeting"
+siinä | in that | se | Inessive of se
+on | is; there is | olla | "Siinä on perää" = There is something to that
+perää | truth, substance | perä | Partitive. Idiom: "Siinä on perää" = There is some truth in that
+saa | gets | saada | "saada jotakin tehtyä" = to get something done
+keskittymistä | concentration | keskittyminen | Partitive, the object of "vaativat"
+vaativat | that require, demanding | vaativa | Present participle, plural: "keskittymistä vaativat tehtävät" = tasks that require concentration
+tehtyä | done | tehdä | Passive past participle, partitive: "saada tehtyä" = to get done
+kotona | at home | koti | Essive form used for location: "at home"
+huomattavasti | considerably, much | huomattava | Adverb (-sti)
+tehokkaammin | more efficiently | tehokas | Comparative adverb
+kuin | than |  | Comparison. In "pikemminkin X kuin Y" = rather X than Y
+avokonttorissa | in an open-plan office | avokonttori | Inessive. avo "open" + konttori "office"
+keskeytyksiä | interruptions | keskeytys | Partitive plural
+tulee | come | tulla | "keskeytyksiä tulee" = there are interruptions
+eli | so, in other words |  | Conjunction
+pikemminkin | rather | pikemmin | pikemmin + -kin: "rather"
+siitä | (of) that | se | Elative of se: "kyse on siitä, millaista…" = it is about what kind of…
+millaista | what kind of | millainen | Partitive
+milloinkin | at any given time |  | Adverb
+tehdään | is done | tehdä | Passive, present tense
+juuri | exactly |  | "Juuri niin" = Exactly
+niin | so |  | "Juuri niin" = Exactly
+ongelmat | the problems | ongelma | Nominative plural
+sama | the same |  | Adjective
+malli | model
+pakotetaan | is forced | pakottaa | Passive: "pakottaa jollekin" = to force on someone
+kaikille | on everyone | kaikki | Allative plural
+joustavuus | flexibility |  | From joustava "flexible"
+olisi | would be | olla | Conditional, 3rd person singular
+minusta | in my opinion | minä | Elative of minä: "minusta" = in my view (lit. "from me")
+avainasemassa | key, in a key position | avainasema | Inessive: "olla avainasemassa" = to be key
+ehdotetaanko | shall we suggest | ehdottaa | Passive + -ko: in speech, the passive means "let's" ("we")
+sitä | it | se | Partitive of se
+seuraavassa | next | seuraava | Inessive, agrees with "tiimipalaverissa"
+tiimipalaverissa | in the team meeting | tiimipalaveri | Inessive
+pahimmassa | worst | pahin | Inessive: "pahimmassa tapauksessa" = at worst
+tapauksessa | case | tapaus | Inessive
+saamme | we get | saada | "saada aikaan" = to bring about, to cause
+ainakin | at least |  | Adverb
+aikaan | about (bring about) |  | "saada aikaan jotakin" = to bring something about
+kiivaan | heated, fierce | kiivas | Accusative, agrees with "keskustelun"
+keskustelun | discussion | keskustelu | Accusative
+sopii | sounds good, suits (me) | sopia | "Sopii." = OK, sounds good
+valmistelen | I'll prepare | valmistella | Verb, 1st person singular (present tense also expresses the future)
+muutaman | a few | muutama | Accusative
+perustellun | well-founded, reasoned | perusteltu | Accusative, agrees with "esimerkin"
+esimerkin | example | esimerkki | Accusative
+ettei | so that … not | että + ei | Contraction of "että ei"
+ehdotus | the proposal
+jää | remains | jäädä | "jäädä joksikin" = to remain (as) something
+pelkäksi | (as) mere | pelkkä | Translative, agrees with "mielipiteeksi"
+mielipiteeksi | (as) an opinion | mielipide | Translative (-ksi). Consonant change d → t
+
+--- spoken words ---
+luiks < luitko | did you read | lukea | Past tense with the spoken question ending -ks
+vakuuttunu < vakuuttunut | convinced | vakuuttua | Past participle: the final -t is dropped in speech
+suppee < suppea | narrow, limited | suppea | In speech -ea becomes a long -ee
+perustu < perustuivat | were based | perustua | Past tense. Speech uses the singular verb with plural subjects, and drops the final -i of "perustui"
+mäkin < minäkin | I too, I also | minä | mä + -kin "also"
+huomannu < huomannut | noticed | huomata | Past participle: the final -t is dropped in speech
+syntyy < syntyvät | come about, arise | syntyä | Speech uses the singular verb with plural subjects: "ideat syntyy"
+eikä < eivätkä | and not | ei | Singular negative verb with a plural subject, as usual in speech
+on | is; there is | olla | "Siinä on perää" = There is something to that
+paljon < huomattavasti | much, a lot |  | "paljon tehokkaammin" = much more efficiently
+ku < kuin | than | kuin | In speech both kun "when" and kuin "than" can become "ku"
+missä | where |  | Question word. Speech also uses it to link clauses, where written Finnish has "jossa"
+koko | whole, all |  | "koko ajan" = all the time; the written version has "jatkuvasti"
+ajan | time | aika | "koko ajan" = all the time; the written version has "jatkuvasti"
+enemmän < pikemminkin | more |  | "enemmän X ku Y" = more (about) X than Y
+millasta < millaista | what kind of | millainen | Partitive. The i in -ai- is dropped in speech
+millonkin < milloinkin | at any given time | milloinkin | The i in -oi- is dropped in speech
+just < juuri | exactly |  | "Just niin" = Exactly
+musta < minusta | in my opinion | minä | Elative of mä. (The adjective musta means "black")
+ehdotetaanks < ehdotetaanko | shall we suggest | ehdottaa | Passive used for "we", with the spoken question ending -ks
+me | we |  | Speech combines me with the passive form: "me saadaan" = we get
+saadaan < saamme | we get | saada | Passive form used for "we". "saada aikaan" = to bring about
+kiivas < kiivaan | heated, fierce |  | Agrees with "keskustelu"
+keskustelu < keskustelun | discussion |  | The object has no -n after the passive form "saadaan"
+pari < muutaman | a couple of |  | Followed by the partitive singular
+hyvin | well |  | Adverb: "hyvin perusteltu" = well-founded
+perusteltua < perustellun | founded, reasoned | perusteltu | Partitive after "pari"
+esimerkkiä < esimerkin | examples | esimerkki | Partitive singular after "pari"
+pelkäks < pelkäksi | (as) mere | pelkkä | Translative: -ksi becomes -ks in speech
+mielipiteeks < mielipiteeksi | (as) an opinion | mielipide | Translative: -ksi becomes -ks in speech

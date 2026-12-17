@@ -1,0 +1,109 @@
+title: Kesähuvila
+subtitle: The summer villa
+level: C2
+type: conversation
+topics: family
+cover: kesahuvila
+
+--- text ---
+Ilmari: Kesähuvilasta luopuminen tuntuu minusta sukupolvien ketjun katkaisemiselta, vaikka tiedostan, ettei kukaan meistä enää ehdi pitää siitä huolta.
+Helena: Ymmärrän haikeutesi, mutta emmekö vaali pikemminkin mielikuvaa kuin itse taloa? Katto vuotaa, ja laituri on lahonnut aikoja sitten.
+Ilmari: Kieltämättä. Silti minua vaivaa ajatus, että joku vieras maalaa umpeen ovenpielen, johon meidän pituutemme on merkitty.
+Helena: Sen ovenpielen voi irrottaa. Lapsuuttamme emme kuitenkaan saa takaisin, vaikka pitäisimme kynsin hampain kiinni jokaisesta lautanaulasta.
+Ilmari: Sinulla on aina ollut taipumus osua naulan kantaan juuri kiusallisimmalla hetkellä.
+Helena: Jonkun meistä on pakko tehdä se. Ehdotan, että vietämme siellä vielä yhden juhannuksen ja teemme päätöksen vasta sitten.
+Ilmari: Siihen on helppo suostua. Hyvästit on syytä jättää kiirehtimättä.
+
+--- spoken ---
+Ilmari: Kesähuvilasta luopuminen tuntuu musta sukupolvien ketjun katkasemiselta, vaikka mä tiedostan, ettei kukaan meistä enää ehdi pitää siitä huolta.
+Helena: Mä ymmärrän sun haikeuden, mut eiks me vaalita enemmän mielikuvaa ku itse taloa? Katto vuotaa, ja laituri on lahonnu aikoja sitten.
+Ilmari: Kieltämättä. Silti mua vaivaa ajatus, et joku vieras maalaa umpeen sen ovenpielen, johon meidän pituudet on merkitty.
+Helena: Sen ovenpielen voi irrottaa. Meidän lapsuutta me ei kuitenkaan saada takasin, vaikka me pidettäis kynsin hampain kiinni jokasesta lautanaulasta.
+Ilmari: Sulla on aina ollu taipumus osua naulan kantaan just kiusallisimmalla hetkellä.
+Helena: Jonkun meistä on pakko tehdä se. Mä ehdotan, et me vietetään siellä vielä yks juhannus ja tehdään päätös vasta sitten.
+Ilmari: Siihen on helppo suostua. Hyvästit kannattaa jättää kiirehtimättä.
+
+--- words ---
+ilmari | Ilmari | Ilmari | A man's name
+kesähuvilasta | the summer villa | kesähuvila | Elative, after "luopua"
+luopuminen | giving up, parting with |  | Noun made from luopua "to give up"
+tuntuu | feels | tuntua | "tuntua joltakin" = to feel like something
+minusta | to me | minä | Elative
+sukupolvien | of generations | sukupolvi | Genitive plural. suku "family" + polvi "knee"
+ketjun | the chain | ketju | Genitive
+katkaisemiselta | (like) breaking | katkaiseminen | Ablative, after "tuntua"
+vaikka | even if |  | With the conditional: "even if"
+tiedostan | I am aware | tiedostaa | Verb, 1st person singular
+ehdi | has time | ehtiä | Negative form: "kukaan ei ehdi" = no one has time
+pitää | to take, to keep |  | "pitää huolta jostakin" = to take care of something
+huolta | care | huoli | Partitive: "pitää huolta" = to take care
+helena | Helena | Helena | A woman's name
+haikeutesi | your wistfulness | haikeus | Accusative + -si "your"
+emmekö | don't we | ei | emme + question ending -kö
+vaali | cherish | vaalia | Negative form
+pikemminkin | rather | pikemmin | "pikemminkin X kuin Y" = X rather than Y
+mielikuvaa | an image, an idea | mielikuva | Partitive. mieli "mind" + kuva "picture"
+itse | itself |  | "itse talo" = the house itself
+taloa | the house | talo | Partitive
+vuotaa | leaks |  | Verb, 3rd person singular
+laituri | the jetty
+lahonnut | rotted | lahota | Past participle: "on lahonnut" = has rotted
+aikoja | times | aika | Partitive plural: "aikoja sitten" = ages ago
+sitten | ago; then |  | "aikoja sitten" = ages ago. "vasta sitten" = only then
+kieltämättä | undeniably | kieltää | Literally "without denying"
+vaivaa | bothers | vaivata | Verb, 3rd person singular
+ajatus | the thought
+vieras | stranger |  | Also "guest"
+maalaa | paints | maalata | "maalata umpeen" = to paint over
+umpeen | shut, over |  | "maalata umpeen" = to paint over
+ovenpielen | the door frame | ovenpieli | Accusative. ovi "door" + pieli "jamb"
+pituutemme | our heights | pituus | Possessive ending -mme: "our"
+voi | (one) can | voida | Without a subject: "one can"
+irrottaa | to detach |  | Basic infinitive
+lapsuuttamme | our childhood | lapsuus | Partitive + -mme "our"
+saa | get | saada | Negative form: "emme saa takaisin" = we won't get back
+pitäisimme | we held | pitää | Conditional: "pitää kiinni jostakin" = to hold on to something
+kynsin | with (our) nails | kynsi | "kynsin hampain" = tooth and nail
+hampain | with (our) teeth | hammas | "kynsin hampain" = tooth and nail
+kiinni | on, fast |  | "pitää kiinni" = to hold on
+jokaisesta | to every | jokainen | Elative
+lautanaulasta | board nail | lautanaula | Elative. lauta "board" + naula "nail"
+taipumus | a tendency
+osua | to hit |  | "osua naulan kantaan" = to hit the nail on the head
+naulan | of the nail | naula | Genitive
+kantaan | the head | kanta | Illative: "osua naulan kantaan" = to hit the nail on the head
+juuri | just, precisely
+kiusallisimmalla | at the most awkward | kiusallinen | Superlative, adessive
+jonkun | someone | joku | Genitive, with "on pakko"
+pakko | necessity |  | "jonkun on pakko" = someone has to
+vietämme | we spend | viettää | Verb, 1st person plural
+juhannuksen | Midsummer | juhannus | Accusative. A major Finnish holiday in June
+teemme | we make | tehdä | Verb, 1st person plural
+päätöksen | the decision | päätös | Accusative
+helppo | easy |  | Adjective
+suostua | to agree |  | "suostua johonkin" = to agree to something
+hyvästit | farewells |  | Always plural: "jättää hyvästit" = to say goodbye
+syytä | reason | syy | Partitive: "on syytä" = one had better, there is good reason to
+jättää | to leave |  | "jättää hyvästit" = to say goodbye
+kiirehtimättä | without hurrying | kiirehtiä | MA-infinitive abessive: "without"
+
+--- spoken words ---
+musta < minusta | to me | minä | Elative. (The adjective musta means "black")
+katkasemiselta < katkaisemiselta | (like) breaking | katkaiseminen | The i in -ai- is dropped in speech
+pitää | to take, to keep |  | "pitää huolta jostakin" = to take care of something
+haikeuden < haikeutesi | wistfulness | haikeus | Accusative, without the ending -si: "sun haikeuden"
+eiks < emmekö | don't (we) | ei | "eiks me" = don't we. Speech uses "ei" with "me"
+vaalita < vaali | cherish | vaalia | Passive negative form used for "we"
+enemmän < pikemminkin | more |  | "enemmän X ku Y" = X more than Y
+lahonnu < lahonnut | rotted | lahota | The final -t is dropped in speech
+pituudet < pituutemme | heights | pituus | Plural, without the ending -mme
+lapsuutta < lapsuuttamme | childhood | lapsuus | Partitive, without the ending -mme
+saada < saa | get |  | Passive negative form used for "we": "me ei saada" = we won't get
+takasin < takaisin | back | takaisin | The i in -ai- is dropped in speech
+pidettäis < pitäisimme | we held | pitää | Conditional passive used for "we"
+jokasesta < jokaisesta | to every | jokainen | The i in -ai- is dropped in speech
+vietetään < vietämme | we spend | viettää | Passive form used for "we"
+juhannus < juhannuksen | Midsummer |  | After a passive form the object has no -n
+tehdään < teemme | we make | tehdä | Passive form used for "we"
+päätös < päätöksen | the decision |  | After a passive form the object has no -n
+kannattaa | is worth, one had better |  | More everyday than "on syytä"

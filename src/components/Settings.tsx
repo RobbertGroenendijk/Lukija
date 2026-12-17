@@ -1,0 +1,103 @@
+import type { Register } from '../types';
+import type { LookupState } from '../lib/useLookup';
+import type { ThemeChoice } from '../lib/useTheme';
+import { POPUP_PART_INFO } from '../lib/popupSettings';
+import type { PopupParts } from '../lib/popupSettings';
+import { BackBar } from './BackBar';
+import { PopupContent } from './PopupContent';
+import { SegmentedToggle } from './SegmentedToggle';
+
+/** Has every part, so each switch visibly changes the preview. */
+const EXAMPLE: LookupState = {
+  status: 'done',
+  result: {
+    word: 'Ooks',
+    translation: 'are you',
+    written: 'oletko',
+    lemma: 'olla',
+    note: 'Spoken short form with the question ending -ks',
+    source: 'glossary',
+  },
+};
+
+interface Props {
+  /** The text it was opened from, if any. */
+  backHref?: string;
+  popupParts: PopupParts;
+  onPopupParts: (parts: PopupParts) => void;
+  theme: ThemeChoice;
+  onTheme: (theme: ThemeChoice) => void;
+  online: boolean;
+  onOnline: (online: boolean) => void;
+  register: Register;
+  onRegister: (register: Register) => void;
+}
+
+export function Settings(props: Props) {
+  const { popupParts } = props;
+  return (
+    <main className="page sheet">
+      {props.backHref && <BackBar href={props.backHref} title="Back to the text" />}
+      <h1>Settings</h1>
+      <p className="muted settings-intro">Changes are saved automatically on this device.</p>
+
+      <section className="settings-section">
+        <h2>Appearance</h2>
+        <SegmentedToggle
+          label="Colours"
+          value={props.theme}
+          onChange={props.onTheme}
+          options={[
+            { value: 'system', label: 'Automatic', title: 'Same as your device' },
+            { value: 'light', label: 'Light' },
+            { value: 'dark', label: 'Dark' },
+          ]}
+        />
+      </section>
+
+      <section className="settings-section">
+        <h2>Translation popup</h2>
+        <p className="muted">Choose what you see when you point at a word. The translation is always shown.</p>
+        <div className="popup-preview">
+          <span className="segmented-label">Preview</span>
+          <div className="popup popup-static">
+            <PopupContent word="Ooks" state={EXAMPLE} parts={popupParts} />
+          </div>
+        </div>
+        {(Object.keys(POPUP_PART_INFO) as (keyof PopupParts)[]).map((part) => (
+          <label key={part} className="switch-row">
+            <span>
+              <span className="switch-label">{POPUP_PART_INFO[part].label}</span>
+              <span className="field-help">{POPUP_PART_INFO[part].description}</span>
+            </span>
+            <input
+              type="checkbox"
+              role="switch"
+              className="switch"
+              checked={popupParts[part]}
+              onChange={(e) => props.onPopupParts({ ...popupParts, [part]: e.target.checked })}
+            />
+          </label>
+        ))}
+      </section>
+
+      <section className="settings-section">
+        <h2>Reading</h2>
+        <p className="muted">You can also change these while reading a text.</p>
+        <SegmentedToggle
+          label="Translations in the sample texts"
+          value={props.online ? 'online' : 'offline'}
+          onChange={(v) => props.onOnline(v === 'online')}
+          options={[{ value: 'offline', label: 'Offline' }, { value: 'online', label: 'Online' }]}
+        />
+        <SegmentedToggle
+          label="Language style in conversations"
+          value={props.register}
+          onChange={props.onRegister}
+          options={[{ value: 'written', label: 'Written' }, { value: 'spoken', label: 'Spoken' }]}
+        />
+      </section>
+
+    </main>
+  );
+}

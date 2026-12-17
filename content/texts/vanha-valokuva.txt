@@ -1,0 +1,68 @@
+title: Vanha valokuva
+subtitle: The old photograph
+level: B2
+type: story
+topics: family
+cover: vanha-valokuva
+
+--- text ---
+Siivotessaan äitinsä vinttiä Elina löysi pölyisen pahvilaatikon, jota hän ei muistanut koskaan nähneensä. Laatikon pohjalla oli mustavalkoinen valokuva nuoresta naisesta, joka seisoi rautatieasemalla matkalaukku kädessään. Kuvan taakse oli kirjoitettu lyijykynällä vain vuosiluku: 1952.
+
+Elina tunnisti naisen heti isoäidikseen, mutta jokin kuvassa hämmensi häntä. Isoäiti oli aina väittänyt, ettei hän ollut koskaan matkustanut kotikylänsä ulkopuolelle ennen naimisiinmenoaan.
+
+Illalla Elina näytti kuvan äidilleen. Äiti katsoi sitä pitkään hiljaa ja huokaisi lopulta: ”Ehkä on aika kertoa sinulle, miksi isoäiti lähti Tukholmaan.”
+
+--- words ---
+siivotessaan | while (she was) cleaning | siivota | Temporal construction (-essa + possessive suffix): "while doing". Replaces a "kun" clause
+äitinsä | her mother's | äiti | Genitive + possessive suffix -nsä: "her / his"
+vinttiä | the attic | vintti | Partitive: the object of an ongoing, unfinished action
+pölyisen | dusty | pölyinen | Accusative (-n), agrees with "pahvilaatikon"
+pahvilaatikon | a cardboard box | pahvilaatikko | Accusative. pahvi "cardboard" + laatikko "box"
+jota | which | joka | Relative pronoun, partitive (object of a negative verb)
+hän | she, he |  | Personal pronoun
+muistanut | remembered | muistaa | Past participle: "ei muistanut" = did not remember
+nähneensä | having seen | nähdä | Participle construction (-neensa): "ei muistanut nähneensä" = did not remember having seen (it)
+laatikon | of the box | laatikko | Genitive (-n)
+pohjalla | at the bottom | pohja | Adessive (-lla)
+oli | was; there was; had (been) | olla | Past tense of olla. Also forms the past perfect: "oli kirjoitettu" = had been written
+mustavalkoinen | black-and-white |  | musta "black" + valkoinen "white"
+valokuva | photograph |  | Compound: valo "light" + kuva "picture"
+nuoresta | young | nuori | Elative, agrees with "naisesta"
+naisesta | of a woman | nainen | Elative (-sta): "kuva jostakin" = a picture of something
+joka | who, which |  | Relative pronoun
+seisoi | stood | seisoa | Verb, past tense, 3rd person singular
+rautatieasemalla | at the railway station | rautatieasema | Adessive (-lla). rautatie "railway" (lit. "iron road") + asema "station"
+matkalaukku | suitcase |  | matka "trip" + laukku "bag"
+kädessään | in her hand | käsi | Inessive + possessive -än: "matkalaukku kädessään" = suitcase in hand
+kuvan | the photo; of the photo | kuva | Accusative or genitive (-n): "näytti kuvan" = showed the photo; "kuvan taakse" = on the back of the photo
+taakse | (to) behind |  | Postposition expressing movement, after a genitive
+kirjoitettu | written | kirjoittaa | Passive past participle: "oli kirjoitettu" = had been written
+lyijykynällä | with a pencil | lyijykynä | Adessive (-llä): instrument. lyijy "lead" + kynä "pen"
+vuosiluku | year (as a number) |  | vuosi "year" + luku "number"
+tunnisti | recognised | tunnistaa | Verb, past tense, 3rd person singular
+naisen | the woman | nainen | Accusative (-sen)
+heti | immediately, at once |  | Adverb
+isoäidikseen | as her grandmother | isoäiti | Translative (-ksi) + possessive -en: "tunnistaa joksikin" = recognise as someone
+kuvassa | in the photo | kuva | Inessive (-ssa)
+hämmensi | puzzled, confused | hämmentää | Verb, past tense, 3rd person singular
+häntä | her, him | hän | Partitive of hän
+isoäiti | grandmother |  | iso "big" + äiti "mother"
+väittänyt | claimed | väittää | Past participle: "oli väittänyt" = had claimed (past perfect)
+ollut | been; had | olla | Past participle: "ei ollut matkustanut" = had not travelled
+matkustanut | travelled | matkustaa | Past participle
+kotikylänsä | her home village | kotikylä | Genitive + possessive -nsä, with "ulkopuolelle"
+ulkopuolelle | outside (of) |  | Postposition expressing movement, after a genitive
+naimisiinmenoaan | her getting married | naimisiinmeno | Partitive + possessive -an. "mennä naimisiin" = to get married
+näytti | showed | näyttää | Verb, past tense, 3rd person singular
+äidilleen | to her mother | äiti | Allative (-lle) + possessive -en. Consonant change t → d
+äiti | mother
+sitä | it | se | Partitive of se: the object of "katsoa"
+pitkään | for a long time |  | Adverb
+hiljaa | silently, quietly |  | Adverb
+lopulta | finally, in the end |  | Adverb
+ehkä | maybe, perhaps |  | Adverb
+on | is | olla | "on aika" = it is time
+kertoa | to tell |  | Basic infinitive
+sinulle | (to) you | sinä | Allative (-lle)
+lähti | left, went | lähteä | Verb, past tense, 3rd person singular
+tukholmaan | to Stockholm | Tukholma | Illative (-an). Many Finns moved to Sweden for work after the war

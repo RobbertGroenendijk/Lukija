@@ -1,0 +1,115 @@
+title: Junalla Portugaliin
+subtitle: To Portugal by train
+level: C1
+type: conversation
+topics: travel, ideas
+cover: junalla-portugaliin
+
+--- text ---
+Tuomas: Aiotteko tosiaan matkustaa Portugaliin junalla? Siihenhän kuluu useita päiviä.
+Veera: Nimenomaan. Matkan päästöt jäävät murto-osaan lentämiseen verrattuna, ja samalla näemme puoli Eurooppaa.
+Tuomas: Kunnioitan periaatettanne, mutta epäilen, onko yksittäisen ihmisen valinnoilla todellista merkitystä.
+Veera: Yksin tuskin, mutta valinnat muokkaavat normeja. Jos kukaan ei kysy junayhteyksiä, niitä ei myöskään kehitetä.
+Tuomas: Siinä on järkeä. Silti vastuun pitäisi mielestäni olla ensisijaisesti päättäjillä.
+Veera: En näe niitä toistensa vaihtoehtoina. Poliitikot uskaltavat tehdä rohkeampia päätöksiä, kun äänestäjät näyttävät esimerkkiä.
+Tuomas: Taidat olla oikeassa. Mutta myönnä pois: yöjunassa nukkuminen houkuttelee sinua vähintään yhtä paljon kuin päästöjen vähentäminen.
+Veera: Tunnustan syyllisyyteni!
+
+--- spoken ---
+Tuomas: Aiotteks te oikeesti mennä Portugaliin junalla? Siihenhän menee monta päivää.
+Veera: Nimenomaan. Matkan päästöt jää murto-osaan lentämiseen verrattuna, ja samalla me nähdään puol Eurooppaa.
+Tuomas: Mä kunnioitan teidän periaatetta, mut mä epäilen, onks yksittäisen ihmisen valinnoilla oikeesti merkitystä.
+Veera: Yksin tuskin, mut valinnat muokkaa normeja. Jos kukaan ei kysy junayhteyksiä, niin ei niitä kehitetäkään.
+Tuomas: Siinä on järkee. Silti vastuun pitäis musta olla ensisijasesti päättäjillä.
+Veera: Mä en nää niitä toistensa vaihtoehtoina. Poliitikot uskaltaa tehdä rohkeempia päätöksiä, ku äänestäjät näyttää esimerkkiä.
+Tuomas: Sä taidat olla oikeessa. Mut myönnä pois: yöjunassa nukkuminen houkuttelee sua vähintään yhtä paljon ku päästöjen vähentäminen.
+Veera: Mä tunnustan!
+
+--- words ---
+tuomas | Tuomas | Tuomas | A man's name
+aiotteko | do you intend to | aikoa | 2nd person plural + question ending -ko
+tosiaan | really |  | Adverb
+matkustaa | to travel |  | Basic infinitive
+portugaliin | to Portugal | Portugali | Illative
+junalla | by train | juna | Adessive: means of transport
+siihenhän | to that, after all | se | siihen + -hän "after all, surely"
+kuluu | takes (time) | kulua | "siihen kuluu" = it takes
+päiviä | days | päivä | Partitive plural
+veera | Veera | Veera | A woman's name
+nimenomaan | exactly, precisely |  | Adverb
+matkan | of the journey | matka | Genitive
+päästöt | emissions | päästö | Nominative plural
+jäävät | remain, come to only | jäädä | "jäädä johonkin" = to stay at (a low level)
+murto-osaan | (at) a fraction | murto-osa | Illative. murto "break" + osa "part"
+lentämiseen | to flying | lentäminen | Illative, with "verrattuna"
+verrattuna | compared | verrata | "johonkin verrattuna" = compared to something
+näemme | we'll see | nähdä | Verb, 1st person plural
+puoli | half |  | Followed by the partitive
+eurooppaa | Europe | Eurooppa | Partitive, after "puoli"
+kunnioitan | I respect | kunnioittaa | Verb, 1st person singular
+periaatettanne | your principle | periaate | Partitive + -nne "your (plural)"
+epäilen | I doubt | epäillä | Verb, 1st person singular
+onko | whether … has | olla | on + -ko: an indirect question
+yksittäisen | an individual | yksittäinen | Genitive
+ihmisen | person's | ihminen | Genitive
+valinnoilla | choices (have) | valinta | Adessive plural: "valinnoilla on merkitystä" = choices matter
+todellista | real | todellinen | Partitive
+merkitystä | significance | merkitys | Partitive
+yksin | alone, on their own |  | Adverb
+tuskin | hardly |  | Adverb
+valinnat | choices | valinta | Nominative plural. Consonant change nt → nn
+muokkaavat | shape | muokata | Verb, 3rd person plural
+normeja | norms | normi | Partitive plural
+kysy | ask for | kysyä | Negative form
+junayhteyksiä | train connections | junayhteys | Partitive plural
+myöskään | either |  | Form of "myös" used with a negation
+kehitetä | are (not) developed | kehittää | Passive, negative form
+järkeä | sense | järki | Partitive: "Siinä on järkeä" = That makes sense
+vastuun | the responsibility | vastuu | Genitive, with "pitäisi"
+mielestäni | in my opinion | mieli | Elative + -ni "my"
+ensisijaisesti | primarily | ensisijainen | Adverb (-sti)
+päättäjillä | with the decision-makers | päättäjä | Adessive plural. From päättää "to decide"
+näe | see | nähdä | Negative form: "en näe" = I don't see
+toistensa | each other's | toinen | Genitive: "to one another"
+vaihtoehtoina | as alternatives | vaihtoehto | Essive plural: "as"
+poliitikot | politicians | poliitikko | Nominative plural. Consonant change kk → k
+uskaltavat | dare | uskaltaa | Verb, 3rd person plural
+rohkeampia | bolder | rohkea | Comparative, partitive plural
+päätöksiä | decisions | päätös | Partitive plural
+äänestäjät | voters | äänestäjä | Nominative plural. From ääni "voice; vote"
+näyttävät | show | näyttää | Verb, 3rd person plural
+esimerkkiä | an example | esimerkki | Partitive: "näyttää esimerkkiä" = to set an example
+taidat | you probably | taitaa | "taidat olla" = you are probably
+oikeassa | right | oikea | "olla oikeassa" = to be right
+myönnä | admit | myöntää | Imperative, 2nd person singular
+pois | away |  | "myönnä pois" = go on, admit it
+yöjunassa | on a night train | yöjuna | Inessive. yö "night" + juna "train"
+nukkuminen | sleeping |  | Noun made from nukkua "to sleep"
+houkuttelee | tempts, attracts | houkutella | Verb, 3rd person singular
+vähintään | at least |  | Adverb
+yhtä | equally, as | yksi | "yhtä paljon kuin" = as much as
+päästöjen | of emissions | päästö | Genitive plural
+vähentäminen | reducing |  | Noun made from vähentää "to reduce"
+tunnustan | I confess | tunnustaa | Verb, 1st person singular
+syyllisyyteni | my guilt | syyllisyys | Accusative + -ni "my"
+
+--- spoken words ---
+aiotteks < aiotteko | do you intend to | aikoa | Spoken question ending -ks
+te | you (plural) |  | Here the plural: Veera and her travel companions
+mennä < matkustaa | to go |  | Basic infinitive
+menee < kuluu | takes (time) | mennä | "siihen menee" = it takes
+jää < jäävät | remain, come to only | jäädä | Speech uses the singular verb with plural subjects
+nähdään < näemme | we'll see | nähdä | Passive form used for "we"
+periaatetta < periaatettanne | principle | periaate | Partitive, without the ending -nne: "teidän periaatetta"
+onks < onko | whether … has | olla | Spoken question ending -ks
+muokkaa < muokkaavat | shape | muokata | Speech uses the singular verb with plural subjects
+niin | then |  | Links an "if" clause to what follows: "jos …, niin …"
+kehitetäkään < kehitetä | are (not) developed either | kehittää | Passive, negative form + -kään "either"
+järkee < järkeä | sense | järki | In speech -eä becomes a long -ee
+ensisijasesti < ensisijaisesti | primarily | ensisijainen | The i in -ai- is dropped in speech
+nää < näe | see | nähdä | Negative form, spoken
+uskaltaa < uskaltavat | dare |  | Speech uses the singular verb with plural subjects
+rohkeempia < rohkeampia | bolder | rohkea | In speech -ea- becomes a long -ee-
+ku < kun; kuin | when; as, than |  | Spoken form of both kun and kuin
+näyttää < näyttävät | show |  | "näyttää esimerkkiä" = to set an example
+oikeessa < oikeassa | right | oikea | In speech -ea- becomes a long -ee-

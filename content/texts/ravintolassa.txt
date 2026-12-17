@@ -1,0 +1,68 @@
+title: Ravintolassa
+subtitle: At the restaurant
+level: A2
+type: conversation
+topics: food
+cover: ravintolassa
+
+--- text ---
+Tarjoilija: Hyvää iltaa! Oletteko valmis tilaamaan?
+Elina: Kyllä. Mitä te suosittelette?
+Tarjoilija: Päivän keitto on lohikeitto. Se on hyvin suosittu.
+Elina: Kuulostaa hyvältä. Otan sen. Onko siinä maitoa?
+Tarjoilija: On, mutta voimme tehdä sen myös ilman laktoosia.
+Elina: Hienoa. Ja juomaksi lasi vettä, kiitos.
+Tarjoilija: Haluatteko jälkiruokaa?
+Elina: Ehkä myöhemmin. Katson ensin, onko minulla vielä nälkä.
+Tarjoilija: Selvä. Keitto tulee noin kymmenessä minuutissa.
+
+--- spoken ---
+Tarjoilija: Iltaa! Ooks sä valmis tilaamaan?
+Elina: Joo. Mitä sä suosittelet?
+Tarjoilija: Päivän keitto on lohikeitto. Se on tosi suosittu.
+Elina: Kuulostaa hyvältä. Mä otan sen. Onks siinä maitoo?
+Tarjoilija: On, mut me voidaan tehdä se myös ilman laktoosia.
+Elina: Hienoo. Ja juomaks lasi vettä, kiitos.
+Tarjoilija: Haluuks sä jälkkärii?
+Elina: Ehkä myöhemmin. Mä katon ensin, onks mulla vielä nälkä.
+Tarjoilija: Selvä. Keitto tulee noin kymmenessä minuutissa.
+
+--- words ---
+tarjoilija | waiter, waitress |  | From tarjoilla "to serve"
+iltaa | evening | ilta | Partitive: "Hyvää iltaa!" = Good evening!
+oletteko | are you (polite) | olla | Polite "you" + question ending -ko
+valmis | ready |  | Adjective
+tilaamaan | to order | tilata | MA-infinitive: "valmis tilaamaan" = ready to order
+te | you (polite) |  | Polite "you" for one person
+suosittelette | do you recommend | suositella | Polite "you" form
+päivän | of the day | päivä | Genitive: "päivän keitto" = soup of the day
+keitto | soup
+lohikeitto | salmon soup |  | lohi "salmon" + keitto "soup". A Finnish classic with potatoes and cream
+hyvin | very |  | Also "well"
+suosittu | popular |  | Adjective
+hyvältä | good | hyvä | Ablative, after "kuulostaa"
+onko | is there; whether … is | olla | on + question ending -ko
+voimme | we can | voida | Verb, 1st person plural
+laktoosia | lactose | laktoosi | Partitive, after "ilman". Lactose-free food is easy to find in Finland
+hienoa | great | hieno | Partitive
+juomaksi | to drink | juoma | Translative: "as a drink"
+lasi | a glass |  | "lasi vettä" = a glass of water
+haluatteko | would you like | haluta | Polite "you" + question ending -ko
+jälkiruokaa | dessert | jälkiruoka | Partitive. jälki- "after" + ruoka "food"
+myöhemmin | later |  | Comparative of myöhään "late"
+katson | I'll see | katsoa | Verb, 1st person singular
+nälkä | hunger |  | "minulla on nälkä" = I am hungry
+tulee | comes | tulla | Verb, 3rd person singular
+kymmenessä | in ten | kymmenen | Inessive, agrees with "minuutissa"
+minuutissa | minutes | minuutti | Inessive: "within". Consonant change tt → t
+
+--- spoken words ---
+ooks < oletteko | are you | olla | Informal. Most restaurants in Finland say "sä" rather than the polite "te"
+suosittelet < suosittelette | do you recommend | suositella | Informal "you" form
+se < sen | it |  | After a passive form the object has no -n
+maitoo < maitoa | milk | maito | In speech -oa becomes a long -oo
+voidaan < voimme | we can | voida | Passive form used for "we"
+hienoo < hienoa | great | hieno | In speech -oa becomes a long -oo
+juomaks < juomaksi | to drink | juoma | The ending -ksi becomes -ks in speech
+jälkkärii < jälkiruokaa | dessert | jälkkäri | Informal word. In speech -iä becomes a long -ii
+katon < katson | I'll see | katsoa | ts becomes t in this verb in speech

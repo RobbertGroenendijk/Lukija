@@ -1,0 +1,104 @@
+title: Palkkaneuvottelu
+subtitle: The salary negotiation
+level: C1
+type: conversation
+topics: work
+cover: palkkaneuvottelu
+
+--- text ---
+Esihenkilö: Halusit keskustella palkastasi. Mihin perustat pyyntösi?
+Riikka: Vastuualueeni on laajentunut huomattavasti viimeisen vuoden aikana. Perehdytän uudet työntekijät ja vastaan käytännössä koko asiakasprojektista.
+Esihenkilö: Työsi laatu ei ole jäänyt huomaamatta. Valitettavasti budjettimme on tänä vuonna poikkeuksellisen tiukka.
+Riikka: Ymmärrän tilanteen, mutta palkkani on selvästi alan keskitasoa alempi. Otin mukaan vertailutietoja.
+Esihenkilö: Arvostan sitä, että olet valmistautunut. Voisimmeko edetä vaiheittain: osa korotuksesta nyt ja loput tammikuussa?
+Riikka: Se on kohtuullinen ehdotus, edellyttäen että sovimme siitä kirjallisesti.
+Esihenkilö: Luonnollisesti. Laadin luonnoksen perjantaihin mennessä.
+
+--- spoken ---
+Esihenkilö: Sä halusit jutella sun palkasta. Mihin sä perustat sun pyynnön?
+Riikka: Mun vastuualue on laajentunu tosi paljon viimesen vuoden aikana. Mä perehdytän uudet työntekijät ja vastaan käytännössä koko asiakasprojektista.
+Esihenkilö: Sun työn laatu ei oo jääny huomaamatta. Valitettavasti meidän budjetti on tänä vuonna poikkeuksellisen tiukka.
+Riikka: Mä ymmärrän tilanteen, mut mun palkka on selvästi alan keskitasoo alempi. Mä otin mukaan vertailutietoja.
+Esihenkilö: Mä arvostan sitä, et sä oot valmistautunu. Voitaisko me edetä vaiheittain: osa korotuksesta nyt ja loput tammikuussa?
+Riikka: Se on ihan kohtuullinen ehdotus, kunhan me sovitaan siitä kirjallisesti.
+Esihenkilö: Totta kai. Mä teen luonnoksen perjantaihin mennessä.
+
+--- words ---
+esihenkilö | manager, supervisor |  | Modern gender-neutral word
+halusit | you wanted | haluta | Past tense, 2nd person singular
+keskustella | to discuss |  | "keskustella jostakin" = to discuss something
+palkastasi | your salary | palkka | Elative + -si "your". Consonant change kk → k
+mihin | on what | mikä | Illative: "perustaa johonkin" = to base on something
+perustat | do you base | perustaa | Verb, 2nd person singular
+pyyntösi | your request | pyyntö | Possessive ending -si: "your"
+riikka | Riikka | Riikka | A woman's name
+vastuualueeni | my area of responsibility | vastuualue | vastuu "responsibility" + alue "area" + -ni "my"
+laajentunut | expanded | laajentua | Past participle: "on laajentunut" = has expanded
+huomattavasti | considerably | huomattava | Adverb (-sti)
+viimeisen | the last | viimeinen | Genitive
+vuoden | year | vuosi | Genitive, with "aikana"
+perehdytän | I train, I induct | perehdyttää | Verb, 1st person singular
+uudet | new | uusi | Plural object
+työntekijät | employees | työntekijä | Plural object. työ "work" + tekijä "doer"
+vastaan | I am responsible for | vastata | Verb, 1st person singular. "vastata jostakin" = to be responsible for
+käytännössä | in practice | käytäntö | Inessive. Consonant change nt → nn
+koko | the whole |  | Never changes its form
+asiakasprojektista | client project | asiakasprojekti | Elative, after "vastata"
+työsi | of your work | työ | Genitive + -si "your"
+laatu | quality
+jäänyt | gone, remained | jäädä | Past participle
+huomaamatta | unnoticed | huomata | "ei ole jäänyt huomaamatta" = has not gone unnoticed
+valitettavasti | unfortunately | valitettava | Adverb (-sti)
+budjettimme | our budget | budjetti | Possessive ending -mme: "our"
+tänä | this | tämä | Essive: "tänä vuonna" = this year
+vuonna | year | vuosi | Essive, used for years
+poikkeuksellisen | exceptionally | poikkeuksellinen | The genitive of an adjective can act as an adverb
+tiukka | tight |  | Adjective
+tilanteen | the situation | tilanne | Accusative
+palkkani | my salary | palkka | Possessive ending -ni: "my"
+selvästi | clearly | selvä | Adverb (-sti)
+alan | of the industry | ala | Genitive
+keskitasoa | the average level | keskitaso | Partitive: a comparison without "kuin"
+alempi | lower |  | Comparative: "keskitasoa alempi" = lower than average
+otin | I took | ottaa | Past tense: "ottaa mukaan" = to bring along
+mukaan | along, with me |  | "ottaa mukaan" = to bring along
+vertailutietoja | comparison data | vertailutieto | Partitive plural
+arvostan | I appreciate | arvostaa | Verb, 1st person singular
+valmistautunut | prepared | valmistautua | Past participle: "olet valmistautunut" = you have prepared
+voisimmeko | could we | voida | Conditional, 1st person plural + question ending -ko
+edetä | to proceed |  | Basic infinitive
+vaiheittain | in stages | vaihe | Adverb
+osa | part
+korotuksesta | of the raise | korotus | Elative
+loput | the rest | loppu | Nominative plural
+tammikuussa | in January | tammikuu | Inessive, used for months
+kohtuullinen | reasonable |  | Adjective
+ehdotus | proposal
+edellyttäen | provided | edellyttää | "edellyttäen että" = provided that
+sovimme | we agree | sopia | Verb, 1st person plural. Consonant change p → v
+kirjallisesti | in writing | kirjallinen | Adverb (-sti)
+luonnollisesti | naturally | luonnollinen | Adverb (-sti)
+laadin | I'll draw up | laatia | Verb, 1st person singular. Consonant change t → d
+luonnoksen | a draft | luonnos | Accusative
+perjantaihin | Friday | perjantai | Illative, with "mennessä"
+mennessä | by |  | "perjantaihin mennessä" = by Friday
+
+--- spoken words ---
+jutella < keskustella | to talk, to chat |  | More relaxed than "keskustella"
+palkasta < palkastasi | salary | palkka | Elative, without the ending -si: "sun palkasta" = about your salary
+pyynnön < pyyntösi | request | pyyntö | Accusative, without the ending -si
+vastuualue < vastuualueeni | area of responsibility |  | "mun vastuualue", without the ending -ni
+laajentunu < laajentunut | expanded | laajentua | The final -t is dropped in speech
+viimesen < viimeisen | the last | viimeinen | The i in -ei- is dropped in speech
+työn < työsi | of (your) work | työ | Genitive, without the ending -si
+jääny < jäänyt | gone, remained | jäädä | The final -t is dropped in speech
+budjetti < budjettimme | budget |  | "meidän budjetti", without the ending -mme
+palkka < palkkani | salary |  | "mun palkka", without the ending -ni
+keskitasoo < keskitasoa | the average level | keskitaso | In speech -oa becomes a long -oo
+valmistautunu < valmistautunut | prepared | valmistautua | The final -t is dropped in speech
+voitaisko < voisimmeko | could we | voida | Conditional passive used for "we" + question ending -ko
+ihan | quite |  | Everyday word
+sovitaan < sovimme | we agree | sopia | Passive form used for "we"
+totta | true | tosi | "Totta kai" = Of course
+kai | probably, surely |  | "Totta kai" = Of course
+teen < laadin | I'll make | tehdä | More everyday than "laatia"

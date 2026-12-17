@@ -1,0 +1,70 @@
+title: Kaupunkipuutarha
+subtitle: The city garden
+level: B2
+type: story
+topics: nature, home
+cover: kaupunkipuutarha
+
+--- text ---
+Vielä muutama vuosi sitten kerrostalojen välissä oli pelkkä autio parkkipaikka. Kukaan ei viihtynyt siellä, ja roskat kerääntyivät aidan viereen. Kun kaupunki suunnitteli paikalle uutta pysäköintihallia, asukkaat päättivät ehdottaa jotain aivan muuta.
+
+He keräsivät satoja allekirjoituksia ja saivat lopulta luvan perustaa yhteisen puutarhan. Aluksi moni epäili, että innostus laantuisi ensimmäisen sateisen kesän jälkeen. Toisin kävi.
+
+Nykyään laatikoissa kasvaa perunoita, yrttejä ja auringonkukkia. Tärkeintä ei kuitenkaan ole sato, vaan se, että naapurit, jotka eivät aiemmin edes tervehtineet toisiaan, kastelevat nyt toistensa kasveja lomien aikana.
+
+--- words ---
+muutama | a few |  | Followed by the singular
+vuosi | year |  | "muutama vuosi sitten" = a few years ago
+sitten | ago |  | After an amount of time it means "ago"
+kerrostalojen | of the blocks of flats | kerrostalo | Genitive plural. kerros "floor" + talo "building"
+välissä | between |  | Postposition after a genitive
+pelkkä | nothing but, mere |  | Adjective
+autio | deserted |  | Adjective
+parkkipaikka | car park |  | parkki "parking" + paikka "place"
+viihtynyt | enjoyed being | viihtyä | Past participle. "viihtyä jossakin" = to like being somewhere
+roskat | rubbish | roska | Nominative plural
+kerääntyivät | piled up, gathered | kerääntyä | Past tense, 3rd person plural
+aidan | the fence | aita | Genitive. Consonant change t → d
+viereen | next to |  | Postposition expressing movement: "to beside"
+kaupunki | the city
+suunnitteli | was planning | suunnitella | Past tense, 3rd person singular
+paikalle | for the site | paikka | Allative. Consonant change kk → k
+uutta | a new | uusi | Partitive, agrees with "pysäköintihallia"
+pysäköintihallia | multi-storey car park | pysäköintihalli | Partitive, after "suunnitella"
+asukkaat | the residents | asukas | Nominative plural. From asua "to live"
+päättivät | decided | päättää | Past tense, 3rd person plural
+ehdottaa | to suggest |  | Basic infinitive
+aivan | quite, completely |  | Adverb
+muuta | else, different | muu | Partitive: "jotain aivan muuta" = something completely different
+keräsivät | collected | kerätä | Past tense, 3rd person plural
+satoja | hundreds of | sata | Partitive plural
+allekirjoituksia | signatures | allekirjoitus | Partitive plural. alle "under" + kirjoitus "writing"
+saivat | got | saada | Past tense, 3rd person plural
+luvan | permission | lupa | Accusative. Consonant change p → v
+perustaa | to set up, to found |  | Basic infinitive
+yhteisen | a shared | yhteinen | Accusative, agrees with "puutarhan"
+puutarhan | garden | puutarha | Accusative
+epäili | doubted, suspected | epäillä | Past tense: "epäili, että" = suspected that
+innostus | enthusiasm
+laantuisi | would fade | laantua | Conditional, 3rd person singular
+ensimmäisen | the first | ensimmäinen | Genitive, agrees with "kesän"
+sateisen | rainy | sateinen | Genitive. From sade "rain"
+kesän | summer | kesä | Genitive, with "jälkeen"
+toisin | differently |  | "Toisin kävi" = Things turned out differently
+kävi | happened, went | käydä | Past tense: "Toisin kävi" = Things turned out differently
+nykyään | nowadays |  | Adverb
+laatikoissa | in the boxes (raised beds) | laatikko | Inessive plural
+kasvaa | grow |  | Singular verb, because the subject is in the partitive
+perunoita | potatoes | peruna | Partitive plural
+yrttejä | herbs | yrtti | Partitive plural
+auringonkukkia | sunflowers | auringonkukka | Partitive plural. aurinko "sun" + kukka "flower"
+sato | the harvest
+naapurit | neighbours | naapuri | Nominative plural
+aiemmin | earlier, before |  | Adverb
+edes | even |  | Used with a negation: "not even"
+tervehtineet | greeted | tervehtiä | Past participle, plural: "eivät tervehtineet" = did not greet
+toisiaan | each other | toinen | Partitive
+kastelevat | water | kastella | Verb, 3rd person plural
+toistensa | each other's | toinen | Genitive
+kasveja | plants | kasvi | Partitive plural
+lomien | the holidays | loma | Genitive plural, with "aikana"

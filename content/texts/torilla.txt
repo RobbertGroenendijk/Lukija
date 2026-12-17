@@ -1,0 +1,76 @@
+title: Torilla
+subtitle: At the market square
+level: A1
+type: conversation
+topics: food
+cover: torilla
+
+--- text ---
+Myyjä: Hyvää huomenta! Mitä saisi olla?
+Anna: Huomenta! Onko teillä mansikoita?
+Myyjä: On. Ne ovat tuoreita. Litra maksaa viisi euroa.
+Anna: Hyvä. Otan yhden litran.
+Myyjä: Haluatteko jotain muuta?
+Anna: Kyllä, kaksi kurkkua, kiitos.
+Myyjä: Olkaa hyvä. Yhteensä seitsemän euroa.
+Anna: Voinko maksaa kortilla?
+Myyjä: Totta kai.
+Anna: Kiitos ja hei hei!
+Myyjä: Kiitos, hyvää päivänjatkoa!
+
+--- spoken ---
+Myyjä: Huomenta! Mitä sais olla?
+Anna: Moi! Onks teillä mansikoita?
+Myyjä: On. Ne on tuoreita. Litra maksaa viis euroo.
+Anna: Hyvä. Mä otan yhen litran.
+Myyjä: Haluuksä jotain muuta?
+Anna: Joo, kaks kurkkuu, kiitos.
+Myyjä: Ole hyvä. Yhteensä seittemän euroo.
+Anna: Voinks mä maksaa kortilla?
+Myyjä: Totta kai.
+Anna: Kiitti ja moi moi!
+Myyjä: Kiitos, hyvää päivänjatkoo!
+
+--- words ---
+myyjä | seller, vendor |  | From myydä "to sell"
+hyvää | good | hyvä | Partitive, used in greetings: "Hyvää huomenta" = Good morning, "Hyvää päivänjatkoa" = Have a nice day
+huomenta | morning | huomen | Greeting: "(Hyvää) huomenta!" = (Good) morning!
+saisi | could (one) get | saada | Conditional. "Mitä saisi olla?" = What would you like? (fixed phrase in shops)
+anna | Anna | Anna | A woman's name. (As a verb, anna means "give!", from antaa)
+onko | is there? do (you) have? | olla | on + question suffix -ko
+teillä | you (polite) have | te | Adessive of te: "teillä on" = you have. Te is also the polite "you"
+mansikoita | strawberries | mansikka | Partitive plural (-oita)
+on | yes (there are); is | olla | Finns often answer a yes/no question by repeating the verb: "Onko…?" – "On."
+ne | they, those |  | Pronoun, plural
+ovat | are | olla | Verb "to be", 3rd person plural
+tuoreita | fresh | tuore | Partitive plural: describes a group of things
+litra | a litre |  | Berries are sold by the litre in Finland
+maksaa | costs; to pay |  | "Litra maksaa…" = A litre costs…; "maksaa kortilla" = to pay by card
+hyvä | good |  | Adjective; "Olkaa hyvä" = Here you are (polite)
+litran | litre | litra | Accusative (-n): a whole, countable object
+haluatteko | would you like | haluta | Verb, 2nd person plural (polite you) + question suffix -ko
+muuta | else | muu | Partitive: "jotain muuta" = something else
+kurkkua | cucumber(s) | kurkku | Partitive singular after a number. Kurkku also means "throat"
+kiitos | thank you; please |  | Also used for "please" when ordering
+olkaa | be (polite) | olla | Polite/plural imperative: "Olkaa hyvä" = Here you are
+yhteensä | in total, altogether |  | Adverb
+voinko | can I | voida | Verb, 1st person singular + question suffix -ko
+kortilla | by card | kortti | Adessive (-lla): means or instrument. Consonant change tt → t
+totta | true | tosi | "Totta kai" = Of course
+kai | probably, surely |  | "Totta kai" = Of course
+hei | hi; bye |  | "Hei hei!" = Bye-bye!
+päivänjatkoa | rest of the day | päivänjatko | "Hyvää päivänjatkoa!" = Have a nice day!
+
+--- spoken words ---
+sais < saisi | could (one) get | saada | Conditional: the final -i is dropped. "Mitä sais olla?" = What would you like?
+moi | hi; bye |  | Informal greeting. "Moi moi!" = Bye-bye!
+on | yes (there are); is, are | olla | Speech uses the singular verb with plural subjects too: written "ne ovat" → spoken "ne on"
+euroo < euroa | euros | euro | Partitive after a number. In speech -oa becomes a long -oo
+hyvä | good |  | "Ole hyvä" = Here you are
+yhen < yhden | one | yksi | The d is often dropped in speech
+haluuksä < haluatteko | do you want | haluta | "haluatko sinä" run together. Speech is informal here; the written version uses the polite "you"
+joo < kyllä | yeah |  | The everyday word for "yes"
+kurkkuu < kurkkua | cucumber(s) | kurkku | Partitive after a number. In speech -ua becomes a long -uu
+ole < olkaa | be | olla | Informal imperative: "Ole hyvä" = Here you are (to one person)
+seittemän < seitsemän | seven | seitsemän | ts becomes tt in speech
+päivänjatkoo < päivänjatkoa | rest of the day | päivänjatko | In speech -oa becomes a long -oo

@@ -1,0 +1,70 @@
+title: Syntymäpäiväjuhlat
+subtitle: The birthday party
+level: A2
+type: conversation
+topics: freetime
+cover: syntymapaivajuhlat
+
+--- text ---
+Noora: Minulla on lauantaina syntymäpäivä. Haluatko tulla juhliin?
+Timo: Tietenkin! Monelta juhlat alkavat?
+Noora: Kuudelta. Ne ovat minun luonani.
+Timo: Voinko tuoda jotain? Osaan tehdä hyvän suklaakakun.
+Noora: Se olisi ihanaa! Mutta yksi vieras ei voi syödä pähkinöitä.
+Timo: Ei hätää, en käytä pähkinöitä. Mitä sinä toivot lahjaksi?
+Noora: En tarvitse mitään. Tärkeintä on, että tulet.
+Timo: Hyvä on, mutta tuon silti pienen yllätyksen.
+
+--- spoken ---
+Noora: Mulla on lauantaina synttärit. Haluuks sä tulla bileisiin?
+Timo: Tietty! Monelta bileet alkaa?
+Noora: Kuudelta. Ne on mun luona.
+Timo: Voinks mä tuoda jotain? Mä osaan tehdä hyvän suklaakakun.
+Noora: Se ois ihanaa! Mut yks vieras ei voi syödä pähkinöitä.
+Timo: Ei hätää, mä en käytä pähkinöitä. Mitä sä toivot lahjaks?
+Noora: Mä en tarvii mitään. Tärkeintä on, et sä tuut.
+Timo: Okei, mut mä tuon silti pienen yllätyksen.
+
+--- words ---
+noora | Noora | Noora | A woman's name
+lauantaina | on Saturday | lauantai | Essive (-na), used for days
+syntymäpäivä | birthday |  | syntymä "birth" + päivä "day"
+haluatko | do you want | haluta | 2nd person singular + question ending -ko
+tulla | to come |  | Basic infinitive
+juhliin | to the party | juhlat | Illative plural
+timo | Timo | Timo | A man's name
+monelta | at what time | moni | Literally "at how many (o'clock)"
+juhlat | party |  | Always plural
+alkavat | begin | alkaa | Verb, 3rd person plural
+kuudelta | at six | kuusi | Ablative for clock times
+luonani | at my place | luona | luona "at someone's place" + -ni "my"
+voinko | can I | voida | 1st person singular + question ending -ko
+tuoda | to bring |  | Basic infinitive
+osaan | I can, I know how to | osata | A skill
+tehdä | to make, to do |  | Basic infinitive
+hyvän | a good | hyvä | Accusative, agrees with "suklaakakun"
+suklaakakun | chocolate cake | suklaakakku | Accusative. Consonant change kk → k
+ihanaa | lovely | ihana | Partitive
+vieras | guest |  | Also "stranger" and "foreign"
+syödä | to eat |  | Basic infinitive
+pähkinöitä | nuts | pähkinä | Partitive plural
+hätää | emergency, trouble | hätä | Partitive: "Ei hätää" = No problem, don't worry
+käytä | use | käyttää | Negative form: "en käytä" = I don't use
+toivot | you wish for | toivoa | Verb, 2nd person singular
+lahjaksi | as a present | lahja | Translative (-ksi): "as"
+tarvitse | need | tarvita | Negative form: "en tarvitse" = I don't need
+tulet | you come | tulla | Verb, 2nd person singular
+hyvä | good |  | "Hyvä on" = All right then
+tuon | I'll bring | tuoda | Verb, 1st person singular. Also "of that", from tuo
+pienen | a small | pieni | Accusative, agrees with "yllätyksen"
+yllätyksen | surprise | yllätys | Accusative
+
+--- spoken words ---
+synttärit < syntymäpäivä | birthday (party) |  | Informal, plural
+bileisiin < juhliin | to the party | bileet | Illative plural. Informal word for a party
+bileet < juhlat | party |  | Informal, always plural
+alkaa < alkavat | begin |  | Speech uses the singular verb with plural subjects
+luona < luonani | at (my) place |  | "mun luona" = at my place, without the ending -ni
+lahjaks < lahjaksi | as a present | lahja | The ending -ksi becomes -ks in speech
+tarvii < tarvitse | need | tarvita | Spoken short form: "en tarvii" = I don't need
+tuut < tulet | you come | tulla | Spoken short form
