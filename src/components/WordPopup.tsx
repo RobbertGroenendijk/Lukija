@@ -1,4 +1,5 @@
 import { useLayoutEffect, useRef } from 'react';
+import type { RefObject } from 'react';
 import type { LookupState } from '../lib/useLookup';
 import type { PopupParts } from '../lib/popupSettings';
 import { PopupContent } from './PopupContent';
@@ -17,10 +18,8 @@ const GAP = 10;
 /** The bar at the top of the screen, which would cover the popup. */
 const TOP_BAR = 64;
 
-export function WordPopup({ anchor, container, state, parts }: Props) {
-  const ref = useRef<HTMLDivElement>(null);
-
-  // Position above the word (or below it if there is no room), kept inside the container.
+/** Places a popup above the word (or below it if there is no room), kept inside the container, with its arrow on the word. */
+export function usePopupPosition(ref: RefObject<HTMLElement>, anchor: HTMLElement, container: HTMLElement) {
   useLayoutEffect(() => {
     const pop = ref.current;
     if (!pop) return;
@@ -35,6 +34,11 @@ export function WordPopup({ anchor, container, state, parts }: Props) {
     pop.style.setProperty('--arrow-x', `${center - left}px`);
     pop.dataset.placement = fitsAbove ? 'above' : 'below';
   });
+}
+
+export function WordPopup({ anchor, container, state, parts }: Props) {
+  const ref = useRef<HTMLDivElement>(null);
+  usePopupPosition(ref, anchor, container);
 
   const word = state.status === 'done' ? state.result.word : state.status === 'idle' ? anchor.textContent ?? '' : state.word;
 

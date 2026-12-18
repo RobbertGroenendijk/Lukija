@@ -443,15 +443,16 @@ strong { font-weight: 700; }
 .reader-cover { grid-area: cover; }
 .reader-head h1 { grid-area: title; }
 .reader-head .reader-toggles { grid-area: toggles; }
-.reader-head .offline.compact { grid-area: download; margin: 0 -0.5rem 0 -0.25rem; }
+.reader-head .reader-actions { grid-area: download; display: flex; align-items: center; margin-right: -0.5rem; }
+.reader-actions .offline.compact { margin: 0; }
+.game-button { background: none; color: var(--muted); }
+.game-button.on, .game-button.on:hover { background: var(--accent-soft); color: var(--accent); }
 .reader-subtitle { grid-area: subtitle; }
 .reader-level { grid-area: level; }
 .reader-head .source-message { grid-area: message; }
 .reader-own-words { grid-area: own; justify-self: start; }
 .reader-toggles { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.5rem; }
 @media (min-width: 641px) {
-  /* Own texts have no download button: the switches take its place. */
-  .reader-head:not(:has(> .offline)) .reader-toggles { grid-column: 2 / 4; }
   /* Without switches, the title has their room. */
   .reader-head:not(:has(> .reader-toggles)) h1 { grid-column: 1 / 3; }
 }
@@ -541,6 +542,63 @@ strong { font-weight: 700; }
 .word { border-radius: 4px; padding: 0.05em 0; cursor: pointer; transition: background-color 0.08s; }
 .word.active { background: var(--highlight); box-shadow: 0 0 0 0.12em var(--highlight); }
 
+/* ---- Game mode ------------------------------------------------------------------------------------ */
+.game-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 1rem;
+  padding: 0.4rem 0.4rem 0.4rem 1rem;
+  border-radius: var(--radius-pill);
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
+}
+.game-new { flex-shrink: 0; min-height: 36px; padding: 0.2rem 0.9rem; }
+.gap {
+  display: inline;
+  padding: 0.05em 0.3em;
+  border: none;
+  border-radius: 6px;
+  background: var(--highlight);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  color: var(--text);
+  font: inherit;
+  font-style: italic;
+  line-height: inherit;
+  cursor: pointer;
+}
+.gap:hover { box-shadow: inset 0 -2px 0 var(--accent); }
+.gap.asking { background: var(--accent); color: var(--accent-contrast); }
+.gap.wrong:not(.asking) { background: var(--red-soft); color: var(--red); }
+/* Unlike the translation popup, the box takes clicks: it is a popup too, so it needs the extra class to win. */
+.popup.gap-box { width: min(280px, 100%); pointer-events: auto; }
+.gap-box-label { display: block; margin-bottom: 0.4rem; font-size: 0.9rem; color: var(--popup-muted); }
+.gap-box-label span { color: var(--popup-text); font-weight: 700; }
+.gap-input {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.3rem 0.75rem;
+  border: 2px solid transparent;
+  border-radius: var(--radius-small);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 1.15rem;
+  -webkit-user-select: text;
+  user-select: text;
+}
+.gap-input:focus { outline: none; border-color: var(--accent); }
+.gap-input.wrong { border-color: #ff9c92; }
+.gap-feedback { margin: 0.35rem 0 0; font-size: 0.9rem; color: #ff9c92; } /* the box is always dark */
+.gap-feedback:empty { display: none; }
+.gap-hint-text { margin: 0.5rem 0 0; font-size: 0.9rem; color: var(--popup-muted); }
+.gap-hint-text strong { color: var(--popup-text); }
+.gap-box-actions { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.7rem; }
+.word.filled-solved { color: var(--green); font-weight: 700; }
+
 @media (max-width: 760px) {
   .reader-body { font-size: 1.2rem; }
 }
@@ -596,6 +654,19 @@ strong { font-weight: 700; }
 .popup .popup-note { margin: 0; font-size: 0.92rem; color: var(--popup-muted); }
 .popup-source { margin-top: 0.6rem; font-size: 0.8rem; color: var(--popup-muted); }
 .popup-muted { color: var(--popup-muted); font-size: 0.95rem; }
+.popup-button {
+  min-height: 36px;
+  padding: 0.2rem 0.9rem;
+  border: none;
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--popup-text) 15%, transparent);
+  color: var(--popup-text);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.popup-button:hover { background: color-mix(in srgb, var(--popup-text) 25%, transparent); }
 
 @keyframes popup-in {
   from { opacity: 0; }

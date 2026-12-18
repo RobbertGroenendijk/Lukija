@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { useTextContent } from '../lib/library';
 import { countTranslated } from '../lib/ownTranslations';
 import type { PopupParts } from '../lib/popupSettings';
@@ -7,7 +8,7 @@ import type { ReadingText, Register, TextMeta } from '../types';
 import { BackBar } from './BackBar';
 import { Cover } from './Cover';
 import { EditLink } from './EditLink';
-import { settingsIcon } from './icons';
+import { gameIcon, settingsIcon } from './icons';
 import { LevelBadges } from './LevelBadges';
 import { MadeByBadge } from './MadeByBadge';
 import { OfflineButton } from './OfflineButton';
@@ -45,6 +46,9 @@ export function TextNotFound({ backHref }: { backHref: string }) {
 export function ReaderPage(props: Props) {
   const { meta, own, backHref, connected, register } = props;
   const state = useTextContent(meta?.id, own);
+  // Game mode is per visit: opening another text starts it switched off.
+  const [gameFor, setGameFor] = useState<string | null>(null);
+  const game = !!meta && gameFor === meta.id;
 
   if (!meta) {
     return <TextNotFound backHref={backHref} />;
@@ -72,7 +76,21 @@ export function ReaderPage(props: Props) {
         <div className="reader-cover"><Cover text={meta} /></div>
         {/* A grid: the switches sit next to the title, or on a phone below the badges (see .reader-head). */}
         <h1 lang={meta.language}>{meta.title}</h1>
-        {!own && <OfflineButton id={meta.id} title={meta.title} compact />}
+        <div className="reader-actions">
+          {content && (
+            <button
+              type="button"
+              className={game ? 'icon-button game-button on' : 'icon-button game-button'}
+              aria-pressed={game}
+              aria-label="Game mode: fill in the missing words"
+              title={game ? 'Game mode on' : 'Game mode: fill in the missing words'}
+              onClick={() => setGameFor(game ? null : meta.id)}
+            >
+              <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">{gameIcon}</svg>
+            </button>
+          )}
+          {!own && <OfflineButton id={meta.id} title={meta.title} compact />}
+        </div>
         {content && showToggles && (
           <div className="reader-toggles">
             {content.spoken && <RegisterToggle value={register} onChange={props.onRegister} />}
@@ -116,12 +134,13 @@ export function ReaderPage(props: Props) {
         <>
           {/* The key resets the highlighted word when the text or its version changes. */}
           <Reader
-            key={`${meta.id}:${content.spoken ? register : 'written'}`}
+            key={`${meta.id}:${content.spoken ? register : 'written'}:${game ? 'game' : 'read'}`}
             text={{ ...content, language: meta.language, category: meta.category, custom: meta.custom }}
             popupParts={props.popupParts}
             onlineOnly={useOnline}
             connected={connected}
             spoken={register === 'spoken'}
+            game={game}
           />
           <div className="reader-end">
             <button

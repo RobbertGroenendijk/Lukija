@@ -62,6 +62,15 @@ The sample conversations can be switched between written (*kirjakieli*) and spok
 spoken versions are hand-written, in the same file as the text; their glossary entries also give the written
 equivalent (`mä` → `minä`). Conversations you add yourself have no spoken version, so they don't show the toggle.
 
+## Game mode
+
+The joystick button next to a text's title shows one word of each sentence in English, highlighted. Clicking it
+opens a box to type the Finnish word; a right answer replaces the English in green. Answers are checked while
+typing (capitals don't matter, ä and a do). **Hint** gives the base form (or the first letter), and **Show the
+word** fills it in, so nobody gets stuck. **New words** picks other words. Only words with a translation are
+chosen, never speaker names, words whose English is the same (names) or the first word of the text. The code is in
+`src/lib/game.ts`, `src/components/GapBox.tsx` and `src/components/Reader.tsx`.
+
 ## Adding sample texts
 
 Each sample text is one file in `content/texts/`. Its file name is its address in the app. To add one, copy an
