@@ -107,8 +107,8 @@ export function Reader({ text, popupParts, onlineOnly = false, connected = true,
     const word = words[i];
     if (isCorrect(answer, word)) {
       setAnswer(i, { answer: word, status: 'solved' });
+      // The box closes; focus isn't moved to the text, which would draw a focus ring around all of it.
       setAsking(null);
-      bodyRef.current?.focus({ preventScroll: true });
       return;
     }
     // Checked as soon as the answer is as long as the word; shorter, it may still be on its way.
@@ -123,7 +123,6 @@ export function Reader({ text, popupParts, onlineOnly = false, connected = true,
   const showWord = (i: number) => {
     setAnswer(i, { answer: words[i], status: 'shown' });
     setAsking(null);
-    bodyRef.current?.focus({ preventScroll: true });
   };
 
   const newRound = () => {
