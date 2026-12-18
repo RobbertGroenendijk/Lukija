@@ -31,7 +31,6 @@ Joonas: Kiitti! Nähään perjantaina.
 
 --- words ---
 joonas | Joonas | Joonas | A man's name
-teet | are you doing | tehdä | Verb, 2nd person singular
 perjantaina | on Friday | perjantai | Essive: days of the week use -na
 en | nothing; I do not | ei | "En mitään" = Nothing (I am not doing anything)
 erityistä | special | erityinen | Partitive: "ei mitään erityistä" = nothing special
@@ -50,7 +49,6 @@ ruotsiksi | in Swedish | ruotsi | Translative, used for languages
 ostaa | to buy |  | Basic infinitive
 liput | the tickets | lippu | Nominative plural. Consonant change pp → p
 netistä | online, from the internet | netti | Elative. Consonant change tt → t
-idea | idea
 tapaamme | do we meet | tavata | Verb, 1st person plural. Consonant change v → p
 tavataan | let's meet | tavata | Passive form, used for "let's"
 elokuvateatterin | the cinema | elokuvateatteri | Genitive, before "edessä"

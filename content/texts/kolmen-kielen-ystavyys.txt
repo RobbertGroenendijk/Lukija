@@ -1,0 +1,68 @@
+title: Kolmen kielen ystävyys
+subtitle: A friendship in three languages
+level: C2
+type: story
+topics: culture, ideas
+cover: kolmen-kielen-ystavyys
+written by: ai
+translated by: ai
+
+--- text ---
+Robbertin ja Gauthier'n ystävyys rakentui kielelle, joka ei ollut kummankaan oma. Englanti oli heille aluksi välttämätön apuneuvo, mutta vähitellen suomi syrjäytti sen, ikään kuin yhteinen vieras kieli olisi tasoittanut heidän välisensä epäsymmetrian. Kumpikaan ei voinut vedota äidinkielen ylivertaisuuteen, joten väittelyt ratkaistiin argumenttien eikä sanavaraston perusteella.
+
+Nepalilaisessa ravintolassa tämä kolmikielinen arki sai vielä neljännen kerroksen. Henkilökunta puhui keskenään nepalia, asiakkaiden kanssa sujuvaa joskin omaperäistä suomea, ja jokainen lause oli pieni neuvottelu siitä, mitä toinen tarkoitti.
+
+Ehkä juuri siksi voikana maistui niin hyvältä: se ei vaatinut käännöstä.
+
+--- words ---
+maistui | tasted | maistua | Past tense: "maistua hyvältä" = to taste good
+vaatinut | required | vaatia | "ei vaatinut" = did not require. Negative past tense
+robbertin | Robbert's | Robbert | Genitive
+gauthier'n | Gauthier's | Gauthier | Genitive. A foreign name whose last sound is not written gets an apostrophe before the ending
+ystävyys | friendship |  | From ystävä "friend"
+rakentui | was built | rakentua | Past tense: "rakentua jollekin" = to be built on something
+kielelle | on a language | kieli | Allative, after rakentua
+kummankaan | either's | kumpikaan | Genitive, with a negative verb: "ei kummankaan oma" = neither one's own
+oma | own
+heille | for them | he | Allative
+välttämätön | indispensable
+apuneuvo | aid, tool |  | apu "help" + neuvo "means"
+vähitellen | gradually |  | Adverb
+suomi | Finnish |  | The language. Written with a capital, Suomi is Finland
+syrjäytti | pushed aside | syrjäyttää | Past tense, 3rd person singular
+ikään | as |  | "ikään kuin" = as if
+yhteinen | shared, common
+vieras | foreign |  | Also "guest"
+kieli | language |  | Also "tongue"
+tasoittanut | evened out | tasoittaa | "olisi tasoittanut" = would have evened out
+heidän | their | he | Genitive
+välisensä | between them | välinen | "heidän välisensä" = the … between them
+epäsymmetrian | asymmetry | epäsymmetria | Accusative
+voinut | could | voida | "ei voinut" = could not
+vedota | to appeal |  | "vedota johonkin" = to appeal to something
+äidinkielen | of the mother tongue | äidinkieli | Genitive. äiti "mother" + kieli "language"
+ylivertaisuuteen | to the superiority | ylivertaisuus | Illative, after vedota
+väittelyt | arguments, debates | väittely | Plural
+ratkaistiin | were settled | ratkaista | Passive past tense
+argumenttien | of the arguments | argumentti | Genitive plural
+sanavaraston | of the vocabulary | sanavarasto | Genitive. sana "word" + varasto "store"
+perusteella | on the basis (of) |  | Postposition after a genitive
+kolmikielinen | three-language |  | kolme "three" + kieli "language"
+arki | everyday life
+neljännen | fourth | neljäs | Accusative
+kerroksen | layer | kerros | Accusative. Also "floor, storey"
+henkilökunta | staff
+puhui | spoke | puhua | Past tense, 3rd person singular
+keskenään | among themselves
+nepalia | Nepali | nepali | Partitive: the language
+asiakkaiden | the customers | asiakas | Genitive plural: "asiakkaiden kanssa" = with the customers
+sujuvaa | fluent | sujuva | Partitive, agrees with "suomea"
+joskin | albeit |  | Formal conjunction
+omaperäistä | quirky, original | omaperäinen | Partitive. oma "own" + perä "origin"
+neuvottelu | negotiation |  | From neuvotella "to negotiate"
+toinen | the other |  | "mitä toinen tarkoitti" = what the other meant
+tarkoitti | meant | tarkoittaa | Past tense, 3rd person singular
+juuri | precisely |  | "juuri siksi" = precisely because of that
+niin | so |  | "niin hyvältä" = so good
+hyvältä | good | hyvä | Ablative, after "maistua"
+käännöstä | translation | käännös | Partitive, after a negative verb

@@ -25,7 +25,6 @@ puhelimen | the phone | puhelin | Accusative
 laatikkoon | in a drawer | laatikko | Illative: "into". Also "box"
 koko | whole |  | Never changes its form
 viikonlopuksi | for the weekend | viikonloppu | Translative (-ksi): "for (a period)"
-kertoi | told | kertoa | Past tense, 3rd person singular
 läheisilleen | to her loved ones | läheinen | Allative plural + -en "her own"
 tavoitettavissa | reachable, available | tavoittaa | Passive participle: "can be reached"
 lauantaiaamu | Saturday morning |  | lauantai "Saturday" + aamu "morning"

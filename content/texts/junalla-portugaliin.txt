@@ -76,7 +76,6 @@ vaihtoehtoina | as alternatives | vaihtoehto | Essive plural: "as"
 poliitikot | politicians | poliitikko | Nominative plural. Consonant change kk → k
 uskaltavat | dare | uskaltaa | Verb, 3rd person plural
 rohkeampia | bolder | rohkea | Comparative, partitive plural
-päätöksiä | decisions | päätös | Partitive plural
 äänestäjät | voters | äänestäjä | Nominative plural. From ääni "voice; vote"
 näyttävät | show | näyttää | Verb, 3rd person plural
 esimerkkiä | an example | esimerkki | Partitive: "näyttää esimerkkiä" = to set an example

@@ -1,0 +1,64 @@
+title: Saunailta
+subtitle: A sauna evening
+level: A2
+type: conversation
+topics: freetime, family
+cover: saunailta
+written by: ai
+translated by: ai
+
+--- text ---
+Gauthier: Robbert, mitä sinä teet lauantaina?
+Robbert: En mitään erityistä. Miksi?
+Gauthier: Puolisoni vanhemmat kutsuivat meidät mökille. Tuletko mukaan?
+Robbert: Mielelläni! Onko siellä sauna?
+Gauthier: Tietysti. Suomessa jokaisella mökillä on sauna.
+Robbert: Hyvä. Mutta minä en uskalla uida järvessä. Vesi on liian kylmää.
+Gauthier: Ei hätää. Minäkin vain huudan ja juoksen takaisin saunaan.
+Robbert: Ja sunnuntaina syömme voikanaa?
+Gauthier: Tietysti. Se on meidän perinteemme.
+
+--- spoken ---
+Gauthier: Robbert, mitä sä teet lauantaina?
+Robbert: En mitään erityistä. Miks?
+Gauthier: Mun puolison vanhemmat kutsu meidät mökille. Tuuks sä mukaan?
+Robbert: Mielellään! Onks siellä sauna?
+Gauthier: Totta kai. Suomessa joka mökillä on sauna.
+Robbert: Hyvä. Mut mä en uskalla uida järvessä. Vesi on liian kylmää.
+Gauthier: Ei hätää. Mäkin vaan huudan ja juoksen takas saunaan.
+Robbert: Ja sunnuntaina me syödään voikanaa?
+Gauthier: Totta kai. Se on meiän perinne.
+
+--- words ---
+lauantaina | on Saturday | lauantai | Essive: used for days of the week
+erityistä | special | erityinen | Partitive: "en mitään erityistä" = nothing special
+puolisoni | my partner's | puoliso | -ni means "my". Genitive: "puolisoni vanhemmat" = my partner's parents
+vanhemmat | parents | vanhempi | Plural. The singular vanhempi also means "older"
+kutsuivat | invited | kutsua | Past tense, 3rd person plural
+meidät | us | me | Accusative of me "we"
+mökille | to the summer cottage | mökki | Allative. Consonant change kk → k
+mielelläni | gladly, I'd love to | mielellään | -ni = I: "with pleasure"
+sauna | sauna |  | One of the few Finnish words used all over the world
+suomessa | in Finland | Suomi | Inessive: "in"
+jokaisella | every | jokainen | Adessive: "jokaisella mökillä on" = every cottage has
+mökillä | at the cottage | mökki | Adessive: "mökillä on sauna" = the cottage has a sauna
+uskalla | dare | uskaltaa | "en uskalla" = I don't dare. Negative form
+järvessä | in the lake | järvi | Inessive: "in"
+kylmää | cold | kylmä | Partitive: "vesi on kylmää" (water as a substance)
+hätää | worry | hätä | Partitive: "Ei hätää" = No worries
+minäkin | me too, I also | minä | minä + -kin "also"
+huudan | I scream | huutaa | Verb, 1st person singular. Consonant change t → d
+juoksen | I run | juosta | Verb, 1st person singular
+saunaan | into the sauna | sauna | Illative: "into"
+sunnuntaina | on Sunday | sunnuntai | Essive: used for days of the week
+syömme | we eat | syödä | Verb, 1st person plural
+perinteemme | our tradition | perinne | -mme means "our"
+
+--- spoken words ---
+puolison | partner's | puoliso | Genitive. Speech says "mun puolison" instead of "puolisoni"
+kutsu < kutsuivat | invited | kutsua | Past tense. Speech uses the singular verb with plural subjects
+mielellään < mielelläni | gladly, I'd love to | mielellään | Speech uses this form for every person
+kai | of course |  | "totta kai" = of course. On its own, kai means "probably"
+takas < takaisin | back |  | Everyday form
+syödään < syömme | we eat | syödä | Passive form used for "we"
+perinne | tradition |  | Speech says "meiän perinne" instead of the ending -mme

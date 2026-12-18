@@ -1,0 +1,110 @@
+title: Ruokafilosofiaa
+subtitle: Food philosophy
+level: C2
+type: conversation
+topics: food, ideas
+cover: ruokafilosofiaa
+written by: ai
+translated by: ai
+
+--- text ---
+Gauthier: Olen pohtinut, onko tämä ravintola pohjimmiltaan nepalilainen lainkaan. Voikana on tietääkseni lähtöisin Delhistä.
+Robbert: Totta. Suomen nepalilaiset ravintolat tarjoavat enimmäkseen pohjoisintialaisia klassikoita, koska suomalaiset asiakkaat ovat oppineet odottamaan niitä.
+Gauthier: Eli aitous on lopulta markkinoinnin sivutuote. Ranskalaisena minulla on oikeus pitää tällaista kehitystä huolestuttavana.
+Robbert: Samalla logiikalla hollantilaisten rakastama indonesialainen riisipöytä olisi kulttuurihistoriallinen väärennös, ja sen väitteen kuultuaan isoäitini lakkaisi puhumasta minulle.
+Bikash: Saanko keskeyttää? Isoäitini Pokharassa olisi pitänyt koko keskustelua jokseenkin huvittavana.
+Gauthier: Miten niin?
+Bikash: Hänen mielestään ruoan alkuperää tärkeämpää on se, kenen kanssa sen syö. Sitä paitsi voikana jäähtyy sillä välin, kun te filosofoitte.
+Robbert: Tuota vastaan on vaikea argumentoida.
+
+--- spoken ---
+Gauthier: Mä oon pohtinu, onks tää ravintola pohjimmiltaan nepalilainen ollenkaan. Voikana on tietääkseni lähtösin Delhistä.
+Robbert: Totta. Suomen nepalilaiset ravintolat tarjoo enimmäkseen pohjoisintialaisia klassikoita, koska suomalaiset asiakkaat on oppinu odottamaan niitä.
+Gauthier: Eli aitous on loppujen lopuks markkinoinnin sivutuote. Ranskalaisena mulla on oikeus pitää tällasta kehitystä huolestuttavana.
+Robbert: Samalla logiikalla hollantilaisten rakastama indonesialainen riisipöytä ois kulttuurihistoriallinen väärennös, ja jos mun mummo kuulis tän väitteen, se lakkais puhumasta mulle.
+Bikash: Saanks mä keskeyttää? Mun mummo Pokharassa ois pitäny koko keskustelua aika huvittavana.
+Gauthier: Miten niin?
+Bikash: Sen mielestä ruoan alkuperää tärkeempää on se, kenen kaa sen syö. Ja sitä paitsi voikana jäähtyy sillä välin, ku te filosofoitte.
+Robbert: Tota vastaan on vaikee argumentoida.
+
+--- words ---
+pohtinut | pondered | pohtia | "olen pohtinut" = I have been pondering
+ravintola | restaurant
+pohjimmiltaan | basically, at heart |  | Adverb
+nepalilainen | Nepalese
+lainkaan | at all |  | Formal; speech says "ollenkaan"
+tietääkseni | as far as I know | tietää | -kseni "for my part": a fixed expression
+lähtöisin | originally from |  | "olla lähtöisin jostakin" = to come from somewhere
+delhistä | from Delhi | Delhi | Elative. The capital of India
+totta | true | tosi | "Totta." = That's true
+suomen | Finland's | Suomi | Genitive
+nepalilaiset | Nepalese | nepalilainen | Plural, agrees with "ravintolat"
+ravintolat | restaurants | ravintola | Plural
+tarjoavat | offer, serve | tarjota | Verb, 3rd person plural
+enimmäkseen | mostly
+pohjoisintialaisia | North Indian | pohjoisintialainen | Partitive plural. pohjois- "north" + intialainen "Indian"
+klassikoita | classics | klassikko | Partitive plural. Consonant change kk → k
+suomalaiset | Finnish | suomalainen | Plural, agrees with "asiakkaat"
+asiakkaat | customers | asiakas | Plural
+oppineet | learned | oppia | "ovat oppineet" = have learned. Plural past participle
+odottamaan | to expect | odottaa | MA-infinitive (illative), after oppia: "oppia odottamaan" = to learn to expect
+eli | so, in other words |  | Introduces a conclusion or rephrasing
+aitous | authenticity |  | From aito "genuine"
+lopulta | in the end
+markkinoinnin | of marketing | markkinointi | Genitive. Consonant change nt → nn
+sivutuote | by-product |  | sivu "side" + tuote "product"
+ranskalaisena | as a French person | ranskalainen | Essive: "as"
+oikeus | right |  | "minulla on oikeus" = I have the right
+pitää | to consider |  | "pitää jotakin jonakin" = to consider something (as) something
+tällaista | this kind of | tällainen | Partitive, agrees with "kehitystä"
+kehitystä | development | kehitys | Partitive object of pitää
+huolestuttavana | worrying | huolestuttava | Essive, after pitää: "consider it worrying"
+logiikalla | logic | logiikka | Adessive: "samalla logiikalla" = by the same logic
+hollantilaisten | of the Dutch | hollantilainen | Genitive plural: "hollantilaisten rakastama" = loved by the Dutch
+rakastama | loved | rakastaa | Agent participle: "X:n rakastama" = loved by X
+indonesialainen | Indonesian
+riisipöytä | rice table |  | riisi "rice" + pöytä "table": an Indonesian feast of many small dishes, popular in the Netherlands
+kulttuurihistoriallinen | cultural-historical |  | kulttuuri "culture" + historiallinen "historical"
+väärennös | forgery, fake
+väitteen | claim | väite | Accusative
+kuultuaan | after hearing | kuulla | "kuultuaan" = after she had heard
+isoäitini | my grandmother | isoäiti | -ni "my"
+lakkaisi | would stop | lakata | Conditional: "lakkaisi puhumasta" = would stop speaking
+puhumasta | speaking | puhua | MA-infinitive (elative), after lakata "to stop"
+keskeyttää | to interrupt
+pokharassa | in Pokhara | Pokhara | Inessive. A city in Nepal
+pitänyt | considered | pitää | "olisi pitänyt jotakin jonakin" = would have considered something (as) something
+jokseenkin | rather, somewhat
+huvittavana | amusing | huvittava | Essive, after pitää: "considered it amusing"
+niin | so |  | "Miten niin?" = How so?
+ruoan | of food | ruoka | Genitive
+alkuperää | origin | alkuperä | Partitive: "alkuperää tärkeämpää" = more important than the origin
+kenen | whose, who | kuka | Genitive: "kenen kanssa" = with whom
+syö | eats | syödä | Verb, 3rd person singular: "sen syö" = one eats it
+paitsi | besides |  | "sitä paitsi" = besides
+jäähtyy | gets cold | jäähtyä | Verb, 3rd person singular
+välin | meantime | väli | "sillä välin" = meanwhile
+filosofoitte | you philosophise | filosofoida | Verb, 2nd person plural
+tuota | that | tuo | Partitive: "tuota vastaan" = against that
+vastaan | against |  | Postposition after a partitive
+vaikea | difficult
+argumentoida | to argue
+
+--- spoken words ---
+pohtinu < pohtinut | pondered | pohtia | Past participle: the final -t is dropped in speech
+ollenkaan | at all |  | Everyday word for "lainkaan"
+lähtösin < lähtöisin | originally from |  | öi often becomes ö in speech
+tarjoo < tarjoavat | offer, serve | tarjota | Spoken: -oa- becomes -oo, and the singular verb is used with plural subjects
+oppinu < oppineet | learned | oppia | Speech uses the singular participle, without the final -t
+loppujen | in the end | loppu | "loppujen lopuks" = when all is said and done
+lopuks < lopuksi | in the end | loppu | Translative: the final -i is dropped in speech
+tällasta < tällaista | this kind of | tällainen | ai often becomes a in speech
+mummo | grandma |  | Everyday word for isoäiti
+kuulis < kuulisi | would hear | kuulla | Conditional: the final -i is dropped in speech
+lakkais < lakkaisi | would stop | lakata | Conditional: the final -i is dropped in speech
+mulle < minulle | to me | minä | Spoken form of minä
+pitäny < pitänyt | considered | pitää | Past participle: the final -t is dropped in speech
+mielestä | opinion | mieli | "sen mielestä" = in her opinion. Speech often uses "se" for people
+kaa < kanssa | with |  | Spoken form, after a genitive
+tota < tuota | that | tuo | Spoken form of tuo
+vaikee < vaikea | difficult | vaikea | In speech -ea becomes a long -ee

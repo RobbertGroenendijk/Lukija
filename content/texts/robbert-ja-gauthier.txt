@@ -1,0 +1,29 @@
+title: Robbert ja Gauthier
+subtitle: Robbert and Gauthier
+level: A1
+type: story
+topics: freetime, food
+cover: robbert-ja-gauthier
+written by: ai
+translated by: ai
+
+--- text ---
+Robbert on hollantilainen. Hän asuu Helsingissä ja opiskelee yliopistossa. Gauthier on ranskalainen. Hän tekee töitä pelifirmassa. Hänen puolisonsa on suomalainen.
+
+Robbert ja Gauthier ovat ystäviä. Joka perjantai he syövät nepalilaisessa ravintolassa. Robbert tilaa aina voikanaa ja valkosipulinaania. Gauthier tilaa myös voikanaa.
+
+Tarjoilija Bikash nauraa: ”Taas voikanaa?”
+
+--- words ---
+valkosipulinaania | garlic naan | valkosipulinaan | Partitive object. valkosipuli "garlic" + naan, a soft flatbread
+asuu | lives | asua | Verb, 3rd person singular
+opiskelee | studies | opiskella | Verb, 3rd person singular
+yliopistossa | at the university | yliopisto | Inessive: "in, at"
+ranskalainen | French, a French person |  | From Ranska "France"
+tekee | does, makes | tehdä | "tekee töitä" = works
+pelifirmassa | at a game company | pelifirma | Inessive. peli "game" + firma "company"
+puolisonsa | his partner | puoliso | -nsa means "his, her, their". puoliso = partner or spouse
+ystäviä | friends | ystävä | Partitive plural: "he ovat ystäviä" = they are friends
+perjantai | Friday |  | "joka perjantai" = every Friday
+tilaa | orders | tilata | Verb, 3rd person singular
+nauraa | laughs |  | Verb, 3rd person singular

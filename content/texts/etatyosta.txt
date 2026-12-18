@@ -118,14 +118,12 @@ luiks < luitko | did you read | lukea | Past tense with the spoken question endi
 vakuuttunu < vakuuttunut | convinced | vakuuttua | Past participle: the final -t is dropped in speech
 suppee < suppea | narrow, limited | suppea | In speech -ea becomes a long -ee
 perustu < perustuivat | were based | perustua | Past tense. Speech uses the singular verb with plural subjects, and drops the final -i of "perustui"
-mäkin < minäkin | I too, I also | minä | mä + -kin "also"
 huomannu < huomannut | noticed | huomata | Past participle: the final -t is dropped in speech
 syntyy < syntyvät | come about, arise | syntyä | Speech uses the singular verb with plural subjects: "ideat syntyy"
 eikä < eivätkä | and not | ei | Singular negative verb with a plural subject, as usual in speech
 on | is; there is | olla | "Siinä on perää" = There is something to that
 paljon < huomattavasti | much, a lot |  | "paljon tehokkaammin" = much more efficiently
 ku < kuin | than | kuin | In speech both kun "when" and kuin "than" can become "ku"
-missä | where |  | Question word. Speech also uses it to link clauses, where written Finnish has "jossa"
 koko | whole, all |  | "koko ajan" = all the time; the written version has "jatkuvasti"
 ajan | time | aika | "koko ajan" = all the time; the written version has "jatkuvasti"
 enemmän < pikemminkin | more |  | "enemmän X ku Y" = more (about) X than Y

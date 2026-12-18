@@ -87,7 +87,6 @@ parinkymmenen | about twenty | parikymmentä | Genitive
 kuluttua | after, in |  | Postposition after a genitive: "in twenty years' time"
 kaipaamme | we will long for | kaivata | Verb, 1st person plural. Consonant change v → p
 tätäkin | this, too | tämä | Partitive + -kin "too"
-keskustelua | conversation | keskustelu | Partitive
 
 --- spoken words ---
 mulle < minut | (to) me | minä | Allative: "mulle tuli ikävä" = I started to miss

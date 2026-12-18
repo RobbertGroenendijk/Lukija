@@ -1,0 +1,45 @@
+title: Nepalilaisessa ravintolassa
+subtitle: At the Nepalese restaurant
+level: A1
+type: conversation
+topics: food, freetime
+cover: nepalilaisessa-ravintolassa
+written by: ai
+translated by: ai
+
+--- text ---
+Bikash: Hei! Tervetuloa taas!
+Robbert: Hei, Bikash! Mitä kuuluu?
+Bikash: Hyvää, kiitos. Kaksi voikanaa ja kaksi mangolassia?
+Gauthier: Ei! Tänään me haluamme jotain uutta.
+Bikash: Selvä. Mitä te haluatte?
+Gauthier: No… Mitä sinä otat, Robbert?
+Robbert: Minä otan… voikanaa.
+Gauthier: No, minä myös.
+Bikash: Kaksi voikanaa ja kaksi mangolassia!
+
+--- spoken ---
+Bikash: Moi! Tervetuloo taas!
+Robbert: Moi, Bikash! Mitä kuuluu?
+Bikash: Hyvää, kiitti. Kaks voikanaa ja kaks mangolassii?
+Gauthier: Ei! Tänään me halutaan jotain uutta.
+Bikash: Selvä. Mitä te haluutte?
+Gauthier: No… Mitä sä otat, Robbert?
+Robbert: Mä otan… voikanaa.
+Gauthier: No, mä kans.
+Bikash: Kaks voikanaa ja kaks mangolassii!
+
+--- words ---
+mangolassia | mango lassi | mangolassi | Partitive after a number: "kaksi mangolassia" = two mango lassis. A lassi is a yoghurt drink
+kuuluu | (how) are things | kuulua | "Mitä kuuluu?" = How are you?
+haluamme | we want | haluta | Verb, 1st person plural
+uutta | new | uusi | Partitive: "jotain uutta" = something new
+haluatte | do you want | haluta | Verb, 2nd person plural: "te" here means more than one person
+no | well |  | Starts a sentence while you think
+otat | are you having | ottaa | Verb, 2nd person singular. When ordering, ottaa "to take" means "to have"
+
+--- spoken words ---
+mangolassii < mangolassia | mango lassi | mangolassi | In speech -ia often becomes a long -ii
+halutaan < haluamme | we want | haluta | Passive form used for "we"
+haluutte < haluatte | do you want | haluta | In speech -ua- becomes a long -uu-
+kans < myös | too, also |  | Everyday word

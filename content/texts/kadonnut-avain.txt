@@ -17,7 +17,6 @@ Liisa istui portailla ja mietti. Sitten hän muisti: avain oli töissä, pöydä
 --- words ---
 tuli | came | tulla | Verb, past tense, 3rd person singular
 kotiin | home (to home) | koti | Illative (-iin): movement into. "tulla kotiin" = to come home
-myöhään | late |  | Adverb
 hän | she, he |  | Personal pronoun: Finnish uses the same word for "she" and "he"
 oli | was | olla | Verb "to be", past tense, 3rd person singular
 nukkua | to sleep |  | Basic (A-)infinitive

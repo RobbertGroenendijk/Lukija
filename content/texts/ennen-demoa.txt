@@ -1,0 +1,95 @@
+title: Ennen demoa
+subtitle: Before the demo
+level: B2
+type: conversation
+topics: work, food
+cover: ennen-demoa
+written by: ai
+translated by: ai
+
+--- text ---
+Gauthier: Demo on huomenna yhdeksältä, ja pelihahmo putoaa yhä lattian läpi toisessa kentässä.
+Robbert: Tiedän. Kävin koodin läpi kahteen kertaan, mutta en löytänyt virhettä.
+Gauthier: Entä jos törmäystarkistus ei ehdi päivittyä, kun hahmo hyppää liian nopeasti?
+Robbert: Mahdollista. Kokeillaan rajoittaa hyppyjen nopeutta ja katsotaan, toistuuko ongelma.
+Gauthier: Hyvä. Tämä voi kestää myöhään, joten tilataanko ruokaa toimistolle?
+Robbert: Tilataan. Arvaat varmaan, mistä.
+Gauthier: Arvaan. Mutta tänään otan jotain muuta kuin voikanaa. Ihan periaatteesta.
+Robbert: Sanoit saman viime viikolla, ja silloin söit kaksi annosta.
+Gauthier: Ne olivat poikkeusolosuhteet. Korjataan nyt se bugi, ennen kuin pelihahmo putoaa suoraan Nepaliin.
+
+--- spoken ---
+Gauthier: Demo on huomenna yheksältä, ja pelihahmo putoo yhä lattian läpi toisessa kentässä.
+Robbert: Tiiän. Mä kävin koodin läpi kahteen kertaan, mut en löytäny virhettä.
+Gauthier: Entä jos törmäystarkistus ei ehi päivittyy, ku hahmo hyppää liian nopeesti?
+Robbert: Mahollista. Kokeillaan rajottaa hyppyjen nopeutta ja katotaan, toistuuks ongelma.
+Gauthier: Hyvä. Tää voi kestää myöhään, eli tilataanks ruokaa toimistolle?
+Robbert: Tilataan. Sä varmaan arvaat, mistä.
+Gauthier: Arvaan. Mut tänään mä otan jotain muuta ku voikanaa. Ihan periaatteesta.
+Robbert: Sä sanoit saman viime viikolla, ja sillon sä söit kaks annosta.
+Gauthier: Ne oli poikkeusolosuhteet. Korjataan nyt se bugi, ennen ku pelihahmo putoo suoraan Nepaliin.
+
+--- words ---
+demo | demo |  | A playable test version of a game
+yhdeksältä | at nine | yhdeksän | Ablative: used for clock times
+pelihahmo | game character |  | peli "game" + hahmo "character"
+putoaa | falls | pudota | Verb, 3rd person singular
+lattian | the floor | lattia | Genitive, before "läpi"
+läpi | through |  | Postposition after a genitive. "käydä läpi" = to go through, check
+toisessa | the second | toinen | Inessive, agrees with "kentässä"
+kentässä | level | kenttä | Inessive. In games, kenttä is a "level"; it also means "field". Consonant change tt → t
+kävin | I went | käydä | Past tense: "kävin koodin läpi" = I went through the code
+koodin | the code | koodi | Genitive, before "läpi"
+kahteen | two | kaksi | Illative, agrees with "kertaan"
+kertaan | times | kerta | Illative: "kahteen kertaan" = twice
+löytänyt | found | löytää | "en löytänyt" = I didn't find. Negative past tense
+virhettä | mistake | virhe | Partitive: after a negative verb
+törmäystarkistus | collision check |  | törmäys "collision" + tarkistus "check"
+ehdi | has time (to) | ehtiä | "ei ehdi" = doesn't have time to. Negative form. Consonant change t → d
+päivittyä | to update |  | Basic infinitive. -ttyä: it happens by itself
+hyppää | jumps | hypätä | Verb, 3rd person singular
+nopeasti | fast |  | Adverb. From nopea "fast"
+mahdollista | possible | mahdollinen | Partitive: "(se on) mahdollista"
+kokeillaan | let's try | kokeilla | Passive form, used for "let's"
+rajoittaa | to limit |  | Basic infinitive
+hyppyjen | of the jumps | hyppy | Genitive plural
+nopeutta | speed | nopeus | Partitive: the object of rajoittaa
+katsotaan | let's see | katsoa | Passive form, used for "let's"
+toistuuko | whether it happens again | toistua | Verb + question suffix -ko: "whether"
+ongelma | problem
+kestää | take (time), go on |  | Verb, 3rd person singular: "voi kestää myöhään" = can go on until late
+tilataanko | shall we order | tilata | Passive "we" form + question suffix -ko
+ruokaa | food | ruoka | Partitive: some food
+toimistolle | to the office | toimisto | Allative: "to"
+tilataan | let's order | tilata | Passive form, used for "let's"
+arvaat | you (can) guess | arvata | Verb, 2nd person singular
+varmaan | probably |  | Adverb
+mistä | where from |  | Question word
+arvaan | I (can) guess | arvata | Verb, 1st person singular
+muuta | else, other | muu | Partitive: "jotain muuta kuin" = something other than
+ihan | just, quite |  | Everyday word: "ihan periaatteesta" = just on principle
+periaatteesta | on principle | periaate | Elative: "out of principle"
+sanoit | you said | sanoa | Past tense, 2nd person singular
+saman | the same (thing) | sama | Accusative
+viime | last |  | "viime viikolla" = last week
+viikolla | week | viikko | Adessive, used for times
+söit | you ate | syödä | Past tense, 2nd person singular
+poikkeusolosuhteet | exceptional circumstances | poikkeusolosuhde | Plural. poikkeus "exception" + olosuhteet "circumstances"
+korjataan | let's fix | korjata | Passive form, used for "let's"
+bugi | bug |  | A mistake in a program
+nepaliin | to Nepal | Nepal | Illative: "into, to"
+
+--- spoken words ---
+yheksältä < yhdeksältä | at nine | yhdeksän | The d often disappears in speech
+putoo < putoaa | falls | pudota | In speech -oaa becomes a long -oo
+tiiän < tiedän | I know | tietää | The d often disappears in speech
+löytäny < löytänyt | found | löytää | Past participle: the final -t is dropped in speech
+ehi < ehdi | has time (to) | ehtiä | The d often disappears in speech
+päivittyy < päivittyä | to update | päivittyä | In speech -yä becomes a long -yy
+nopeesti < nopeasti | fast | nopeasti | In speech -ea- becomes a long -ee-
+mahollista < mahdollista | possible | mahdollinen | The d often disappears in speech
+rajottaa < rajoittaa | to limit | rajoittaa | oi before tt often becomes o in speech
+katotaan < katsotaan | let's see | katsoa | ts becomes t in this verb in speech
+toistuuks < toistuuko | whether it happens again | toistua | Spoken question ending -ks
+eli | so |  | Speech uses it where writing has "joten"
+tilataanks < tilataanko | shall we order | tilata | Spoken question ending -ks

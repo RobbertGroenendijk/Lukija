@@ -68,7 +68,6 @@ tee | do | tehdä | Imperative, to one person. (tee also means "tea")
 lyhyt | a short |  | Adjective
 harjoitus | workout, exercise
 säännöllisyys | regularity |  | Noun from säännöllinen "regular"
-tärkeämpää | more important | tärkeä | Comparative, partitive
 raskaat | heavy | raskas | Nominative plural
 painot | weights | paino | Nominative plural
 
@@ -85,4 +84,3 @@ vahvistetaan < vahvistamme | we'll strengthen | vahvistaa | Passive form used wi
 treenata < harjoitella | to work out |  | Everyday word
 tuu < tule | come | tulla | Imperative, spoken short form
 treeni < harjoitus | workout |  | Everyday word
-tärkeempää < tärkeämpää | more important | tärkeä | In speech -eä- becomes a long -ee-

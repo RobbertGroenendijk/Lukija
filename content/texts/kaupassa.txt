@@ -16,7 +16,6 @@ Kassalla Pekka maksaa kortilla. Sitten hän kävelee kotiin ja syö suklaan heti
 
 --- words ---
 lauantai | Saturday
-menee | goes | mennä | Verb, 3rd person singular
 kauppaan | to the shop | kauppa | Illative: movement into
 tarvitsee | needs | tarvita | Verb, 3rd person singular
 juustoa | cheese | juusto | Partitive: some cheese

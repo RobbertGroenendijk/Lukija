@@ -22,8 +22,10 @@ kyl | certainly, indeed | kyllä | Spoken short form of "kyllä". Here it adds e
 maitoo < maitoa | milk | maito | In speech -oa becomes a long -oo
 me | we |  | In speech the verb is in the passive form: "me mennään" = we go
 meidän | our; we | me | Speech leaves out the possessive ending on the noun
+meiän < meidän | our | me | The d between vowels often disappears in speech
 miks < miksi | why | miksi | The final -i is dropped in speech
 millon < milloin | when | milloin | The i in -oi- is dropped in speech
+missä | where |  | Question word. Speech also uses it to link clauses, where written Finnish has "jossa"
 moi < hei | hi; bye |  | Informal greeting
 monta < useita | many, several | moni | Followed by the partitive singular
 mua < minua | me | minä | Partitive
@@ -32,6 +34,7 @@ mun < minun | my; I | minä | Speech uses this instead of the possessive ending 
 musta < minusta | in my opinion | minä | Elative. (The adjective musta means "black")
 mut < mutta | but | mutta | The ending is dropped in speech
 mä < minä | I | minä | Spoken Finnish normally keeps the pronoun, where written Finnish can leave it out
+mäkin < minäkin | I too, I also | minä | mä + -kin "also"
 nähään < nähdään | see you | nähdä | The d is often dropped in speech
 oikeessa < oikeassa | right | oikea | In speech -ea- becomes a long -ee-
 oikeesti < todella | really | oikeasti | In speech -ea- becomes a long -ee-
@@ -47,6 +50,7 @@ oot < olet | you are; you have | olla | Spoken short form
 pitäis < pitäisi | should | pitää | Conditional: the final -i is dropped. "mun pitäis" = I should
 pitää | must, has to |  | "pitää tehdä" = has to be done
 puol < puoli | half | puoli | The final -i is dropped in speech
+saanks < saanko | may I | saada | Spoken question ending -ks
 sillon < silloin | then | silloin | The i in -oi- is dropped in speech
 sit < sitten | then | sitten | Spoken short form
 sua < sinua | you | sinä | Partitive
@@ -59,7 +63,10 @@ teidän | your (plural or polite) | te | Speech leaves out the possessive ending
 tervetuloo < tervetuloa | welcome | tervetuloa | In speech -oa becomes a long -oo
 tietty < tietenkin | of course |  | Informal
 tosi | really, very |  | Everyday word for "very"
+totta | true | tosi | "totta kai" = of course
+tuuks < tuletko | are you coming | tulla | Spoken form of tulla + question ending -ks
 tän < tämän | this | tämä | Genitive or accusative, spoken short form
+tärkeempää < tärkeämpää | more important | tärkeä | In speech -eä- becomes a long -ee-
 tää < tämä | this | tämä | Pronoun, spoken short form
 uudestaan < uudelleen | again |  | More common than "uudelleen" in speech
 viikkoo < viikkoa | weeks | viikko | In speech -oa becomes a long -oo

@@ -32,9 +32,7 @@ Mari: Kiva kuulla. Haluuks sä toisen?
 Liisa: Joo, kiitos!
 
 --- words ---
-koti | home
 haluatko | do you want | haluta | 2nd person singular + question suffix -ko
-teetä | tea | tee | Partitive: some tea
 otatko | do you take | ottaa | 2nd person singular + question suffix -ko. Consonant change tt → t
 sokeria | sugar | sokeri | Partitive: some sugar
 vähän | a little |  | Followed by the partitive: "vähän maitoa" = a little milk

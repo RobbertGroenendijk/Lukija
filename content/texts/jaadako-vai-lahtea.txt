@@ -1,0 +1,61 @@
+title: Jäädäkö vai lähteä
+subtitle: To stay or to leave
+level: C1
+type: story
+topics: ideas, work
+cover: jaadako-vai-lahtea
+written by: ai
+translated by: ai
+
+--- text ---
+Gradun palautuspäivän lähestyessä Robbert joutui kohtaamaan kysymyksen, jota hän oli lykännyt koko opiskeluaikansa: jäädäkö Suomeen vai palata Alankomaihin? Utrechtissa odottivat perhe ja tutut kanavat, Helsingissä vakituinen työpaikka pelistudiossa ja ystävä, josta oli ehtinyt tulla lähes perheenjäsen.
+
+Gauthier ei yrittänyt suostutella häntä, mikä oli tavallaan suostuttelevinta, mitä hän olisi voinut tehdä. Hän totesi vain, ettei päätöksiä kannata tehdä tyhjällä vatsalla.
+
+Ravintolassa tarjoilija asetti pöytään kaksi annosta voikanaa kysymättä mitään. Siinä hetkessä Robbert ymmärsi, ettei koti välttämättä ole paikka vaan tapa, jolla ihmiset tuntevat sinut.
+
+--- words ---
+gradun | of the master's thesis | gradu | Genitive. Short for pro gradu -tutkielma
+palautuspäivän | submission date | palautuspäivä | Genitive. palautus "handing in" + päivä "day"
+lähestyessä | as (it) approached | lähestyä | "jonkin lähestyessä" = as something approached
+joutui | had to | joutua | Past tense: "joutui kohtaamaan" = was forced to face
+kohtaamaan | to face | kohdata | MA-infinitive after joutua
+kysymyksen | question | kysymys | Accusative
+lykännyt | put off | lykätä | With "oli": had put off
+opiskeluaikansa | his time as a student | opiskeluaika | -nsa "his". "koko opiskeluaikansa" = all through his studies
+jäädäkö | whether to stay | jäädä | Basic infinitive + question suffix -kö
+palata | to return |  | Basic infinitive
+alankomaihin | to the Netherlands | Alankomaat | Illative plural. Alankomaat is the official name; Hollanti the everyday one
+utrechtissa | in Utrecht | Utrecht | Inessive. A Dutch city with an old university
+odottivat | were waiting | odottaa | Past tense, 3rd person plural
+perhe | family
+tutut | familiar | tuttu | Plural, agrees with "kanavat"
+kanavat | canals | kanava | Plural. Also "channels"
+vakituinen | permanent |  | "vakituinen työpaikka" = a permanent job
+työpaikka | job |  | työ "work" + paikka "place". Also "workplace"
+pelistudiossa | at a game studio | pelistudio | Inessive
+ystävä | friend
+josta | of whom | joka | Relative pronoun: "josta oli tullut" = who had become
+ehtinyt | had (time to) | ehtiä | "oli ehtinyt tulla" = had already become
+perheenjäsen | family member |  | perhe "family" + jäsen "member"
+yrittänyt | tried | yrittää | "ei yrittänyt" = did not try. Negative past tense
+suostutella | to persuade |  | Basic infinitive
+häntä | him | hän | Partitive: the object of suostutella
+tavallaan | in a way |  | Adverb
+suostuttelevinta | the most persuasive thing | suostutteleva | Superlative of suostutteleva "persuasive", partitive
+voinut | could | voida | "olisi voinut" = could have
+totesi | stated | todeta | Past tense, 3rd person singular
+kannata | is worth it | kannattaa | "ei kannata" = it's not worth it. Negative form
+tyhjällä | empty | tyhjä | Adessive, agrees with "vatsalla"
+vatsalla | stomach | vatsa | Adessive: "tyhjällä vatsalla" = on an empty stomach
+asetti | put, set | asettaa | Past tense, 3rd person singular
+pöytään | on the table | pöytä | Illative: putting something down "into" the table
+kysymättä | without asking | kysyä | -matta: "without …-ing"
+hetkessä | moment | hetki | Inessive: "siinä hetkessä" = in that moment
+ymmärsi | understood | ymmärtää | Past tense, 3rd person singular
+paikka | place
+tapa | way |  | "tapa, jolla" = the way in which
+jolla | which | joka | Relative pronoun (adessive): "tapa, jolla" = the way in which
+ihmiset | people | ihminen | Plural
+tuntevat | know | tuntea | Verb, 3rd person plural: to know a person
+sinut | you | sinä | Accusative. Here "you" means anyone

@@ -22,8 +22,6 @@ kutsui | invited | kutsua | Past tense, 3rd person singular
 avantouintiin | ice swimming | avantouinti | Illative. avanto "hole in the ice" + uinti "swimming"
 ajattelin | I thought | ajatella | Past tense, 1st person singular
 vitsaili | was joking | vitsailla | Past tense, 3rd person singular
-haluaa | wants | haluta | Verb, 3rd person singular
-uida | to swim |  | Basic infinitive
 järvessä | in a lake | järvi | Inessive
 pakkasta | below zero | pakkanen | Partitive. "kymmenen astetta pakkasta" = minus ten degrees
 suostuin | I agreed | suostua | Past tense, 1st person singular

@@ -69,7 +69,6 @@ hyvä | good |  | "Hyvä on" = All right then
 sähkötyöt | the electrical work | sähkötyö | Plural. sähkö "electricity" + työ "work"
 jätetään | are left | jättää | Passive, present tense
 sähköasentajalle | to an electrician | sähköasentaja | Allative
-tietysti | of course |  | Adverb
 sehän | it (is), after all | se | -hän adds "after all, you know"
 lain | the law | laki | Genitive: "lain mukaan" = by law. The k disappears
 pakollista | compulsory | pakollinen | Partitive

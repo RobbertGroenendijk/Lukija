@@ -1,0 +1,45 @@
+title: Uusi harjoittelija
+subtitle: The new intern
+level: B1
+type: story
+topics: work, freetime
+cover: uusi-harjoittelija
+written by: ai
+translated by: ai
+
+--- text ---
+Kun Robbert sai harjoittelupaikan pelistudiosta, hän ei kertonut siitä Gauthier'lle. Hän halusi yllättää ystävänsä.
+
+Maanantaiaamuna Gauthier istui koneensa ääressä, kun esihenkilö toi uuden harjoittelijan esittäytymään. Gauthier katsoi ylös ja melkein pudotti kahvikuppinsa.
+
+– Mitä sinä täällä teet? hän kysyi.
+
+– Teen töitä, Robbert vastasi. Ja lounaalla tiedän jo, minne mennään.
+
+Niin he lähtivät yhdessä nepalilaiseen ravintolaan. Tarjoilija ei edes kysynyt mitään, vaan toi suoraan kaksi annosta voikanaa.
+
+--- words ---
+harjoittelupaikan | an internship | harjoittelupaikka | Accusative. harjoittelu "training" + paikka "place". Consonant change kk → k
+pelistudiosta | at a game studio | pelistudio | Elative: "saada paikka jostakin" = to get a place at
+kertonut | told | kertoa | "ei kertonut" = did not tell. Negative past tense
+gauthier'lle | (to) Gauthier | Gauthier | Allative: "to". A foreign name whose last sound is not written gets an apostrophe before the ending
+yllättää | to surprise |  | Basic infinitive
+ystävänsä | his friend | ystävä | -nsa means "his, her"
+maanantaiaamuna | on Monday morning | maanantaiaamu | Essive: used for times. maanantai "Monday" + aamu "morning"
+koneensa | his computer | kone | -nsa "his". "koneen ääressä" = at the computer
+ääressä | at |  | Postposition after a genitive: at a desk, table or computer
+esihenkilö | manager, supervisor |  | A gender-neutral word for a boss
+uuden | new | uusi | Accusative, agrees with "harjoittelijan"
+harjoittelijan | intern | harjoittelija | Accusative
+esittäytymään | to introduce himself | esittäytyä | MA-infinitive: the reason for coming
+ylös | up |  | Direction
+pudotti | dropped | pudottaa | Past tense, 3rd person singular
+kahvikuppinsa | his coffee cup | kahvikuppi | -nsa "his". kahvi "coffee" + kuppi "cup"
+teen | I am doing | tehdä | Verb, 1st person singular. "tehdä töitä" = to work
+minne | where (to) |  | Question word for a direction
+mennään | we're going | mennä | Passive form, used for "we" in everyday Finnish
+niin | so |  | "Niin he lähtivät" = And so they went
+lähtivät | left, set off | lähteä | Past tense, 3rd person plural
+nepalilaiseen | Nepalese | nepalilainen | Illative, agrees with "ravintolaan"
+ravintolaan | to a restaurant | ravintola | Illative: "into, to"
+kysynyt | asked | kysyä | "ei kysynyt" = did not ask. Negative past tense

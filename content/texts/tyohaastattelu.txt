@@ -106,7 +106,6 @@ ohessa | alongside |  | Postposition: "työn ohessa" = alongside work
 kertoisitteks < kertoisitteko | would you tell (us) | kertoa | Polite conditional with the spoken question ending -ks
 vähän < hieman | a little, a bit |  | The everyday word; "hieman" is more formal
 joo < toki | yes, yeah |  | The everyday word for "yes"
-totta | true | tosi | "totta kai" = of course
 kai | probably, surely |  | "totta kai" = of course
 työskennelly < työskennellyt | worked | työskennellä | Past participle: the final -t is dropped in speech
 viimeks < viimeksi | most recently, last | viimeksi | The ending -ksi becomes -ks in speech

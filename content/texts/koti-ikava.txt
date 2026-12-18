@@ -1,0 +1,58 @@
+title: Koti-ikävä
+subtitle: Homesickness
+level: B2
+type: story
+topics: food, culture
+cover: koti-ikava
+written by: ai
+translated by: ai
+
+--- text ---
+Gauthier oli etsinyt Helsingistä kunnollista patonkia jo kaksi vuotta. Hänen mielestään suomalaiset leipomot tekivät erinomaista ruisleipää, mutta patonki oli aina liian pehmeää. Robbert puolestaan kaipasi hollantilaisia siirappivohveleita niin paljon, että hänen äitinsä lähetti niitä postissa laatikoittain.
+
+Eräänä iltana he valittivat koti-ikävästään ravintolan omistajalle. Tämä kuunteli hymyillen ja kertoi muuttaneensa Suomeen Kathmandusta viisitoista vuotta sitten.
+
+– Dal bhat, linssejä ja riisiä, on minun koti-ikäväni, hän sanoi. Siksi avasin tämän ravintolan.
+
+Sinä iltana kumpikaan ei valittanut enää mistään.
+
+--- words ---
+dal | dal |  | "dal bhat" = lentil soup with rice, the everyday meal in Nepal
+bhat | rice |  | Nepali word for cooked rice, in "dal bhat"
+linssejä | lentils | linssi | Partitive plural
+riisiä | rice | riisi | Partitive
+etsinyt | looked for | etsiä | With "oli": had been looking for
+helsingistä | in Helsinki | Helsinki | Elative: "etsiä jostakin" = to look for something somewhere
+kunnollista | proper, decent | kunnollinen | Partitive
+patonkia | baguette | patonki | Partitive: a search that is not over takes the partitive
+suomalaiset | Finnish | suomalainen | Plural, agrees with "leipomot"
+leipomot | bakeries | leipomo | Plural. From leipoa "to bake"
+tekivät | made | tehdä | Past tense, 3rd person plural
+erinomaista | excellent | erinomainen | Partitive, agrees with "ruisleipää"
+ruisleipää | rye bread | ruisleipä | Partitive. ruis "rye" + leipä "bread". Dark rye bread is a Finnish staple
+patonki | baguette |  | A long French loaf
+pehmeää | soft | pehmeä | Partitive: bread as a substance
+puolestaan | for his part |  | Contrasts one person with another
+kaipasi | missed, longed for | kaivata | Past tense, 3rd person singular
+hollantilaisia | Dutch | hollantilainen | Partitive plural
+siirappivohveleita | syrup waffles | siirappivohveli | Partitive plural. siirappi "syrup" + vohveli "waffle": Dutch stroopwafels
+niin | so |  | "niin paljon, että" = so much that
+äitinsä | his mother | äiti | -nsa "his"
+lähetti | sent | lähettää | Past tense, 3rd person singular
+postissa | by post | posti | Inessive: "in the mail"
+laatikoittain | by the box |  | -ittain means "by the …": laatikko "box"
+iltana | evening | ilta | Essive: "eräänä iltana" = one evening, "sinä iltana" = that evening
+valittivat | complained | valittaa | Past tense, 3rd person plural. "valittaa jostakin" = to complain about something
+koti-ikävästään | about their homesickness | koti-ikävä | Elative + -än "their". koti "home" + ikävä "longing"
+ravintolan | the restaurant's | ravintola | Genitive
+omistajalle | to the owner | omistaja | Allative: "to"
+kuunteli | listened | kuunnella | Past tense, 3rd person singular
+hymyillen | smiling | hymyillä | This form tells how something is done
+muuttaneensa | that he had moved | muuttaa | "kertoi muuttaneensa" = said that he had moved. Replaces a clause with "että"
+kathmandusta | from Kathmandu | Kathmandu | Elative: "from". The capital of Nepal
+viisitoista | fifteen |  | viisi "five" + -toista "-teen"
+koti-ikäväni | my homesickness | koti-ikävä | -ni means "my"
+avasin | I opened | avata | Past tense, 1st person singular
+tämän | this | tämä | Accusative
+valittanut | complained | valittaa | "ei valittanut" = did not complain. Negative past tense
+mistään | about anything | mikään | Elative: "ei mistään" = about nothing

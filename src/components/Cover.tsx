@@ -770,6 +770,172 @@ const ART: Record<string, Art> = {
       </>
     ),
   },
+  'robbert-ja-gauthier': {
+    wall: '#a9c8f5',
+    floor: '#7fa8e6',
+    object: (
+      <>
+        <ellipse cx="38" cy="92" rx="9" ry="3" fill="#5e86c9" /><ellipse cx="74" cy="92" rx="9" ry="3" fill="#5e86c9" />
+        <path d="M38 22v70M74 30v62" stroke="#fff" strokeWidth="3.500" strokeLinecap="round" />
+        <path d="M40 24h30v7H40Z" fill="#c8102e" /><path d="M40 31h30v7H40Z" fill="#fff" /><path d="M40 38h30v7H40Z" fill="#21468b" />
+        <path d="M76 32h10v21H76Z" fill="#0055a4" /><path d="M86 32h10v21H86Z" fill="#fff" /><path d="M96 32h10v21H96Z" fill="#ef4135" />
+      </>
+    ),
+  },
+  'nepalilaisessa-ravintolassa': {
+    wall: '#f4a259',
+    floor: '#d9803a',
+    object: (
+      <>
+        <path d="M40 46c-5-6 5-9 0-16M54 46c-5-6 5-9 0-16" stroke="#fff" strokeWidth="3.500" strokeLinecap="round" fill="none" opacity=".8" />
+        <path d="M72 50h18l-2 36H74Z" fill="#ffc23d" />
+        <path d="M72 50h18" stroke="#fff" strokeWidth="3" strokeLinecap="round" />
+        <path d="M86 42l-4 18" stroke="#2f9e6f" strokeWidth="3" strokeLinecap="round" />
+        <path d="M14 70c6-12 30-14 40-6 8 6 0 18-20 20-14 1-24-4-20-14Z" fill="#f3d9a4" />
+        <circle cx="26" cy="72" r="2" fill="#c98a3e" /><circle cx="36" cy="68" r="2" fill="#c98a3e" /><circle cx="42" cy="76" r="2" fill="#c98a3e" />
+        <g transform="translate(0 3)">
+          <path d="M28 58h46a23 23 0 0 1-46 0Z" fill="#fff" />
+          <ellipse cx="51" cy="58" rx="23" ry="5" fill="#e0701f" />
+          <circle cx="45" cy="57" r="2" fill="#fff6e8" /><circle cx="56" cy="58" r="2" fill="#fff6e8" /><circle cx="51" cy="56" r="1.600" fill="#2f9e6f" />
+        </g>
+      </>
+    ),
+  },
+  'pyoralla-talvella': {
+    wall: '#b9d4ee',
+    floor: '#f1f6fb',
+    object: (
+      <>
+        <g fill="#fff"><circle cx="22" cy="24" r="3" /><circle cx="48" cy="14" r="2.500" /><circle cx="70" cy="30" r="3" /><circle cx="98" cy="18" r="3" /><circle cx="104" cy="46" r="2.500" /><circle cx="16" cy="52" r="2.500" /></g>
+        <circle cx="34" cy="78" r="14" stroke={INK} strokeWidth="4" fill="none" />
+        <circle cx="86" cy="78" r="14" stroke={INK} strokeWidth="4" fill="none" />
+        <path d="M34 78 50 54h26l10 24M50 54l16 24H34M76 54l-3-8h-7M50 54l-2-6h-8" stroke="#e8473b" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+        <path d="M22 66c4-3 8-3 12-1M76 66c4-3 8-3 12-1M44 46c3-2 6-2 8 0" stroke="#fff" strokeWidth="3" strokeLinecap="round" />
+      </>
+    ),
+  },
+  saunailta: {
+    wall: '#c98b5a',
+    floor: '#a86a3f',
+    object: (
+      <>
+        <path d="M-600 30h1320M-600 56h1320" stroke="#b97c4d" strokeWidth="2" />
+        <path d="M28 44c-5-6 5-9 0-16M42 38c-5-6 5-9 0-16" stroke="#fff" strokeWidth="3.500" strokeLinecap="round" fill="none" opacity=".75" />
+        <path d="M64 62 96 28" stroke="#7a4a2b" strokeWidth="4" strokeLinecap="round" />
+        <path d="M40 60c0-15 38-15 38 0" stroke="#7a4a2b" strokeWidth="3" fill="none" />
+        <path d="M36 60h46l-5 30H41Z" fill="#e8b277" />
+        <path d="M37 68h44M39 82h40" stroke="#7a4a2b" strokeWidth="3" />
+      </>
+    ),
+  },
+  'uusi-harjoittelija': {
+    wall: '#9fb7ff',
+    floor: '#7b97ea',
+    object: (
+      <>
+        <path d="M54 74h12v10H54ZM42 84h36v4H42Z" fill={INK} />
+        <rect x="22" y="26" width="76" height="50" rx="6" fill={INK} />
+        <rect x="27" y="31" width="66" height="38" rx="3" fill="#7fe0c0" />
+        <path d="M34 58h52v5H34Z" fill="#2f8f6b" />
+        <rect x="52" y="42" width="13" height="16" rx="3" fill="#ff8a66" />
+        <g fill={INK}><circle cx="56" cy="48" r="1.600" /><circle cx="61" cy="48" r="1.600" /></g>
+        <path d="M100 74h8a5 5 0 0 1 0 10h-3" stroke="#fff" strokeWidth="3" fill="none" />
+        <path d="M90 70h16v16a4 4 0 0 1-4 4h-8a4 4 0 0 1-4-4Z" fill="#fff" />
+      </>
+    ),
+  },
+  kieliharjoitus: {
+    wall: '#ffd36e',
+    floor: '#f2b84b',
+    object: (
+      <>
+        <path d="M36 84h8v10h-8Z" fill="#7a4a2b" />
+        <path d="M40 18 26 44h28ZM40 32 22 62h36ZM40 48 18 86h44Z" fill="#2f8f6b" />
+        <path d="M74 22h30a8 8 0 0 1 8 8v22a8 8 0 0 1-8 8H92l-10 10V60h-8a8 8 0 0 1-8-8V30a8 8 0 0 1 8-8Z" fill="#fff" />
+        <text x="89" y="51" textAnchor="middle" fontSize="27" fontWeight="800" fill={INK}>6</text>
+      </>
+    ),
+  },
+  'koti-ikava': {
+    wall: '#f7c6a3',
+    floor: '#e9a77e',
+    object: (
+      <>
+        <g transform="rotate(-28 52 58)">
+          <rect x="8" y="50" width="88" height="17" rx="8.500" fill="#e0a052" />
+          <path d="M24 54l6 9M40 54l6 9M56 54l6 9M72 54l6 9" stroke="#f6d39c" strokeWidth="3" strokeLinecap="round" />
+        </g>
+        <circle cx="86" cy="76" r="16" fill="#c98a4b" />
+        <path d="M72 72h28M72 80h28M82 62v28M90 62v28" stroke="#a86a32" strokeWidth="2" />
+        <circle cx="86" cy="76" r="16" stroke="#a86a32" strokeWidth="2" fill="none" />
+      </>
+    ),
+  },
+  'ennen-demoa': {
+    wall: '#8b7cf6',
+    floor: '#6d5fe0',
+    object: (
+      <>
+        <ellipse cx="60" cy="30" rx="8" ry="10" fill="#2f8f6b" />
+        <circle cx="60" cy="19" r="5" fill="#2f8f6b" />
+        <path d="M56 15l-4-6M64 15l4-6M52 26h-8M52 33h-8M68 26h8M68 33h8M60 22v17" stroke="#2f8f6b" strokeWidth="2.500" strokeLinecap="round" />
+        <path d="M60 22v17" stroke="#1f6b4f" strokeWidth="2" />
+        <path d="M32 52h56a16 16 0 0 1 15 21l-3 9a9 9 0 0 1-15 3l-7-8H42l-7 8a9 9 0 0 1-15-3l-3-9a16 16 0 0 1 15-21Z" fill="#fff" />
+        <path d="M38 62h4v-4h4v4h4v4h-4v4h-4v-4h-4Z" fill={INK} />
+        <circle cx="80" cy="62" r="3.500" fill="#ff6b6b" /><circle cx="88" cy="68" r="3.500" fill="#ffd25e" />
+      </>
+    ),
+  },
+  'jaadako-vai-lahtea': {
+    wall: '#9ad0ec',
+    floor: '#6fb3d8',
+    object: (
+      <>
+        <path d="M44 48v-9h18v9" stroke="#b8322a" strokeWidth="4" fill="none" strokeLinejoin="round" />
+        <rect x="26" y="48" width="54" height="40" rx="6" fill="#e8473b" />
+        <path d="M40 52v32M66 52v32" stroke="#ffd25e" strokeWidth="4" />
+        <path d="M84 40v8c0 5 22 5 22 0v-8" fill={INK} />
+        <path d="M70 34 95 25l25 9-25 9Z" fill={INK} />
+        <path d="M95 34l18 4v12" stroke="#ffd25e" strokeWidth="2.500" fill="none" strokeLinecap="round" />
+      </>
+    ),
+  },
+  lokalisointia: {
+    wall: '#7fd1c7',
+    floor: '#5bb5aa',
+    object: (
+      <>
+        <path d="M20 20h40a8 8 0 0 1 8 8v20a8 8 0 0 1-8 8H38l-10 9v-9h-8a8 8 0 0 1-8-8V28a8 8 0 0 1 8-8Z" fill="#fff" />
+        <text x="40" y="47" textAnchor="middle" fontSize="22" fontWeight="800" fill={INK}>Aa</text>
+        <path d="M60 46h40a8 8 0 0 1 8 8v20a8 8 0 0 1-8 8h-8v9l-10-9H60a8 8 0 0 1-8-8V54a8 8 0 0 1 8-8Z" fill={INK} />
+        <text x="80" y="73" textAnchor="middle" fontSize="22" fontWeight="800" fill="#fff">Ää</text>
+      </>
+    ),
+  },
+  'kolmen-kielen-ystavyys': {
+    wall: '#f6b5c8',
+    floor: '#e48fa9',
+    object: (
+      <>
+        <circle cx="47" cy="44" r="23" fill="#ff8c2b" opacity=".9" />
+        <circle cx="73" cy="44" r="23" fill="#3d6fd8" opacity=".85" />
+        <circle cx="60" cy="66" r="23" fill="#fff" opacity=".85" />
+      </>
+    ),
+  },
+  ruokafilosofiaa: {
+    wall: '#e8d4a8',
+    floor: '#c9ad78',
+    object: (
+      <>
+        <text x="60" y="40" textAnchor="middle" fontSize="30" fontWeight="800" fill={INK}>?</text>
+        <path d="M30 60h60a30 26 0 0 1-60 0Z" fill="#fff" />
+        <ellipse cx="60" cy="60" rx="30" ry="6" fill="#e0701f" />
+        <circle cx="52" cy="59" r="2.500" fill="#fff6e8" /><circle cx="66" cy="60" r="2.500" fill="#fff6e8" /><circle cx="60" cy="57" r="2" fill="#2f9e6f" />
+        <path d="M52 86h16" stroke="#fff" strokeWidth="4" strokeLinecap="round" />
+      </>
+    ),
+  },
 };
 
 /** Illustrations for texts that don't choose one, by their first topic. */

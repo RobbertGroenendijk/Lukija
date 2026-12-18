@@ -1,0 +1,80 @@
+title: Kieliharjoitus
+subtitle: Language practice
+level: B1
+type: conversation
+topics: culture, work
+cover: kieliharjoitus
+written by: ai
+translated by: ai
+
+--- text ---
+Robbert: Sovitaanko, että puhumme tänään vain suomea? Englanti on liian helppoa.
+Gauthier: Hyvä idea. Mutta jos en ymmärrä jotain, saanko kysyä ranskaksi?
+Robbert: Et saa, koska minä en osaa ranskaa. Kuinka monta pelaajaa testasi uutta peliämme eilen?
+Gauthier: Kuusi.
+Robbert: Kuusi? Puu vai numero?
+Gauthier: Numero tietysti! Miksi suomen kielessä yhdellä sanalla on aina kaksi merkitystä?
+Robbert: Ei aina, mutta usein. Esimerkiksi sana ”tuli” voi tarkoittaa tulta, mutta myös sitä, että joku tuli.
+Gauthier: Selvä. Minulla on nälkä. Tuletko syömään?
+Robbert: Tulen. Arvaa, mitä tilaan.
+Gauthier: Sen sanan ymmärrän kyllä: voikanaa.
+
+--- spoken ---
+Robbert: Sovitaanks, et me puhutaan tänään vaan suomee? Englanti on liian helppoo.
+Gauthier: Hyvä idea. Mut jos mä en ymmärrä jotain, saanks mä kysyy ranskaks?
+Robbert: Et saa, koska mä en osaa ranskaa. Kuinka monta pelaajaa testas meiän uutta peliä eilen?
+Gauthier: Kuus.
+Robbert: Kuus? Puu vai numero?
+Gauthier: Numero tietty! Miks suomen kielessä yhellä sanalla on aina kaks merkitystä?
+Robbert: Ei aina, mut usein. Esimerkiks sana ”tuli” voi tarkottaa tulta, mut myös sitä, et joku tuli.
+Gauthier: Selvä. Mulla on nälkä. Tuuks sä syömään?
+Robbert: Tuun. Arvaa, mitä mä tilaan.
+Gauthier: Sen sanan mä kyl ymmärrän: voikanaa.
+
+--- words ---
+sovitaanko | shall we agree | sopia | Passive "we" form + question suffix -ko
+puhumme | we speak | puhua | Verb, 1st person plural
+helppoa | easy | helppo | Partitive: a language is treated as a substance
+ymmärrä | understand | ymmärtää | "en ymmärrä" = I don't understand. Negative form
+kysyä | to ask |  | Basic infinitive
+ranskaksi | in French | ranska | Translative: "in a language"
+et | you don't | ei | Negative verb, 2nd person singular
+saa | may | saada | "et saa" = you may not
+osaa | know, speak | osata | "en osaa ranskaa" = I don't speak French. Negative form
+ranskaa | French | ranska | Partitive: the language
+pelaajaa | players | pelaaja | Partitive after "kuinka monta" = how many
+testasi | tested | testata | Past tense, 3rd person singular
+uutta | new | uusi | Partitive, agrees with "peliämme"
+peliämme | our game | peli | Partitive + -mme "our"
+kuusi | six; spruce |  | Two words that look the same: the number 6 and the tree
+puu | tree; wood
+numero | number
+suomen | Finnish | suomi | Genitive: "suomen kieli" = the Finnish language
+kielessä | in the language | kieli | Inessive: "in"
+yhdellä | one | yksi | Adessive: "yhdellä sanalla on" = one word has
+sanalla | word | sana | Adessive: "sanalla on" = a word has
+merkitystä | meanings | merkitys | Partitive after a number
+sana | word
+tuli | fire; came |  | The noun tuli "fire", and the past tense of tulla "to come"
+tarkoittaa | to mean |  | "voi tarkoittaa" = can mean
+tulta | fire | tuli | Partitive of tuli "fire"
+syömään | to eat | syödä | MA-infinitive: "tulla syömään" = to come and eat
+tulen | I'm coming | tulla | Verb, 1st person singular
+arvaa | guess | arvata | Imperative: "Guess!"
+tilaan | I'll order | tilata | Verb, 1st person singular
+sanan | word | sana | Accusative
+
+--- spoken words ---
+sovitaanks < sovitaanko | shall we agree | sopia | Spoken question ending -ks
+puhutaan < puhumme | we speak | puhua | Passive form used for "we"
+suomee < suomea | Finnish | suomi | In speech -ea becomes a long -ee
+helppoo < helppoa | easy | helppo | In speech -oa becomes a long -oo
+kysyy < kysyä | to ask | kysyä | In speech -yä becomes a long -yy
+ranskaks < ranskaksi | in French | ranska | The ending -ksi becomes -ks in speech
+testas < testasi | tested | testata | Past tense: the final -i is dropped in speech
+peliä | game | peli | Partitive. Speech says "meiän peliä" instead of the ending -mme
+kuus < kuusi | six | kuusi | The final -i is often dropped in speech
+yhellä < yhdellä | one | yksi | The d often disappears in speech
+esimerkiks < esimerkiksi | for example |  | The ending -ksi becomes -ks in speech
+tarkottaa < tarkoittaa | to mean | tarkoittaa | oi before tt often becomes o in speech
+tuun < tulen | I'm coming | tulla | Spoken form of tulla

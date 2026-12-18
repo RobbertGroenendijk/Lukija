@@ -51,6 +51,5 @@ pitkään | for a long | pitkä | "pitkään aikaan" = for a long time (with a n
 aikaan | time | aika | "pitkään aikaan" = for a long time
 myöhästyi | was late | myöhästyä | Past tense. "myöhästyä jostakin" = to be late for something
 kokouksesta | for the meeting | kokous | Elative, after "myöhästyä"
-sai | got | saada | Past tense, 3rd person singular
 uuden | a new | uusi | Accusative
 ystävän | friend | ystävä | Accusative

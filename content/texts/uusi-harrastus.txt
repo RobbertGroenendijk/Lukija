@@ -41,7 +41,6 @@ koputti | knocked | koputtaa | Past tense, 3rd person singular
 oveen | on the door | ovi | Illative: "koputtaa oveen" = to knock on the door
 pelkäsi | was afraid | pelätä | Past tense, 3rd person singular
 vihainen | angry |  | Adjective
-kysyi | asked | kysyä | Past tense, 3rd person singular
 voitko | can you | voida | 2nd person singular + question ending -ko
 opettaa | to teach |  | Basic infinitive
 minuakin | me too | minä | Partitive minua + -kin "too"

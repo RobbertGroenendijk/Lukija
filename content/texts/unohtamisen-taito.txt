@@ -57,7 +57,6 @@ koettelee | tests, strains | koetella | Verb, 3rd person singular
 hienovaraista | delicate | hienovarainen | Partitive
 tasapainoa | balance | tasapaino | Partitive. tasa- "even" + paino "weight"
 harkitsematon | ill-considered |  | The ending -maton means "un-, not done"
-lause | sentence
 jää | stays | jäädä | Verb, 3rd person singular
 arkistoihin | in the archives | arkisto | Illative plural
 menneisyys | the past |  | From mennyt "gone"

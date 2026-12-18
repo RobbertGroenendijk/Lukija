@@ -1,0 +1,106 @@
+title: Lokalisointia
+subtitle: Localisation
+level: C1
+type: conversation
+topics: work, culture
+cover: lokalisointia
+written by: ai
+translated by: ai
+
+--- text ---
+Gauthier: Julkaisija haluaa pelistä suomenkielisen version, mutta päähenkilön sanaleikit eivät käänny sellaisinaan.
+Robbert: Ei niiden tarvitsekaan kääntyä sanasta sanaan. Lokalisoinnissa tärkeintä on säilyttää vaikutelma, ei muotoa.
+Gauthier: Helppo sanoa. Ranskankielisessä versiossa hahmo vitsailee juustoista, eikä suomalainen pelaaja välttämättä tunnista viittauksia.
+Robbert: Korvataan juustot jollakin, mikä herättää suomalaisessa samat mielleyhtymät. Vaikkapa salmiakilla.
+Gauthier: Puolisoni sanoi samaa, mutta minusta se tuntuu historian väärentämiseltä.
+Robbert: Peli sijoittuu fantasiamaailmaan, jossa lohikäärmeet syövät kaalia. Historiallinen tarkkuus tuskin on suurin huolemme.
+Gauthier: Myönnetään. Jatketaanko lounaalla? Ajattelen paremmin, kun edessäni on höyryävä annos.
+Robbert: Voikanaa, oletan. Siinä ei ainakaan ole mitään lokalisoitavaa.
+
+--- spoken ---
+Gauthier: Julkasija haluu pelistä suomenkielisen version, mut päähenkilön sanaleikit ei käänny sellasinaan.
+Robbert: Ei niiden tarvikaan kääntyy sanasta sanaan. Lokalisoinnissa tärkeintä on säilyttää vaikutelma, ei muotoo.
+Gauthier: Helppo sanoo. Ranskankielisessä versiossa hahmo vitsailee juustoista, eikä suomalainen pelaaja välttämättä tunnista viittauksia.
+Robbert: Korvataan juustot jollain, mikä herättää suomalaisessa samat mielleyhtymät. Vaikka salmiakilla.
+Gauthier: Mun puoliso sano samaa, mut musta se tuntuu historian väärentämiseltä.
+Robbert: Peli sijottuu fantasiamaailmaan, missä lohikäärmeet syö kaalia. Historiallinen tarkkuus tuskin on meiän suurin huoli.
+Gauthier: Myönnetään. Jatketaanks lounaalla? Mä ajattelen paremmin, ku mun edessä on höyryävä annos.
+Robbert: Voikanaa, oletan. Siinä ei ainakaan oo mitään lokalisoitavaa.
+
+--- words ---
+siinä | in it | se | Inessive
+julkaisija | publisher |  | From julkaista "to publish"
+pelistä | of the game | peli | Elative: "versio pelistä" = a version of the game
+suomenkielisen | Finnish-language | suomenkielinen | Accusative, agrees with "version"
+version | version | versio | Accusative
+päähenkilön | of the main character | päähenkilö | Genitive. pää "main" + henkilö "person"
+sanaleikit | puns | sanaleikki | Plural. sana "word" + leikki "play"
+käänny | translate | kääntyä | "eivät käänny" = don't translate. Negative form
+sellaisinaan | as they are | sellainen | Essive plural + -an: "as such"
+niiden | they | ne | Genitive: "niiden ei tarvitse" = they don't have to
+tarvitsekaan | have to (at all) | tarvita | "ei tarvitsekaan" = they don't even need to. -kaan adds "at all"
+kääntyä | to translate |  | Basic infinitive. Also "to turn"
+sanasta | word | sana | Elative: "sanasta sanaan" = word for word
+sanaan | word | sana | Illative: "sanasta sanaan" = word for word
+lokalisoinnissa | in localisation | lokalisointi | Inessive. Adapting a game or program to another language and culture
+säilyttää | to keep |  | Basic infinitive
+vaikutelma | impression
+muotoa | form | muoto | Partitive
+helppo | easy |  | "Helppo sanoa" = Easy to say
+sanoa | to say |  | Basic infinitive
+ranskankielisessä | French-language | ranskankielinen | Inessive, agrees with "versiossa"
+versiossa | version | versio | Inessive
+vitsailee | jokes | vitsailla | Verb, 3rd person singular
+juustoista | about cheeses | juusto | Elative plural: "vitsailla jostakin" = to joke about something
+pelaaja | player |  | From pelata "to play"
+tunnista | recognise | tunnistaa | "ei tunnista" = doesn't recognise. Negative form
+viittauksia | references | viittaus | Partitive plural
+korvataan | let's replace | korvata | Passive form, used for "let's"
+juustot | the cheeses | juusto | Plural
+jollakin | with something | jokin | Adessive: "korvata jollakin" = to replace with something
+herättää | evokes |  | Verb, 3rd person singular. Also "to wake up (someone)"
+suomalaisessa | in a Finn | suomalainen | Inessive: "herättää jossakin" = to evoke in someone
+samat | the same | sama | Plural
+mielleyhtymät | associations | mielleyhtymä | Plural. mielle "idea" + yhtymä "link"
+vaikkapa | for example, say |  | vaikka + -pa
+salmiakilla | with salty liquorice | salmiakki | Adessive. Salmiakki is a strong salty liquorice many Finns love
+puolisoni | my partner | puoliso | -ni means "my"
+tuntuu | feels | tuntua | "tuntuu joltakin" = feels like something
+väärentämiseltä | like falsifying | väärentäminen | Ablative, after "tuntuu"
+peli | game
+sijoittuu | is set | sijoittua | "sijoittuu jonnekin" = is set somewhere
+fantasiamaailmaan | in a fantasy world | fantasiamaailma | Illative, after sijoittua
+jossa | where | joka | Relative pronoun (inessive): "maailma, jossa" = a world where
+lohikäärmeet | dragons | lohikäärme | Plural
+kaalia | cabbage | kaali | Partitive
+historiallinen | historical
+tarkkuus | accuracy |  | From tarkka "exact"
+tuskin | hardly |  | Adverb: "tuskin on" = is hardly
+suurin | biggest | suuri | Superlative
+huolemme | our worry | huoli | -mme means "our"
+myönnetään | granted | myöntää | Passive form: "fair enough, I admit it"
+jatketaanko | shall we continue | jatkaa | Passive "we" form + question suffix -ko
+ajattelen | I think | ajatella | Verb, 1st person singular
+paremmin | better |  | Comparative of hyvin "well"
+edessäni | in front of me | edessä | -ni "me"
+höyryävä | steaming | höyrytä | Present participle: "that is steaming"
+annos | portion, plate (of food)
+oletan | I assume | olettaa | Verb, 1st person singular
+ainakaan | at least (with a negative) |  | "ei ainakaan" = at least not
+lokalisoitavaa | to localise | lokalisoida | Partitive of a participle: "nothing to localise"
+
+--- spoken words ---
+julkasija < julkaisija | publisher | julkaisija | ai before s often becomes a in speech
+haluu < haluaa | wants | haluta | In speech -uaa becomes a long -uu
+sellasinaan < sellaisinaan | as they are | sellainen | ai before s often becomes a in speech
+tarvikaan < tarvitsekaan | have to (at all) | tarvita | Spoken form of tarvita
+kääntyy < kääntyä | to translate | kääntyä | In speech -yä becomes a long -yy
+muotoo < muotoa | form | muoto | In speech -oa becomes a long -oo
+sanoo < sanoa | to say | sanoa | In speech -oa becomes a long -oo
+jollain < jollakin | with something | jokin | Speech drops the -kin
+puoliso | partner |  | Speech says "mun puoliso" instead of "puolisoni"
+sano < sanoi | said | sanoa | Past tense: the final -i is dropped in speech
+sijottuu < sijoittuu | is set | sijoittua | oi before tt often becomes o in speech
+syö < syövät | eat | syödä | Speech uses the singular verb with plural subjects
+huoli | worry |  | Speech says "meiän suurin huoli" instead of the ending -mme
+jatketaanks < jatketaanko | shall we continue | jatkaa | Spoken question ending -ks

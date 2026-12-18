@@ -30,7 +30,6 @@ Elina: Ehkä myöhemmin. Mä katon ensin, onks mulla vielä nälkä.
 Tarjoilija: Selvä. Keitto tulee noin kymmenessä minuutissa.
 
 --- words ---
-tarjoilija | waiter, waitress |  | From tarjoilla "to serve"
 iltaa | evening | ilta | Partitive: "Hyvää iltaa!" = Good evening!
 oletteko | are you (polite) | olla | Polite "you" + question ending -ko
 tilaamaan | to order | tilata | MA-infinitive: "valmis tilaamaan" = ready to order
@@ -52,7 +51,6 @@ haluatteko | would you like | haluta | Polite "you" + question ending -ko
 jälkiruokaa | dessert | jälkiruoka | Partitive. jälki- "after" + ruoka "food"
 myöhemmin | later |  | Comparative of myöhään "late"
 katson | I'll see | katsoa | Verb, 1st person singular
-nälkä | hunger |  | "minulla on nälkä" = I am hungry
 tulee | comes | tulla | Verb, 3rd person singular
 kymmenessä | in ten | kymmenen | Inessive, agrees with "minuutissa"
 minuutissa | minutes | minuutti | Inessive: "within". Consonant change tt → t

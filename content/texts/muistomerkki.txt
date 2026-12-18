@@ -34,7 +34,6 @@ siirtää | to move |  | Basic infinitive
 kauppaneuvoksen | the businessman's | kauppaneuvos | Genitive. An honorary title given by the President to business leaders
 patsaan | statue | patsas | Accusative
 varastoon | into storage | varasto | Illative
-historian | of history | historia | Genitive
 pyyhkimistä | erasing, wiping out | pyyhkiminen | Partitive. Noun made from pyyhkiä "to wipe"
 lauri | Lauri | Lauri | A man's name
 patsas | a statue

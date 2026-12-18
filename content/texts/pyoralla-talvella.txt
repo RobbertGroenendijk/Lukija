@@ -1,0 +1,41 @@
+title: Pyörällä talvella
+subtitle: By bike in winter
+level: A2
+type: story
+topics: freetime, nature
+cover: pyoralla-talvella
+written by: ai
+translated by: ai
+
+--- text ---
+Hollannissa kaikki ajavat pyörällä. Siksi Robbert ajaa pyörällä myös Helsingissä, vaikka on talvi. Gauthier menee aina raitiovaunulla.
+
+Eräänä perjantaina satoi paljon lunta. Gauthier odotti ravintolassa puoli tuntia. Lopulta ovi aukesi, ja sisään tuli lumiukko. Se oli Robbert.
+
+– Pyörä on hyvä, mutta lumi ei ole, Robbert sanoi.
+
+Tarjoilija toi hänelle heti kuumaa teetä. Hänen ei tarvinnut edes tilata voikanaa. Se oli jo pöydässä.
+
+--- words ---
+hollannissa | in the Netherlands | Hollanti | Inessive. Hollanti is the everyday name for the Netherlands
+ajavat | ride | ajaa | Verb, 3rd person plural: "ajaa pyörällä" = to cycle
+pyörällä | by bike | pyörä | Adessive: the means of transport
+ajaa | rides |  | Verb, 3rd person singular
+talvi | winter
+raitiovaunulla | by tram | raitiovaunu | Adessive: the means of transport. The everyday word is ratikka
+perjantaina | on Friday | perjantai | Essive: used for days of the week
+satoi | fell (rain, snow) | sataa | Past tense: "satoi lunta" = it snowed
+odotti | waited | odottaa | Past tense, 3rd person singular
+tuntia | hour | tunti | Partitive after "puoli"
+ovi | door
+aukesi | opened | aueta | Past tense: the door opened (by itself)
+sisään | in, inside |  | Direction: "tuli sisään" = came in
+tuli | came | tulla | Past tense, 3rd person singular
+lumiukko | snowman |  | lumi "snow" + ukko "old man"
+pyörä | bike |  | Also "wheel"
+lumi | snow |  | Its partitive is "lunta"
+hänelle | (to) him | hän | Allative: "to him, to her"
+kuumaa | hot | kuuma | Partitive, agrees with "teetä"
+tarvinnut | needed | tarvita | "ei tarvinnut" = did not need. Negative past tense
+tilata | to order |  | Basic infinitive
+pöydässä | on the table | pöytä | Inessive: food that is served is "in" the table. Consonant change t → d

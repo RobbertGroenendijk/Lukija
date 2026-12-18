@@ -26,7 +26,6 @@ jännitti | was nervous | jännittää | Past tense. "minua jännitti" = I was n
 toimistolla | at the office | toimisto | Adessive
 esihenkilö | the manager |  | The modern gender-neutral word for "supervisor"
 näytti | showed | näyttää | Past tense, 3rd person singular
-minulle | to me | minä | Allative
 työpaikan | the workplace | työpaikka | Accusative. työ "work" + paikka "place"
 esitteli | introduced | esitellä | Past tense, 3rd person singular
 työkaverit | the colleagues | työkaveri | Nominative plural. työ "work" + kaveri "mate"
@@ -41,11 +40,9 @@ toiminut | work(ed) | toimia | Past participle: "ei toiminut" = did not work
 istuin | I sat | istua | Past tense, 1st person singular
 väärässä | in the wrong | väärä | Inessive, agrees with "kokouksessa"
 kokouksessa | meeting | kokous | Inessive
-puoli | half |  | "puoli tuntia" = half an hour
 tuntia | hour | tunti | Partitive
 lounaalla | at lunch | lounas | Adessive
 nauroimme | we laughed | nauraa | Past tense, 1st person plural
 asialle | about it | asia | Allative: "nauraa jollekin" = to laugh at something
-yhdessä | together |  | Adverb
 lähdin | I left | lähteä | Past tense, 1st person singular. Consonant change t → d
 muistan | I (will) remember | muistaa | Verb, 1st person singular. Finnish has no separate future tense

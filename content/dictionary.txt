@@ -12,6 +12,7 @@ aino | Aino | Aino | A woman's name
 alkaa | begins |  | Verb, 3rd person singular
 alkoi | began | alkaa | Past tense, 3rd person singular
 aluksi | at first |  | Adverb
+annosta | portions, plates | annos | Partitive after a number: "kaksi annosta" = two plates
 antti | Antti | Antti | A man's name
 asiakas | customer
 astetta | degrees | aste | Partitive singular after a number
@@ -19,8 +20,10 @@ asukkaat | the residents | asukas | Nominative plural. From asua "to live"
 asun | I live | asua | Verb, 1st person singular
 aurinko | the sun
 auttaa | to help |  | Basic infinitive
+bikash | Bikash | Bikash | A Nepalese man's name
 bussilla | by bus | bussi | Adessive: the means of transport
 edellyttää | requires |  | Verb, 3rd person singular
+edes | even |  | "ei edes" = not even
 edessä | in front of |  | Postposition after a genitive
 ehdotan | I suggest | ehdottaa | Verb, 1st person singular
 ehkä | maybe |  | Adverb
@@ -34,23 +37,31 @@ elää | lives |  | Verb, 3rd person singular
 emme | we do not | ei | Negative verb, 1st person plural
 en | I do not | ei | Negative verb, 1st person singular
 enemmän | more |  | Comparative of paljon
+englanti | English |  | The language; also England
 ennen | before |  | Preposition, followed by partitive
 ensi | next |  | Never changes its form
 ensin | first |  | Adverb
 entä | what about, and |  | Introduces a question
 enää | any more |  | Used with a negation: "ei enää" = no longer
+eräänä | one (day, evening) | eräs | Essive, used with times: "eräänä iltana" = one evening
 esimerkiksi | for example | esimerkki | Translative of esimerkki "example"; abbreviated esim.
 ettei | that … not | että + ei | Contraction of "että ei"
 että | that |  | Conjunction
 euroa | euros | euro | Partitive singular after a number
+gauthier | Gauthier | Gauthier | A French man's name, said roughly "go-tyee". Endings come after an apostrophe: Gauthier'n, Gauthier'lle
+hahmo | character |  | A person or creature in a game, story or film
+haluaa | wants | haluta | Verb, 3rd person singular
 halusi | wanted | haluta | Verb, past tense, 3rd person singular
 halusin | I wanted | haluta | Past tense, 1st person singular
 he | they |  | Pronoun, used for people
 hei | hi |  | Greeting
+helsingissä | in Helsinki | Helsinki | Inessive: "in"
 heti | immediately |  | Adverb
 hetkellä | moment | hetki | Adessive, used for time
+historian | of history | historia | Genitive
 hitaasti | slowly | hidas | Adverb (-sti), from hidas "slow"
 hoidat | you take care of | hoitaa | Verb, 2nd person singular. Consonant change t → d
+hollantilainen | Dutch, a Dutch person |  | From Hollanti "Holland". Nationalities are written with a small letter
 huokaisi | sighed | huokaista | Verb, past tense, 3rd person singular
 huolellisesti | carefully | huolellinen | Adverb (-sti)
 huomasi | noticed | huomata | Past tense, 3rd person singular
@@ -60,6 +71,7 @@ hyvä | good |  | Adjective
 hyvää | good | hyvä | Partitive, also used in greetings
 hän | he, she |  | The same word for both "he" and "she"
 hänen | his, her | hän | Genitive
+idea | idea
 illalla | in the evening | ilta | Adessive, used for time
 ilman | without |  | Preposition with the partitive
 iloinen | happy |  | Adjective
@@ -103,6 +115,8 @@ kaunis | beautiful |  | Adjective
 kaupunki | the city
 kello | clock; o'clock
 kertaa | times | kerta | Partitive singular after a number
+kertoi | told | kertoa | Past tense, 3rd person singular
+keskustelua | conversation | keskustelu | Partitive
 kiitos | thank you; please
 kipeä | sore |  | Adjective. Also "ill"
 kissa | cat
@@ -111,6 +125,7 @@ koko | the whole |  | Never changes its form
 kolme | three |  | Number
 koska | because |  | Conjunction
 koskaan | ever; never (with a negation) |  | Adverb
+koti | home
 kotiin | (to) home | koti | Illative: movement to
 kotona | at home | koti | Essive, a fixed form: "at home"
 kuin | than, as |  | Used in comparisons
@@ -119,6 +134,7 @@ kuitenkaan | however, though |  | Form of "kuitenkin" used with a negation
 kuitenkin | however |  | Adverb
 kuka | who |  | Question word
 kukaan | anyone |  | Used with a negation: "kukaan ei" = nobody
+kumpikaan | neither (of the two) |  | With a negative verb: "kumpikaan ei" = neither of them
 kun | when |  | Conjunction
 kunhan | as long as, once |  | Conjunction
 kunnolla | properly |  | Adverb
@@ -128,9 +144,13 @@ kuulostaa | sounds |  | Verb, 3rd person singular
 kyllä | yes
 kymmenen | ten |  | Number
 kyse | question, matter |  | "kyse on jostakin" = it is a matter of something
+kysyi | asked | kysyä | Past tense, 3rd person singular
+lause | sentence
 leipää | bread | leipä | Partitive: some bread
+liian | too |  | "liian kylmää" = too cold
 liisa | Liisa | Liisa | A woman's name
 lopulta | in the end, finally |  | Adverb
+lounaalla | at lunch | lounas | Adessive, used for meals
 luki | read | lukea | Past tense, 3rd person singular
 lunta | snow | lumi | Partitive (-ta)
 lähes | nearly |  | Adverb
@@ -142,14 +162,17 @@ me | we |  | Personal pronoun
 meidän | our; we | me | Genitive
 meistä | of us | me | Elative
 melkein | almost |  | Adverb
+menee | goes | mennä | Verb, 3rd person singular
 menen | I go | mennä | Verb, 1st person singular
 merkitty | marked | merkitä | Passive past participle: "on merkitty" = has been marked
+mielestään | in his or her opinion | mieli | "hänen mielestään" = in his or her opinion
 miksi | why |  | Question word
 mikä | what, which |  | Question word and relative pronoun
 millainen | what kind of |  | Question word
 milloin | when |  | Question word
 minua | me | minä | Partitive
 minulla | I have; on me | minä | Adessive: "minulla on" = I have
+minulle | to me | minä | Allative
 minun | my; I | minä | Genitive
 minusta | in my opinion | minä | Elative, literally "from me"
 minut | me | minä | Accusative
@@ -165,11 +188,13 @@ musta | black |  | Adjective
 mutta | but |  | Conjunction
 muutaman | a few | muutama | Accusative
 myydä | to sell |  | Basic infinitive
+myöhään | late |  | Adverb
 myönnän | I admit | myöntää | Verb, 1st person singular. Consonant change nt → nn
 myös | also |  | Adverb
 naapuri | neighbour
 ne | they, those |  | Pronoun, used for things
 neljä | four |  | Number
+nepalilaisessa | Nepalese | nepalilainen | Inessive, agrees with "ravintolassa"
 niinpä | exactly |  | Used to agree with someone
 niitä | them | ne | Partitive plural
 nimi | name
@@ -178,6 +203,7 @@ noora | Noora | Noora | A woman's name
 nukkuu | sleeps | nukkua | Verb, 3rd person singular
 nykyään | nowadays |  | Adverb
 nyt | now |  | Adverb
+nälkä | hunger |  | "minulla on nälkä" = I am hungry
 ole | be | olla | Negative form: "ei ole" = is not
 olen | I am; I have | olla | 1st person singular
 olet | you are; you have | olla | 2nd person singular
@@ -200,13 +226,19 @@ pekka | Pekka | Pekka | A man's name
 pieni | small |  | Adjective
 pitäisi | should | pitää | Conditional. The person is in the genitive
 punainen | red |  | Adjective
+puoli | half |  | "puoli tuntia" = half an hour
 päivä | day
 päivässä | a day, per day | päivä | Inessive
 päivää | days | päivä | Partitive singular after a number
 päätti | decided | päättää | Past tense, 3rd person singular
+päätöksiä | decisions | päätös | Partitive plural
+ravintolassa | at a restaurant | ravintola | Inessive: "in, at"
 riidat | quarrels | riita | Nominative plural. Consonant change t → d
 riikka | Riikka | Riikka | A woman's name
 riittää | is enough |  | Verb, 3rd person singular
+robbert | Robbert | Robbert | A Dutch man's name
+saanko | may I | saada | saan "I may" + question suffix -ko
+sai | got | saada | Past tense, 3rd person singular
 samaa | the same | sama | Partitive
 samalla | at the same time | sama | Adverb
 sanoi | said | sanoa | Past tense, 3rd person singular
@@ -234,21 +266,34 @@ sinä | you |  | Personal pronoun, informal singular
 sitten | then |  | Adverb
 sitä | it; that | se | Partitive
 sovittu | agreed | sopia | Passive past participle: "it's a deal"
+suomalainen | Finnish, a Finn |  | From Suomi "Finland"
+suomea | Finnish | suomi | Partitive: "puhua suomea" = to speak Finnish
+suomeen | to Finland | Suomi | Illative: "into, to"
+suoraan | straight |  | Adverb
+syövät | eat | syödä | Verb, 3rd person plural
+taas | again |  | Adverb
 tai | or |  | Conjunction
 takaisin | back |  | Adverb
 tapana | customary | tapa | Essive: "on tapana" = it is customary
 tapauksessa | case | tapaus | Inessive
+tarjoilija | waiter, waitress |  | From tarjoilla "to serve"
 te | you |  | Plural "you", also the polite form for one person
+teet | are you doing | tehdä | Verb, 2nd person singular
+teetä | tea | tee | Partitive: some tea
 tehdä | to do, to make |  | Basic infinitive
 tehtävät | the tasks | tehtävä | Plural object (nominative form)
 teillä | you (polite) have | te | Adessive: "teillä on" = you have
 tervetuloa | welcome |  | Literally something like "well come"
+tiedän | I know | tietää | Verb, 1st person singular. Consonant change t → d
 tietenkin | of course |  | Adverb
+tietysti | of course |  | Adverb
 timo | Timo | Timo | A man's name
 todella | really |  | Adverb
 todennäköisesti | probably | todennäköinen | Adverb (-sti)
+toi | brought | tuoda | Past tense, 3rd person singular
 toisaalta | on the other hand |  | Adverb
 toki | certainly, of course |  | Adverb
+tuletko | are you coming | tulla | Verb, 2nd person singular + question suffix -ko
 tulla | to come |  | Basic infinitive
 tuntui | felt | tuntua | Past tense, 3rd person singular
 tuskin | hardly |  | Adverb
@@ -257,10 +302,13 @@ työtä | work | työ | Partitive
 tämä | this |  | Pronoun
 tänään | today |  | Adverb
 tärkeintä | the most important thing | tärkein | Superlative in the partitive
+tärkeämpää | more important | tärkeä | Comparative, partitive
 tässä | here; in this | tämä | Inessive
 tätä | this | tämä | Partitive
 täällä | here |  | Adverb
 töihin | to work | työ | Plural illative
+töitä | work | työ | Partitive plural: "tehdä töitä" = to work
+uida | to swim |  | Basic infinitive
 ulkona | outside |  | Adverb
 usein | often |  | Adverb
 useita | several | usea | Partitive plural
@@ -282,13 +330,17 @@ viikossa | a week, per week | viikko | Inessive. Consonant change kk → k
 viimeinen | last |  | Adjective
 viisi | five |  | Number
 voi | can | voida | "ei voi" = cannot
+voikana | butter chicken |  | voi "butter" + kana "chicken": a mild, creamy tomato curry
+voikanaa | butter chicken | voikana | Partitive: "tilata voikanaa" = to order butter chicken. voi "butter" + kana "chicken": a mild, creamy tomato curry
 voin | I can | voida | Verb, 1st person singular
 vuoden | years | vuosi | Genitive singular after a number
 vuotta | years | vuosi | Partitive singular after a number
 vähän | a little |  | Adverb
 välissä | between |  | Postposition after a genitive
+välttämättä | necessarily |  | "ei välttämättä" = not necessarily
 väsynyt | tired |  | Adjective
 yhden | one | yksi | Accusative (-n)
+yhdessä | together |  | Adverb
 yhä | still; increasingly |  | Adverb
 yksi | one |  | Number
 yli | over, more than |  | Preposition
