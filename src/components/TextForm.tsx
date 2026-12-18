@@ -5,7 +5,9 @@ import { CEFR_INFO, CEFR_LEVELS, estimateCefr } from '../lib/readingLevel';
 import type { Cefr } from '../lib/readingLevel';
 import { CATEGORIES, categoryOf } from '../types';
 import type { Category, ReadingText } from '../types';
+import { useLeaveGuard } from '../lib/useLeaveGuard';
 import { BackBar } from './BackBar';
+import { LeaveDialog } from './LeaveDialog';
 import { Select } from './Select';
 
 interface Props {
@@ -24,8 +26,15 @@ export function TextForm({ text, backHref, onSave }: Props) {
   const [level, setLevel] = useState<Cefr | 'auto'>(text?.cefr ?? 'auto');
   const estimate = body.trim() ? estimateCefr(body, category) : null;
 
+  const dirty = text
+    ? title !== text.title || body !== text.body || category !== categoryOf(text) || level !== (text.cefr ?? 'auto')
+    : !!(title.trim() || body.trim());
+  const guard = useLeaveGuard(dirty);
+
   const save = (translate: boolean) => {
-    if (body.trim()) onSave({ title, body, category, cefr: level === 'auto' ? undefined : level }, translate);
+    if (!body.trim()) return;
+    guard.allowLeave();
+    onSave({ title, body, category, cefr: level === 'auto' ? undefined : level }, translate);
   };
   const submit = (e: FormEvent) => {
     e.preventDefault();
@@ -110,6 +119,7 @@ export function TextForm({ text, backHref, onSave }: Props) {
           </button>
         </div>
       </form>
+      <LeaveDialog open={guard.asking} onStay={guard.stay} onDiscard={guard.discard} />
     </main>
   );
 }

@@ -20,7 +20,8 @@ export type Priority = 'high' | 'low';
 
 export function lookupGlossary(word: string, glossary?: Glossary, source: 'glossary' | 'own' = 'glossary'): LookupResult | null {
   const entry = glossary?.[normalizeWord(word)];
-  return entry ? { word, ...entry, source } : null;
+  // An own translation can hold only a base form or a note so far: without a translation it isn't used yet.
+  return entry?.translation ? { word, ...entry, source } : null;
 }
 
 // ---- Cache --------------------------------------------------------------

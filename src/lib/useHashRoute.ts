@@ -23,11 +23,25 @@ function parse(hash: string): Route {
   return { name: 'library', category: 'all' };
 }
 
+/**
+ * A page with unsaved changes can hold back a change of address (e.g. the back button). It returns false to stay:
+ * the route then doesn't change, and the page puts its own address back.
+ */
+type LeaveGuard = (event: HashChangeEvent) => boolean;
+let leaveGuard: LeaveGuard | null = null;
+
+export function setLeaveGuard(guard: LeaveGuard | null) {
+  leaveGuard = guard;
+}
+
 /** Minimal hash router, so the browser / Android back button works. */
 export function useHashRoute(): [Route, (hash: string) => void] {
   const [route, setRoute] = useState(() => parse(window.location.hash));
   useEffect(() => {
-    const onChange = () => setRoute(parse(window.location.hash));
+    const onChange = (event: HashChangeEvent) => {
+      if (leaveGuard && !leaveGuard(event)) return;
+      setRoute(parse(window.location.hash));
+    };
     window.addEventListener('hashchange', onChange);
     return () => window.removeEventListener('hashchange', onChange);
   }, []);

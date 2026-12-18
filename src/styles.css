@@ -747,7 +747,9 @@ strong { font-weight: 700; }
 .gloss-progress { margin: 1rem 0; font-weight: 600; }
 .gloss-block { display: flex; flex-wrap: wrap; gap: 0.9rem 0.6rem; margin-bottom: 1.75rem; }
 .gloss-speaker { flex-basis: 100%; margin-bottom: -0.5rem; font-size: 0.9rem; font-weight: 600; color: var(--muted); }
+.gloss-extras-switch { margin-bottom: 0.5rem; border-bottom: none; }
 .gloss-cell { display: flex; flex-direction: column; gap: 0.25rem; max-width: 100%; }
+.gloss-cell label { display: flex; flex-direction: column; gap: 0.25rem; }
 .gloss-word { font-size: 1.15rem; white-space: pre-wrap; overflow-wrap: anywhere; }
 .gloss-word b { font-weight: 600; }
 .gloss-cell input {
@@ -761,7 +763,27 @@ strong { font-weight: 700; }
   color: var(--text);
   scroll-margin: 110px 0; /* keeps the field and its word clear of the top bar */
 }
-.gloss-cell.done input { background: var(--green-soft); }
+.gloss-cell.done input:not(.gloss-extra) { background: var(--green-soft); }
+/* Base form and note: smaller and quieter than the translation. */
+.gloss-cell input.gloss-extra { min-height: 36px; padding: 0.2rem 0.7rem; font-size: 0.9rem; }
+.gloss-cell input.gloss-extra::placeholder { color: var(--muted); opacity: 0.8; }
+
+/* ---- Dialog -------------------------------------------------------------------------------------------------------- */
+.dialog {
+  width: min(400px, calc(100vw - 2rem));
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
+}
+.dialog::backdrop { background: rgb(0 0 0 / 0.45); }
+.dialog-body { padding: 1.5rem; }
+.dialog h2 { margin: 0; font-size: 1.3rem; }
+.dialog p { margin: 0.4rem 0 1.4rem; color: var(--muted); }
+.dialog-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.6rem; }
+.button.danger { background: var(--red-soft); color: var(--red); }
+.button.danger:hover:not(:disabled) { background: color-mix(in srgb, var(--red-soft) 80%, var(--red)); }
 @media (max-width: 480px) {
   .reader-options.own { column-gap: 0.5rem; }
   .reader-options.own .button { padding: 0.2rem 0.4rem; }

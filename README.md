@@ -40,7 +40,8 @@ online when there is no internet connection.
 For a text you added, you can also type your own translation under each word (**Add your own translations** on the
 text's page, or **Save and add translations** when adding it). They are saved as you type, on this device. The
 toggle above the text then reads **My own / Online**; words you left empty are looked up online. A translation
-belongs to a word form, so it applies everywhere that form appears in the text.
+belongs to a word form, so it applies everywhere that form appears in the text. The **Base form and note** switch
+adds two smaller fields under each word, for the dictionary form and a note of your own; both show in the popup.
 
 ## Reading offline
 

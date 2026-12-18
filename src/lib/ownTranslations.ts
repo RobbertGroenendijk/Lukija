@@ -13,7 +13,7 @@ export function wordForms(body: string, category: Category): string[] {
 /** How many of the text's words have a translation. The glossary may also hold words since removed from the text. */
 export function countTranslated(body: string, category: Category, glossary: Glossary | undefined) {
   const forms = wordForms(body, category);
-  return { done: forms.filter((f) => glossary?.[f]).length, total: forms.length };
+  return { done: forms.filter((f) => glossary?.[f]?.translation).length, total: forms.length };
 }
 
 /** One word of the text, with the punctuation that belongs to it. */

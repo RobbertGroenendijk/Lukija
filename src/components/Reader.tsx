@@ -69,7 +69,7 @@ export function Reader({ text, popupParts, onlineOnly = false, connected = true,
 
   useEffect(() => {
     // Words covered by the built-in glossary never need an online lookup.
-    const toFetch = words.filter((w) => !glossary?.[normalizeWord(w)]);
+    const toFetch = words.filter((w) => !glossary?.[normalizeWord(w)]?.translation);
     setProgress(null);
     if (!connected) return;
     const controller = new AbortController();
