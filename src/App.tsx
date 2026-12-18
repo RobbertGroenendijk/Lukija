@@ -24,6 +24,8 @@ export default function App() {
   const [onlineOnly, setOnlineOnly] = useStoredState('lukija.onlineOnly', false);
   // Own texts remember their choice separately: there it is between the user's translations and online ones.
   const [ownOnline, setOwnOnline] = useStoredState('lukija.ownTextsOnline', false);
+  // Most readers never need to switch between offline and online translations: the switch is shown on request.
+  const [sourceSwitch, setSourceSwitch] = useStoredState('lukija.sourceSwitch', false);
   const connected = useOnlineStatus();
   const [autoDownload, setAutoDownload] = useStoredState('lukija.autoDownload', false);
   useEffect(() => {
@@ -96,6 +98,8 @@ export default function App() {
         }}
         online={onlineOnly}
         onOnline={setOnlineOnly}
+        sourceSwitch={sourceSwitch}
+        onSourceSwitch={setSourceSwitch}
         register={register}
         onRegister={setRegister}
       />
@@ -108,8 +112,10 @@ export default function App() {
         own={own}
         backHref={libraryHash.current}
         popupParts={popupParts}
-        onlineOnly={own ? ownOnline : onlineOnly}
+        // Without the switch, own texts always start from the reader's own translations.
+        onlineOnly={own ? sourceSwitch && ownOnline : onlineOnly}
         onOnlineOnly={own ? setOwnOnline : setOnlineOnly}
+        sourceSwitch={sourceSwitch}
         connected={connected}
         register={register}
         onRegister={setRegister}

@@ -14,5 +14,5 @@ interface Props {
 
 /** Switches a conversation between written and spoken Finnish. */
 export function RegisterToggle(props: Props) {
-  return <SegmentedToggle label="Language style" options={OPTIONS} {...props} />;
+  return <SegmentedToggle label="Language style" options={OPTIONS} compact {...props} />;
 }

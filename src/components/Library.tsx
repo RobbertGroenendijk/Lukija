@@ -8,8 +8,9 @@ import { CEFR_INFO, CEFR_LEVELS, cefrRank } from '../lib/readingLevel';
 import type { Cefr } from '../lib/readingLevel';
 import { useStoredState } from '../lib/useStoredState';
 import { Cover } from './Cover';
-import { EditLink } from './EditLink';
+import { CardMenu } from './CardMenu';
 import { LevelBadges } from './LevelBadges';
+import { MadeByBadge } from './MadeByBadge';
 import { LibraryFilters } from './LibraryFilters';
 import { OfflineButton } from './OfflineButton';
 
@@ -50,31 +51,12 @@ function TextCard({ text, featured, read, onDelete }: { text: TextMeta; featured
           {text.subtitle && <span className="card-subtitle">{text.subtitle}</span>}
           <span className="card-meta">
             <span>{text.words} words</span>
-            <span className="card-level"><LevelBadges text={text} /></span>
+            <span className="card-level"><MadeByBadge text={text} /><LevelBadges text={text} /></span>
           </span>
         </span>
       </a>
       {!text.custom && <OfflineButton id={text.id} title={text.title} compact />}
-      {onDelete && (
-        <div className="card-actions">
-          <EditLink id={text.id} title={text.title} />
-          <button
-            className="icon-button card-delete"
-            aria-label={`Delete "${text.title}"`}
-            title="Delete"
-            onClick={() => {
-              if (confirm(`Delete "${text.title}"?`)) onDelete();
-            }}
-          >
-            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
-              <path
-                d="M4 7h16M9.500 7V4.500h5V7M6.500 7l.8 12.500h9.400L17.500 7M10.300 11v5M13.700 11v5"
-                fill="none" stroke="currentColor" strokeWidth="1.800" strokeLinecap="round" strokeLinejoin="round"
-              />
-            </svg>
-          </button>
-        </div>
-      )}
+      {onDelete && <CardMenu id={text.id} title={text.title} onDelete={onDelete} />}
     </li>
   );
 }

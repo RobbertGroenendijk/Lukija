@@ -4,6 +4,8 @@ level: A1
 type: conversation
 topics: culture
 cover: kirjastossa
+written by: ai
+translated by: ai
 
 --- text ---
 Asiakas: Hei! Onko teillä kirjoja helpolla suomella?

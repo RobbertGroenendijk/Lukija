@@ -4,6 +4,8 @@ level: B1
 type: conversation
 topics: travel
 cover: kadonnut-matkalaukku
+written by: ai
+translated by: ai
 
 --- text ---
 Virkailija: Hei, miten voin auttaa?

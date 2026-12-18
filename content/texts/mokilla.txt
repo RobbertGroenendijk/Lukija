@@ -4,6 +4,8 @@ level: A2
 type: story
 topics: nature, family
 cover: mokilla
+written by: ai
+translated by: ai
 
 --- text ---
 Kesällä perheemme lähtee aina mökille. Mökki sijaitsee järven rannalla, keskellä metsää. Siellä ei ole sähköä eikä juoksevaa vettä, mutta se ei haittaa.

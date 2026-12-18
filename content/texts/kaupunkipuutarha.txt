@@ -4,6 +4,8 @@ level: B2
 type: story
 topics: nature, home
 cover: kaupunkipuutarha
+written by: ai
+translated by: ai
 
 --- text ---
 Vielä muutama vuosi sitten kerrostalojen välissä oli pelkkä autio parkkipaikka. Kukaan ei viihtynyt siellä, ja roskat kerääntyivät aidan viereen. Kun kaupunki suunnitteli paikalle uutta pysäköintihallia, asukkaat päättivät ehdottaa jotain aivan muuta.

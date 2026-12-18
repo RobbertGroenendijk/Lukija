@@ -4,6 +4,8 @@ level: C2
 type: conversation
 topics: ideas, culture
 cover: tekoaly-ja-luovuus
+written by: ai
+translated by: ai
 
 --- text ---
 Toimittaja: Väitöskirjassanne esitätte, ettei tekoälyä tulisi kutsua luovaksi. Eikö kyse ole lopulta pelkästä määritelmästä?

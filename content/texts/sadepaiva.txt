@@ -4,6 +4,8 @@ level: A2
 type: story
 topics: home
 cover: sadepaiva
+written by: ai
+translated by: ai
 
 --- text ---
 Lauantaina satoi koko päivän. Elina aikoi mennä torille, mutta hän päätti jäädä kotiin.

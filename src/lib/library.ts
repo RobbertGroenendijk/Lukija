@@ -20,6 +20,7 @@ export function metaOf(text: ReadingText): TextMeta {
     language: text.language,
     category,
     topics: [],
+    madeBy: { text: 'human', translations: 'human' },
     words: wordsOf(tokenize(text.body, category)).length,
     custom: true,
   };

@@ -4,6 +4,8 @@ level: A1
 type: conversation
 topics: freetime
 cover: puhelimessa
+written by: ai
+translated by: ai
 
 --- text ---
 Liisa: Hei, Ville! Mitä kuuluu?

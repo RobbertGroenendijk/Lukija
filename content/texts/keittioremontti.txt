@@ -4,6 +4,8 @@ level: B2
 type: conversation
 topics: home
 cover: keittioremontti
+written by: ai
+translated by: ai
 
 --- text ---
 Outi: Olen miettinyt, että meidän pitäisi vihdoin remontoida keittiö. Kaapit ovat peräisin 80-luvulta.

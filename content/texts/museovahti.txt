@@ -4,6 +4,8 @@ level: C2
 type: story
 topics: culture, work
 cover: museovahti
+written by: ai
+translated by: ai
 
 --- text ---
 Museovahti Aarne on viettänyt saman maalauksen äärellä enemmän aikaa kuin kukaan muu, taiteilija itse mukaan lukien. Kävijät viipyvät teoksen edessä keskimäärin puoli minuuttia, josta valtaosa kuluu nimilapun tavaamiseen.

@@ -4,6 +4,8 @@ level: B2
 type: conversation
 topics: home, family
 cover: muutto-maalle
+written by: ai
+translated by: ai
 
 --- text ---
 Jenna: Kuulin, että aiotte myydä asuntonne ja muuttaa maalle. Pitääkö se paikkansa?

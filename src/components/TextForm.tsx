@@ -7,7 +7,7 @@ import { CATEGORIES, categoryOf } from '../types';
 import type { Category, ReadingText } from '../types';
 import { useLeaveGuard } from '../lib/useLeaveGuard';
 import { BackBar } from './BackBar';
-import { LeaveDialog } from './LeaveDialog';
+import { ConfirmDialog } from './ConfirmDialog';
 import { Select } from './Select';
 
 interface Props {
@@ -119,7 +119,15 @@ export function TextForm({ text, backHref, onSave }: Props) {
           </button>
         </div>
       </form>
-      <LeaveDialog open={guard.asking} onStay={guard.stay} onDiscard={guard.discard} />
+      <ConfirmDialog
+        open={guard.asking}
+        title="Leave without saving?"
+        text="Your changes to this text will be lost."
+        confirmLabel="Discard changes"
+        cancelLabel="Keep editing"
+        onConfirm={guard.discard}
+        onCancel={guard.stay}
+      />
     </main>
   );
 }

@@ -4,6 +4,8 @@ level: A1
 type: conversation
 topics: freetime, food
 cover: kylassa
+written by: ai
+translated by: ai
 
 --- text ---
 Mari: Hei, Liisa! Tervetuloa!

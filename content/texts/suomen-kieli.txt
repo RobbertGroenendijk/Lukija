@@ -4,6 +4,8 @@ level: B1
 type: story
 topics: culture
 cover: suomen-kieli
+written by: ai
+translated by: ai
 
 --- text ---
 Suomen kieli kuuluu uralilaisiin kieliin. Se ei ole sukua ruotsille eikä venäjälle, vaikka niitä puhutaan lähellä.

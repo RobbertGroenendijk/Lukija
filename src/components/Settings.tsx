@@ -33,6 +33,8 @@ interface Props {
   onAutoDownload: (auto: boolean) => void;
   online: boolean;
   onOnline: (online: boolean) => void;
+  sourceSwitch: boolean;
+  onSourceSwitch: (show: boolean) => void;
   register: Register;
   onRegister: (register: Register) => void;
 }
@@ -124,19 +126,35 @@ export function Settings(props: Props) {
 
       <section className="settings-section">
         <h2>Reading</h2>
-        <p className="muted">You can also change these while reading a text.</p>
-        <SegmentedToggle
-          label="Translations in the sample texts"
-          value={props.online ? 'online' : 'offline'}
-          onChange={(v) => props.onOnline(v === 'online')}
-          options={[{ value: 'offline', label: 'Offline' }, { value: 'online', label: 'Online' }]}
-        />
+        <p className="muted">The language style can also be changed while reading a conversation.</p>
         <SegmentedToggle
           label="Language style in conversations"
           value={props.register}
           onChange={props.onRegister}
           options={[{ value: 'written', label: 'Written' }, { value: 'spoken', label: 'Spoken' }]}
         />
+        <SegmentedToggle
+          label="Translations in the sample texts"
+          value={props.online ? 'online' : 'offline'}
+          onChange={(v) => props.onOnline(v === 'online')}
+          options={[
+            { value: 'offline', label: 'Offline', title: "Each text's built-in glossary. Works without internet" },
+            { value: 'online', label: 'Online', title: 'Wiktionary, or machine translation for words it lacks. Needs internet' },
+          ]}
+        />
+        <label className="switch-row">
+          <span>
+            <span className="switch-label">Translations switch on texts</span>
+            <span className="field-help">Switch between offline and online translations while reading, next to the title</span>
+          </span>
+          <input
+            type="checkbox"
+            role="switch"
+            className="switch"
+            checked={props.sourceSwitch}
+            onChange={(e) => props.onSourceSwitch(e.target.checked)}
+          />
+        </label>
       </section>
 
     </main>

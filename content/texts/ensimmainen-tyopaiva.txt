@@ -4,6 +4,8 @@ level: A2
 type: story
 topics: work
 cover: ensimmainen-tyopaiva
+written by: ai
+translated by: ai
 
 --- text ---
 Viime maanantaina aloitin uudessa työssä. Heräsin aikaisin, koska minua jännitti.

@@ -4,6 +4,8 @@ level: C1
 type: story
 topics: travel, ideas
 cover: viimeinen-lossi
+written by: ai
+translated by: ai
 
 --- text ---
 Lossikuski Veikko on kuljettanut autoja salmen yli jo kolmenkymmenen vuoden ajan. Ensi keväänä valmistuu silta, ja lossi käy tarpeettomaksi.

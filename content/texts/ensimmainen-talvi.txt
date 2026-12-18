@@ -4,6 +4,8 @@ level: B1
 type: story
 topics: nature
 cover: ensimmainen-talvi
+written by: ai
+translated by: ai
 
 --- text ---
 Kun Diego muutti Espanjasta Ouluun, hän ei tiennyt paljon Suomen talvesta. Ystävät varoittivat häntä pimeydestä ja kylmyydestä, mutta hän ajatteli, ettei se voisi olla niin paha.

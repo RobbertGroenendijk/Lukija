@@ -4,6 +4,8 @@ level: A1
 type: conversation
 topics: travel
 cover: bussissa
+written by: ai
+translated by: ai
 
 --- text ---
 Matkustaja: Anteeksi, meneekö tämä bussi keskustaan?

@@ -3,7 +3,7 @@ import { setLeaveGuard } from './useHashRoute';
 
 /**
  * Holds the reader back from leaving a page with unsaved changes: links in the app and the back button ask
- * first (see LeaveDialog), and closing the tab or reloading gets the browser's own warning.
+ * first (TextForm shows a ConfirmDialog), and closing the tab or reloading gets the browser's own warning.
  */
 export function useLeaveGuard(dirty: boolean) {
   /** What leaving does, once the reader confirms. Null while nobody is trying to leave. */

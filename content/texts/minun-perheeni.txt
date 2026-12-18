@@ -4,6 +4,8 @@ level: A1
 type: story
 topics: family
 cover: minun-perheeni
+written by: ai
+translated by: ai
 
 --- text ---
 Minun nimeni on Emma. Olen kymmenen vuotta vanha. Minulla on äiti, isä ja pikkuveli.

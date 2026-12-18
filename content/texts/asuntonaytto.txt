@@ -4,6 +4,8 @@ level: B1
 type: conversation
 topics: home
 cover: asuntonaytto
+written by: ai
+translated by: ai
 
 --- text ---
 Vuokranantaja: Tervetuloa katsomaan asuntoa! Tässä on olohuone ja keittiö.

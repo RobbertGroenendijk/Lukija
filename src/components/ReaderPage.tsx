@@ -9,10 +9,11 @@ import { Cover } from './Cover';
 import { EditLink } from './EditLink';
 import { settingsIcon } from './icons';
 import { LevelBadges } from './LevelBadges';
+import { MadeByBadge } from './MadeByBadge';
 import { OfflineButton } from './OfflineButton';
 import { Reader } from './Reader';
 import { RegisterToggle } from './RegisterToggle';
-import { SourceToggle } from './SourceToggle';
+import { SourceToggle, unavailableMessage } from './SourceToggle';
 
 interface Props {
   /** Undefined when there is no text with this address. */
@@ -23,6 +24,8 @@ interface Props {
   popupParts: PopupParts;
   onlineOnly: boolean;
   onOnlineOnly: (online: boolean) => void;
+  /** Show the switch between offline and online translations (a setting, off by default). */
+  sourceSwitch: boolean;
   connected: boolean;
   register: Register;
   onRegister: (register: Register) => void;
@@ -53,6 +56,9 @@ export function ReaderPage(props: Props) {
   const ownWords = own && countTranslated(own.body, meta.category, own.glossary);
   const hasGlossary = ownWords ? ownWords.done > 0 : !!content?.glossary;
   const useOnline = !hasGlossary || (props.onlineOnly && connected);
+  // Without the switch, only say something when there are no translations at all.
+  const message = props.sourceSwitch || (!hasGlossary && !connected) ? unavailableMessage(!!own, hasGlossary, connected) : null;
+  const showToggles = !!content && (!!content.spoken || props.sourceSwitch);
 
   return (
     <main className="page sheet">
@@ -64,29 +70,34 @@ export function ReaderPage(props: Props) {
       </BackBar>
       <header className="reader-head">
         <div className="reader-cover"><Cover text={meta} /></div>
+        {/* A grid: the switches sit next to the title, or on a phone below the badges (see .reader-head). */}
         <h1 lang={meta.language}>{meta.title}</h1>
+        {!own && <OfflineButton id={meta.id} title={meta.title} compact />}
+        {content && showToggles && (
+          <div className="reader-toggles">
+            {content.spoken && <RegisterToggle value={register} onChange={props.onRegister} />}
+            {props.sourceSwitch && (
+              <SourceToggle
+                own={!!own}
+                online={useOnline}
+                onChange={props.onOnlineOnly}
+                offlineAvailable={hasGlossary}
+                onlineAvailable={connected}
+              />
+            )}
+          </div>
+        )}
         {meta.subtitle && <p className="reader-subtitle">{meta.subtitle}</p>}
         <p className="reader-level">
+          <MadeByBadge text={meta} />
           <LevelBadges text={meta} />
           {meta.topics.length > 0 && <span className="reader-topics">{meta.topics.map((t) => TOPICS[t]).join(' · ')}</span>}
         </p>
-        {!own && <OfflineButton id={meta.id} title={meta.title} />}
-        {content && (
-          <div className={own ? 'reader-options own' : 'reader-options'}>
-            {content.spoken && <RegisterToggle value={register} onChange={props.onRegister} />}
-            <SourceToggle
-              own={!!own}
-              online={useOnline}
-              onChange={props.onOnlineOnly}
-              offlineAvailable={hasGlossary}
-              onlineAvailable={connected}
-            />
-            {own && ownWords && (
-              <a className="button" href={`#/words/${encodeURIComponent(own.id)}`}>
-                {ownWords.done ? `Edit translations (${ownWords.done}\u00a0of\u00a0${ownWords.total})` : 'Add your own translations'}
-              </a>
-            )}
-          </div>
+        {content && <p className="source-message" role="status">{message}</p>}
+        {own && ownWords && (
+          <a className="button reader-own-words" href={`#/words/${encodeURIComponent(own.id)}`}>
+            {ownWords.done ? `Edit translations (${ownWords.done}\u00a0of\u00a0${ownWords.total})` : 'Add your own translations'}
+          </a>
         )}
       </header>
 

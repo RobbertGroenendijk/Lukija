@@ -4,6 +4,8 @@ level: C2
 type: story
 topics: ideas
 cover: kartanpiirtaja
+written by: ai
+translated by: ai
 
 --- text ---
 Vanhan tarinan mukaan muuan kartanpiirtäjä sai tehtäväkseen laatia valtakunnasta kartan, josta ei puuttuisi mitään. Hän ryhtyi työhön tunnontarkasti, mutta mitä yksityiskohtaisemmaksi kartta kävi, sitä vaikeampaa sitä oli lukea. Lopulta arkki oli yhtä laaja kuin maa, jota sen oli määrä kuvata.

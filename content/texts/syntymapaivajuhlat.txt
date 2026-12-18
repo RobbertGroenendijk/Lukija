@@ -4,6 +4,8 @@ level: A2
 type: conversation
 topics: freetime
 cover: syntymapaivajuhlat
+written by: ai
+translated by: ai
 
 --- text ---
 Noora: Minulla on lauantaina syntymäpäivä. Haluatko tulla juhliin?

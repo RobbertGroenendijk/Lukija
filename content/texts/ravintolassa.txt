@@ -4,6 +4,8 @@ level: A2
 type: conversation
 topics: food
 cover: ravintolassa
+written by: ai
+translated by: ai
 
 --- text ---
 Tarjoilija: Hyvää iltaa! Oletteko valmis tilaamaan?

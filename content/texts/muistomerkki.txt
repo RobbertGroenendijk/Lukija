@@ -4,6 +4,8 @@ level: C2
 type: conversation
 topics: ideas, culture
 cover: muistomerkki
+written by: ai
+translated by: ai
 
 --- text ---
 Kaisa: Kaupunki aikoo siirtää kauppaneuvoksen patsaan varastoon. Eikö se ole historian pyyhkimistä?

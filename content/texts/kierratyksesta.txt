@@ -4,6 +4,8 @@ level: B2
 type: conversation
 topics: ideas, home
 cover: kierratyksesta
+written by: ai
+translated by: ai
 
 --- text ---
 Leena: Miksi tämä jogurttipurkki on sekajätteessä? Sehän on muovia.

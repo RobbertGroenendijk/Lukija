@@ -4,6 +4,8 @@ level: B1
 type: conversation
 topics: health
 cover: laakarissa
+written by: ai
+translated by: ai
 
 --- text ---
 Lääkäri: Päivää. Mikä teitä vaivaa?

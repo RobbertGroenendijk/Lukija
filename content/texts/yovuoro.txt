@@ -4,6 +4,8 @@ level: B2
 type: story
 topics: work, health
 cover: yovuoro
+written by: ai
+translated by: ai
 
 --- text ---
 Kun kaupunki hiljenee, Saaran työpäivä alkaa. Hän on työskennellyt sairaalan yövuorossa jo kymmenen vuotta, eikä hän vaihtaisi sitä päivätyöhön.

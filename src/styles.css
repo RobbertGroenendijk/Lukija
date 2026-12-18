@@ -18,6 +18,10 @@
   --orange-soft: #fff0d9;
   --red: #b8322a;
   --red-soft: #fde6e3;
+  --ai: #6236c9;
+  --ai-soft: #ede7fb;
+  --human: #0b6f7a;
+  --human-soft: #dcf1f3;
   --radius: 22px;
   --radius-small: 14px;
   --radius-pill: 999px;
@@ -47,6 +51,10 @@
   --orange-soft: #3d3322;
   --red: #ff9c92;
   --red-soft: #432b29;
+  --ai: #c3b1f7;
+  --ai-soft: #352f45;
+  --human: #84d3db;
+  --human-soft: #233a3d;
 }
 
 * { box-sizing: border-box; }
@@ -269,12 +277,7 @@ strong { font-weight: 700; }
   font-size: 0.85rem;
   color: var(--muted);
 }
-.card-level { display: inline-flex; gap: 0.35rem; }
-/* Edit and delete, next to the user's own texts. */
-.card-actions { display: flex; flex-direction: column; gap: 0.5rem; }
-.card-actions .icon-button { color: var(--muted); }
-.card-actions .icon-button:hover { color: var(--accent); }
-.card-actions .card-delete:hover { background: var(--red-soft); color: var(--red); }
+.card-level { display: inline-flex; align-items: center; gap: 0.35rem; }
 
 /* Large card: the picture on top, the text below it at the same width. */
 .cards-featured { grid-template-columns: minmax(0, 560px); }
@@ -286,6 +289,7 @@ strong { font-weight: 700; }
 /* ---- Level badges ---------------------------------------------------------------- */
 .badge {
   display: inline-block;
+  white-space: nowrap;
   padding: 0.1rem 0.5rem;
   border-radius: var(--radius-pill);
   font-size: 0.78rem;
@@ -296,6 +300,19 @@ strong { font-weight: 700; }
 .badge-advanced { background: var(--red-soft); color: var(--red); }
 /* The broad group next to the level is plain text. */
 .badge:not(.badge-cefr) { padding-left: 0; padding-right: 0; background: none; }
+
+/* ---- Made by AI or by a person ------------------------------------------------------ */
+.made-by { display: inline-flex; align-items: center; gap: 0.2rem; }
+.made-by-face {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+}
+.made-by-ai { background: var(--ai-soft); color: var(--ai); }
+.made-by-human { background: var(--human-soft); color: var(--human); }
 
 /* ---- Level filter and guide --------------------------------------------------------- */
 .level-filter { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.25rem; }
@@ -404,8 +421,55 @@ strong { font-weight: 700; }
 /* ---- Reader header ------------------------------------------------------------------------ */
 .reader-cover { height: 280px; margin-bottom: 1.5rem; border-radius: var(--radius); overflow: hidden; }
 .reader-subtitle { margin: 0.2rem 0 0; font-size: 1.05rem; color: var(--muted); }
-.reader-level { display: flex; align-items: center; gap: 0.5rem; margin: 0.7rem 0 0; }
-.reader-options { display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin-top: 1.25rem; }
+.reader-level { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.5rem; margin: 0.7rem 0 0; }
+/*
+ * The title with the switches and the download button on its right. On a phone the switches go below the badges,
+ * so a long title keeps its room.
+ */
+.reader-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  grid-template-areas:
+    'cover cover cover'
+    'title toggles download'
+    'subtitle subtitle subtitle'
+    'level level level'
+    'message message message'
+    'own own own';
+  align-items: center;
+  column-gap: 0.75rem;
+}
+.reader-head > * { min-width: 0; }
+.reader-cover { grid-area: cover; }
+.reader-head h1 { grid-area: title; }
+.reader-head .reader-toggles { grid-area: toggles; }
+.reader-head .offline.compact { grid-area: download; margin: 0 -0.5rem 0 -0.25rem; }
+.reader-subtitle { grid-area: subtitle; }
+.reader-level { grid-area: level; }
+.reader-head .source-message { grid-area: message; }
+.reader-own-words { grid-area: own; justify-self: start; }
+.reader-toggles { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.5rem; }
+@media (min-width: 641px) {
+  /* Own texts have no download button: the switches take its place. */
+  .reader-head:not(:has(> .offline)) .reader-toggles { grid-column: 2 / 4; }
+  /* Without switches, the title has their room. */
+  .reader-head:not(:has(> .reader-toggles)) h1 { grid-column: 1 / 3; }
+}
+@media (max-width: 640px) {
+  .reader-head {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      'cover cover'
+      'title download'
+      'subtitle subtitle'
+      'level level'
+      'toggles toggles'
+      'message message'
+      'own own';
+  }
+  .reader-head .reader-toggles { justify-content: flex-start; margin-top: 0.9rem; }
+}
+.reader-own-words { margin-top: 0.9rem; }
 
 .segmented-field { display: flex; flex-direction: column; gap: 0.35rem; margin-bottom: 0.6rem; }
 .segmented-label { font-size: 0.85rem; font-weight: 600; color: var(--muted); }
@@ -431,19 +495,11 @@ strong { font-weight: 700; }
 .segmented-option.active,
 .segmented-option.active:hover:not(:disabled) { background: var(--accent); color: var(--accent-contrast); }
 .segmented-option:disabled { opacity: 0.45; cursor: not-allowed; }
-/* Own texts: the toggle on the left, the button for the user's translations level with it on the right. */
-.reader-options.own { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0 0.75rem; }
-.reader-options.own .source-message { grid-column: 1 / -1; }
-.reader-options.own .button {
-  grid-area: 1 / 2;
-  align-self: end;
-  justify-self: end;
-  margin-bottom: 0.6rem;
-  padding: 0.2rem 0.9rem;
-  line-height: 1.2;
-  text-align: center;
-}
-.source-message { flex-basis: 100%; margin: 0; font-size: 0.9rem; color: var(--muted); }
+.source-message { margin: 0.5rem 0 0; font-size: 0.9rem; color: var(--muted); }
+.source-message:empty { display: none; }
+.segmented-field.compact { margin: 0; }
+.compact .segmented { padding: 0.2rem; gap: 0.15rem; }
+.compact .segmented-option { min-height: 34px; padding: 0.1rem 0.8rem; font-size: 0.9rem; }
 
 @media (max-width: 760px) {
   .reader-cover { height: 210px; }
@@ -784,10 +840,6 @@ strong { font-weight: 700; }
 .dialog-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.6rem; }
 .button.danger { background: var(--red-soft); color: var(--red); }
 .button.danger:hover:not(:disabled) { background: color-mix(in srgb, var(--red-soft) 80%, var(--red)); }
-@media (max-width: 480px) {
-  .reader-options.own { column-gap: 0.5rem; }
-  .reader-options.own .button { padding: 0.2rem 0.4rem; }
-}
 
 /* ---- Downloads ----------------------------------------------------------------------------------------------------- */
 .offline { position: relative; width: fit-content; margin-top: 0.9rem; }
@@ -808,15 +860,15 @@ strong { font-weight: 700; }
 .offline-button:hover { background: var(--fill-hover); }
 .offline-button svg { flex-shrink: 0; color: var(--muted); }
 .offline-ring, .offline-arrow { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-/* On the device: a filled circle. */
-.offline-saved svg { color: var(--accent); }
+/* On the device: a filled green circle. */
+.offline-saved svg, .compact.offline-saved .offline-button:hover svg { color: var(--green); }
 .offline-saved .offline-ring { fill: currentColor; }
 .offline-saved .offline-arrow { stroke: var(--accent-contrast); stroke-width: 2.2; }
 .offline-failed svg { color: var(--red); }
 .offline-saving .offline-ring { stroke-dasharray: 40 20; transform-origin: center; animation: offline-spin 0.9s linear infinite; }
 @keyframes offline-spin { to { transform: rotate(360deg); } }
 
-.offline-menu {
+.offline-menu, .card-menu-list {
   position: absolute;
   z-index: 8; /* below the tabs */
   top: calc(100% + 4px);
@@ -833,16 +885,48 @@ strong { font-weight: 700; }
 
 /* On a card: in the top right corner of the text. */
 .card-row { position: relative; }
-.offline.compact { position: absolute; top: 0.2rem; right: 0.2rem; margin: 0; }
-.featured .offline.compact { top: calc(190px + 0.75rem); }
+.card-row > .offline.compact { position: absolute; top: 0.2rem; right: 0.2rem; margin: 0; }
+.featured > .offline.compact { top: calc(190px + 0.75rem); }
 .compact .offline-button { justify-content: center; width: 44px; height: 44px; padding: 0; background: none; }
 .compact .offline-button:hover svg { color: var(--accent); }
 .compact .offline-menu { top: 100%; right: 0; left: auto; }
-.card-row:has(> .offline) .card-category { padding-right: 1.7rem; }
+.card-row:has(> .offline, > .card-menu) .card-category { padding-right: 1.7rem; }
+
+/* Edit and delete for the user's own texts: one button where sample texts have their download button. */
+.card-menu { position: absolute; top: 0.2rem; right: 0.2rem; }
+.card-menu-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: none;
+  color: var(--muted);
+  cursor: pointer;
+}
+.card-menu-button:hover, .card-menu-button[aria-expanded='true'] { color: var(--accent); }
+.card-menu-list { top: 100%; right: 0; left: auto; min-width: 150px; }
+.card-menu-list .select-option {
+  justify-content: flex-start;
+  gap: 0.6rem;
+  width: 100%;
+  border: none;
+  background: none;
+  color: var(--text);
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+}
+.card-menu-list .select-option:hover, .card-menu-list .select-option:focus-visible { background: var(--fill); outline: none; }
+.card-menu-list .card-menu-delete { color: var(--red); }
+.card-menu-list .card-menu-delete:hover, .card-menu-list .card-menu-delete:focus-visible { background: var(--red-soft); }
 
 .offline-summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 48px; font-weight: 600; }
 .switch:disabled { opacity: 0.45; cursor: not-allowed; }
 @media (prefers-reduced-motion: reduce) {
-  .offline-menu { animation: none; }
+  .offline-menu, .card-menu-list { animation: none; }
   .offline-saving .offline-ring { animation-duration: 3s; }
 }

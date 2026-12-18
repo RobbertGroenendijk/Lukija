@@ -4,6 +4,8 @@ level: A2
 type: conversation
 topics: freetime, culture
 cover: elokuviin
+written by: ai
+translated by: ai
 
 --- text ---
 Joonas: Hei! Mitä teet perjantaina?

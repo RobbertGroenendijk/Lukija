@@ -4,6 +4,8 @@ level: C1
 type: conversation
 topics: work
 cover: palkkaneuvottelu
+written by: ai
+translated by: ai
 
 --- text ---
 Esihenkilö: Halusit keskustella palkastasi. Mihin perustat pyyntösi?

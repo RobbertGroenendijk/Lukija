@@ -4,6 +4,8 @@ level: C1
 type: story
 topics: nature
 cover: muuttolinnut
+written by: ai
+translated by: ai
 
 --- text ---
 Isäni sanoi usein, että ihminen tunnistaa kotinsa vasta lähdettyään sieltä. Nuorena pidin lausetta pelkkänä vanhan miehen haikailuna, eräänlaisena tekosyynä sille, ettei hän itse ollut koskaan uskaltanut muuttaa kotiseudultaan.

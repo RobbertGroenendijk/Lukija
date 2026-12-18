@@ -4,6 +4,8 @@ level: B2
 type: conversation
 topics: family
 cover: koiranpentu
+written by: ai
+translated by: ai
 
 --- text ---
 Milla: Isä, voisimmeko ottaa koiranpennun? Lupaan ulkoiluttaa sitä joka päivä.

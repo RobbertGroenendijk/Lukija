@@ -4,6 +4,8 @@ level: B2
 type: conversation
 topics: work
 cover: tyohaastattelu
+written by: ai
+translated by: ai
 
 --- text ---
 Haastattelija: Kertoisitteko aluksi hieman itsestänne ja siitä, miksi haitte tätä paikkaa?

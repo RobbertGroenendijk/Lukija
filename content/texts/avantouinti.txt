@@ -4,6 +4,8 @@ level: B1
 type: story
 topics: health, nature
 cover: avantouinti
+written by: ai
+translated by: ai
 
 --- text ---
 Kun muutin Tampereelle, työkaverini kutsui minut avantouintiin. Ajattelin, että hän vitsaili. Kuka haluaa uida järvessä, kun ulkona on kymmenen astetta pakkasta?

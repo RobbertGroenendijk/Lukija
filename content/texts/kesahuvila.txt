@@ -4,6 +4,8 @@ level: C2
 type: conversation
 topics: family
 cover: kesahuvila
+written by: ai
+translated by: ai
 
 --- text ---
 Ilmari: Kesähuvilasta luopuminen tuntuu minusta sukupolvien ketjun katkaisemiselta, vaikka tiedostan, ettei kukaan meistä enää ehdi pitää siitä huolta.

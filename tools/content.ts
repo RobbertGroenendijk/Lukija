@@ -1,6 +1,6 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
-import type { Category, GlossEntry, Glossary, TextContent, TextMeta } from '../src/types';
+import type { Category, GlossEntry, Glossary, Maker, TextContent, TextMeta } from '../src/types';
 import { CATEGORIES } from '../src/types';
 import { CEFR_LEVELS } from '../src/lib/readingLevel';
 import type { Cefr } from '../src/lib/readingLevel';
@@ -18,7 +18,8 @@ export interface LibraryContent {
   warnings: string[];
 }
 
-const HEADER_FIELDS = ['title', 'subtitle', 'level', 'type', 'topics', 'cover'];
+const HEADER_FIELDS = ['title', 'subtitle', 'level', 'type', 'topics', 'cover', 'written by', 'translated by'];
+const MAKERS: Maker[] = ['ai', 'human'];
 
 const sameEntry = (a: GlossEntry, b: GlossEntry) =>
   a.translation === b.translation && a.lemma === b.lemma && a.note === b.note && a.written === b.written;
@@ -58,6 +59,8 @@ export function readContent(dir: string): LibraryContent {
     if (!header.title) problem('the title is missing');
     if (!CEFR_LEVELS.includes(header.level as Cefr)) problem(`level must be one of ${CEFR_LEVELS.join(', ')}`);
     if (!(header.type in CATEGORIES)) problem(`type must be one of ${Object.keys(CATEGORIES).join(', ')}`);
+    for (const field of ['written by', 'translated by'])
+      if (!MAKERS.includes(header[field] as Maker)) problem(`"${field}" must be ${MAKERS.join(' or ')}`);
     const topics = (header.topics ?? '').split(',').map((t) => t.trim()).filter(Boolean);
     if (!topics.length) problem('at least one topic is needed');
     for (const t of topics) if (!(t in TOPICS)) problem(`unknown topic "${t}" (choose from ${Object.keys(TOPICS).join(', ')})`);
@@ -129,6 +132,7 @@ export function readContent(dir: string): LibraryContent {
       category,
       topics: topics as Topic[],
       ...(header.cover && { cover: header.cover }),
+      madeBy: { text: header['written by'] as Maker, translations: header['translated by'] as Maker },
       words: allWords.length,
     });
   }

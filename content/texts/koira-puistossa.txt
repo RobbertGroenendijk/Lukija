@@ -4,6 +4,8 @@ level: A1
 type: story
 topics: nature
 cover: koira-puistossa
+written by: ai
+translated by: ai
 
 --- text ---
 Liisalla on pieni koira. Koiran nimi on Musti. Se on musta ja iloinen.

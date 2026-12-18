@@ -4,6 +4,8 @@ level: C1
 type: story
 topics: family
 cover: kellosepan-perinto
+written by: ai
+translated by: ai
 
 --- text ---
 Kun kelloseppä Aalto kuoli, hänen liikkeensä ovi pysyi suljettuna lähes vuoden. Ohikulkijat pysähtyivät silti näyteikkunan eteen, sillä seinäkellot kävivät edelleen, vaikkei kukaan ollut nähnyt kenenkään vetävän niitä.

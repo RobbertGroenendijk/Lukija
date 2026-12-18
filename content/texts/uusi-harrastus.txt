@@ -4,6 +4,8 @@ level: A2
 type: story
 topics: freetime
 cover: uusi-harrastus
+written by: ai
+translated by: ai
 
 --- text ---
 Aino halusi uuden harrastuksen. Hän kokeili ensin joogaa, mutta se oli hänestä tylsää. Sitten hän osti vanhan kitaran kirpputorilta.

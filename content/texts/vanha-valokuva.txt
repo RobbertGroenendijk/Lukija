@@ -4,6 +4,8 @@ level: B2
 type: story
 topics: family
 cover: vanha-valokuva
+written by: ai
+translated by: ai
 
 --- text ---
 Siivotessaan äitinsä vinttiä Elina löysi pölyisen pahvilaatikon, jota hän ei muistanut koskaan nähneensä. Laatikon pohjalla oli mustavalkoinen valokuva nuoresta naisesta, joka seisoi rautatieasemalla matkalaukku kädessään. Kuvan taakse oli kirjoitettu lyijykynällä vain vuosiluku: 1952.

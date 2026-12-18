@@ -4,6 +4,8 @@ level: C1
 type: conversation
 topics: travel, ideas
 cover: junalla-portugaliin
+written by: ai
+translated by: ai
 
 --- text ---
 Tuomas: Aiotteko tosiaan matkustaa Portugaliin junalla? Siihenhän kuluu useita päiviä.

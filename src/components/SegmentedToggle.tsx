@@ -11,13 +11,15 @@ interface Props<T extends string> {
   options: ToggleOption<T>[];
   value: T;
   onChange: (value: T) => void;
+  /** Smaller, without the visible label (it stays the group's name), e.g. in a row of badges. */
+  compact?: boolean;
 }
 
 /** A labelled switch between a few options, shown as connected buttons. */
-export function SegmentedToggle<T extends string>({ label, options, value, onChange }: Props<T>) {
+export function SegmentedToggle<T extends string>({ label, options, value, onChange, compact }: Props<T>) {
   return (
-    <div className="segmented-field" role="group" aria-label={label}>
-      <span className="segmented-label">{label}</span>
+    <div className={compact ? 'segmented-field compact' : 'segmented-field'} role="group" aria-label={label}>
+      {!compact && <span className="segmented-label">{label}</span>}
       <div className="segmented">
         {options.map((o) => (
           <button

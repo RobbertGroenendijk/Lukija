@@ -4,6 +4,8 @@ level: C2
 type: conversation
 topics: ideas
 cover: nostalgiasta
+written by: ai
+translated by: ai
 
 --- text ---
 Vilma: Selasin eilen vanhoja valokuvia, ja minut valtasi kaiho aikaan, jota tuskin koskaan oli olemassakaan.

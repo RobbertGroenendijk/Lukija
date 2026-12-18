@@ -4,6 +4,8 @@ level: B2
 type: story
 topics: freetime, ideas
 cover: puhelimeton-viikonloppu
+written by: ai
+translated by: ai
 
 --- text ---
 Kun Sanna huomasi vilkaisevansa puhelintaan yli sata kertaa päivässä, hän päätti tehdä kokeen. Hän sulki puhelimen laatikkoon koko viikonlopuksi ja kertoi läheisilleen, ettei olisi tavoitettavissa.

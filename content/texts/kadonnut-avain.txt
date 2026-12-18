@@ -4,6 +4,8 @@ level: A2
 type: story
 topics: home
 cover: kadonnut-avain
+written by: ai
+translated by: ai
 
 --- text ---
 Liisa tuli kotiin myöhään illalla. Hän oli väsynyt ja halusi vain nukkua. Oven edessä hän avasi laukkunsa, mutta avainta ei ollut siellä.

@@ -4,6 +4,8 @@ level: C2
 type: story
 topics: culture
 cover: kielen-rajoilla
+written by: ai
+translated by: ai
 
 --- text ---
 Kääntäjä elää alituisessa kahden maailman välitilassa, jossa jokainen ratkaisu on samanaikaisesti sekä uskollisuuden osoitus että petos. Kun suomalainen kirjailija kuvaa marraskuun räntäsadetta, hän ei pelkästään raportoi säätilaa, vaan kutsuu esiin kokonaisen kulttuurisen muistin: pimenevät iltapäivät, märät villasukat eteisen patterilla ja sen erityislaatuisen alakulon, jota ei ole syytä sekoittaa masennukseen.

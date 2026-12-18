@@ -4,6 +4,8 @@ level: A2
 type: conversation
 topics: home
 cover: uusi-naapuri
+written by: ai
+translated by: ai
 
 --- text ---
 Mikko: Hei! Oletko sinä uusi naapuri?

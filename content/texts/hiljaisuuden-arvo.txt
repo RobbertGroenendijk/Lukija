@@ -4,6 +4,8 @@ level: C1
 type: story
 topics: nature, ideas
 cover: hiljaisuuden-arvo
+written by: ai
+translated by: ai
 
 --- text ---
 Suomalaisten sanotaan viihtyvän hiljaisuudessa paremmin kuin monien muiden kansojen. Väite on tietenkin yleistys, mutta siinä piilee totuuden siemen: keskustelun tauko ei Suomessa automaattisesti merkitse kiusallisuutta, vaan se voidaan tulkita harkitsevuudeksi tai jopa kunnioitukseksi.

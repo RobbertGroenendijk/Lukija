@@ -12,7 +12,8 @@ interface Props {
   onlineAvailable: boolean;
 }
 
-function unavailableMessage(own: boolean, offlineAvailable: boolean, onlineAvailable: boolean): string | null {
+/** Why a choice is greyed out, if it is. */
+export function unavailableMessage(own: boolean, offlineAvailable: boolean, onlineAvailable: boolean): string | null {
   if (!offlineAvailable && !onlineAvailable) {
     return `Translations are currently not available: this text has no ${own ? 'translations of your own' : 'offline translations'}, and you're not connected to the internet. Words you looked up before still work.`;
   }
@@ -25,31 +26,28 @@ function unavailableMessage(own: boolean, offlineAvailable: boolean, onlineAvail
 
 /** Switches between the text's built-in glossary and online dictionaries. */
 export function SourceToggle({ own, online, onChange, offlineAvailable, onlineAvailable }: Props) {
-  const message = unavailableMessage(own, offlineAvailable, onlineAvailable);
   return (
-    <>
-      <SegmentedToggle
-        label="Translations"
-        value={online ? 'online' : 'offline'}
-        onChange={(v) => onChange(v === 'online')}
-        options={[
-          {
-            value: 'offline',
-            label: own ? 'My own' : 'Offline',
-            title: own
-              ? 'Your own translations. Words without one are looked up online'
-              : "This text's built-in glossary. Works without internet",
-            disabled: !offlineAvailable,
-          },
-          {
-            value: 'online',
-            label: 'Online',
-            title: 'Wiktionary, or machine translation for words it lacks. Needs internet',
-            disabled: !onlineAvailable,
-          },
-        ]}
-      />
-      <p className="source-message" role="status">{message}</p>
-    </>
+    <SegmentedToggle
+      compact
+      label="Translations"
+      value={online ? 'online' : 'offline'}
+      onChange={(v) => onChange(v === 'online')}
+      options={[
+        {
+          value: 'offline',
+          label: own ? 'My own' : 'Offline',
+          title: own
+            ? 'Your own translations. Words without one are looked up online'
+            : "This text's built-in glossary. Works without internet",
+          disabled: !offlineAvailable,
+        },
+        {
+          value: 'online',
+          label: 'Online',
+          title: 'Wiktionary, or machine translation for words it lacks. Needs internet',
+          disabled: !onlineAvailable,
+        },
+      ]}
+    />
   );
 }

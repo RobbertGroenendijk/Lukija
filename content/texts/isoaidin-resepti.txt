@@ -4,6 +4,8 @@ level: B1
 type: story
 topics: food, family
 cover: isoaidin-resepti
+written by: ai
+translated by: ai
 
 --- text ---
 Isoäitini leipoi maailman parhaan mustikkapiirakan. Hän ei koskaan käyttänyt reseptiä, vaan sanoi aina, että kädet muistavat.

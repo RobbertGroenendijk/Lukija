@@ -4,6 +4,8 @@ level: A1
 type: story
 topics: food
 cover: kaupassa
+written by: ai
+translated by: ai
 
 --- text ---
 Tänään on lauantai. Pekka menee kauppaan. Hän tarvitsee maitoa, leipää ja juustoa.

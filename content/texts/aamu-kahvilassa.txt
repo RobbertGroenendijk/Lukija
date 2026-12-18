@@ -4,6 +4,8 @@ level: A1
 type: story
 topics: food
 cover: aamu-kahvilassa
+written by: ai
+translated by: ai
 
 --- text ---
 Minä asun Helsingissä. Joka aamu menen kahvilaan. Kahvila on pieni, mutta se on hyvin kodikas.

@@ -4,6 +4,8 @@ level: C1
 type: conversation
 topics: health
 cover: unettomuudesta
+written by: ai
+translated by: ai
 
 --- text ---
 Riikka: Olen valvonut kolmatta yötä peräkkäin. Mitä kiivaammin yritän nukahtaa, sitä virkeämmäksi tulen.

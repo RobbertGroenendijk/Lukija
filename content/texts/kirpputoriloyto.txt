@@ -4,6 +4,8 @@ level: B2
 type: story
 topics: food, family
 cover: kirpputoriloyto
+written by: ai
+translated by: ai
 
 --- text ---
 Antti osti kirpputorilta vanhan takin, koska se näytti lämpimältä ja maksoi vain viisi euroa. Vasta kotona hän huomasi, että vuoren sisään oli ommeltu pieni kirjekuori.

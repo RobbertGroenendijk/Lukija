@@ -4,6 +4,8 @@ level: A1
 type: story
 topics: home
 cover: minun-paivani
+written by: ai
+translated by: ai
 
 --- text ---
 Herään aamulla kello seitsemän. Juon kahvia ja syön leipää. Kahvi on kuumaa ja hyvää.

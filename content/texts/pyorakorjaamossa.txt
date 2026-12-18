@@ -4,6 +4,8 @@ level: B1
 type: conversation
 topics: travel
 cover: pyorakorjaamossa
+written by: ai
+translated by: ai
 
 --- text ---
 Asiakas: Päivää! Pyöräni jarrut eivät toimi kunnolla. Voisitteko katsoa niitä?

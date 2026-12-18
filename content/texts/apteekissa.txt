@@ -4,6 +4,8 @@ level: A2
 type: conversation
 topics: health
 cover: apteekissa
+written by: ai
+translated by: ai
 
 --- text ---
 Farmaseutti: Hei! Kuinka voin auttaa?

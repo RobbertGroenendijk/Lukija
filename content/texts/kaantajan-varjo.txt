@@ -4,6 +4,8 @@ level: C2
 type: story
 topics: culture, work
 cover: kaantajan-varjo
+written by: ai
+translated by: ai
 
 --- text ---
 Kääntäjän työstä sanotaan, että se on onnistunut silloin, kun sitä ei huomaa. Lukija kiittää kirjailijaa tyylistä, jonka jokaisen sanan on tosiasiassa valinnut joku toinen.

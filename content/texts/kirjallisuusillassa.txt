@@ -4,6 +4,8 @@ level: C2
 type: conversation
 topics: culture
 cover: kirjallisuusillassa
+written by: ai
+translated by: ai
 
 --- text ---
 Juontaja: Uusin romaaninne on saanut osakseen sekä ylistystä että ankaraa kritiikkiä. Miten itse suhtaudutte siihen, että teosta on luonnehdittu sekä mestariteokseksi että itsetarkoitukselliseksi kikkailuksi?

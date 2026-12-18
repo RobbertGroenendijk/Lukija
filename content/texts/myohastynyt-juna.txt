@@ -4,6 +4,8 @@ level: B1
 type: story
 topics: travel
 cover: myohastynyt-juna
+written by: ai
+translated by: ai
 
 --- text ---
 Marko istui rautatieasemalla ja katsoi kelloaan. Juna oli jo tunnin myöhässä, koska radalla oli lunta. Hänellä oli tärkeä kokous Tampereella, ja puhelimen akku oli melkein tyhjä.

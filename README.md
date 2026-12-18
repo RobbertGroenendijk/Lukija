@@ -31,22 +31,23 @@ previous version stays online.
 Online results are cached in `localStorage`. Your own texts are stored there too; they can be edited and
 deleted from the library, or edited from the text's own page.
 
-The **Offline / Online** toggle above a text chooses between the glossary (1) and the online sources (2 and 3).
-An option is greyed out when it isn't available: offline for texts without a glossary, and
+**Settings → Reading** chooses between the glossary (1) and the online sources (2 and 3) for the sample texts. Most
+readers never need to change it, so the **Offline / Online** toggle next to a text's title is only shown when
+**Translations switch on texts** is on. An option is greyed out when it isn't available: offline for texts without a glossary, and
 online when there is no internet connection.
 
 ### Your own translations
 
 For a text you added, you can also type your own translation under each word (**Add your own translations** on the
-text's page, or **Save and add translations** when adding it). They are saved as you type, on this device. The
-toggle above the text then reads **My own / Online**; words you left empty are looked up online. A translation
+text's page, or **Save and add translations** when adding it). They are saved as you type, on this device. Words
+you left empty are looked up online. With the translations switch on, the toggle reads **My own / Online**. A translation
 belongs to a word form, so it applies everywhere that form appears in the text. The **Base form and note** switch
 adds two smaller fields under each word, for the dictionary form and a note of your own; both show in the popup.
 
 ## Reading offline
 
-The built app saves itself on the device. Sample texts are saved when the reader presses **Download** (the arrow on
-a card, or the button on the text's page), which then becomes an **Available offline** mark that can remove the
+The built app saves itself on the device. Sample texts are saved when the reader presses the download arrow (on a
+card, or next to the title on the text's page), which then turns green: pressing it again offers to remove the
 download again. **Settings → Offline reading** can download all texts automatically; that is off by default. Texts you
 added yourself are always on the device. Saving needs https or `localhost`. The code is in
 `src/lib/offlineTexts.ts` and `tools/serviceWorker.ts`.
@@ -64,6 +65,8 @@ existing file and change it:
 
 - **At the top:** title, English subtitle, `level` (A1–C2), `type` (`story` or `conversation`) and one or more
   `topics` (see `src/lib/topics.ts`). `cover` is optional: without it, the picture follows from the first topic.
+  `written by` and `translated by` are `ai` or `human`; they decide the AI/person badge on the card and the text's
+  page.
 - **`--- text ---`**, and for a conversation optionally **`--- spoken ---`** with the same turns in spoken Finnish.
 - **`--- words ---`** and **`--- spoken words ---`**: one line per word form:
   `form | translation | base form | note`, or `spoken form < written form | translation | base form | note`.

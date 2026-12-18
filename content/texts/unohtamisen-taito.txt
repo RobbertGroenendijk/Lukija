@@ -4,6 +4,8 @@ level: C2
 type: story
 topics: ideas
 cover: unohtamisen-taito
+written by: ai
+translated by: ai
 
 --- text ---
 Muistia on tapana pitää hyveenä ja unohtamista sen vajavaisuutena. Harvemmin tullaan ajatelleeksi, millaiseen umpikujaan joutuisi ihminen, jonka mielestä mikään ei koskaan haihtuisi: jokainen loukkaus säilyisi yhtä kirvelevänä ja jokainen menetys yhtä tuoreena kuin ensi hetkellä.

@@ -4,6 +4,8 @@ level: C1
 type: story
 topics: ideas, food
 cover: kylakauppa
+written by: ai
+translated by: ai
 
 --- text ---
 Kun kylän viimeinen kauppa uhattiin sulkea, asukkaat tekivät jotain odottamatonta: he ostivat sen itse. Yli sata ihmistä sijoitti osuuskuntaan, eikä kukaan odottanut sijoitukselleen tuottoa.
