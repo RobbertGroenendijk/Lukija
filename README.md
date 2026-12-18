@@ -1,8 +1,12 @@
 # Lukija – learn Finnish by reading
 
-Read Finnish texts and see the English translation of any word by **hovering** over it (mouse) or
-**pressing and holding** it (touch screen; keep holding and slide to other words). A quick tap also works,
-and on desktop the ← → arrow keys step through the words.
+Read Finnish texts and see the English translation of any word:
+
+- **Touch screen:** a tap opens the translation until the next tap. Pressing and holding shows it only while you
+  hold (slide to other words), and letting go hides it again.
+- **Mouse:** hovering shows the translation while the pointer is on the word. A click keeps it open until you click
+  again, on the word or anywhere else.
+- **Keyboard:** the ← → arrow keys step through the words, Escape closes.
 
 ## Run it
 

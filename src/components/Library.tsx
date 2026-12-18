@@ -189,8 +189,8 @@ export function Library({ category, samples, custom, filters, onFilters, readIds
         <h1>{INTRO[category].title}</h1>
         {category === 'all' && (
           <p>
-            Pick a text and start reading. <strong>Hover</strong> over a word with your mouse, or{' '}
-            <strong>press and hold</strong> it with your finger, to see what it means in English.
+            Pick a text and start reading. <strong>Tap</strong> a word, or <strong>hover</strong> over it with your
+            mouse, to see what it means in English.
           </p>
         )}
       </section>

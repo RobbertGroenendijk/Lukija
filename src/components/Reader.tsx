@@ -51,7 +51,12 @@ export function Reader({ text, popupParts, onlineOnly = false, connected = true,
     return (name: string) => (order.indexOf(normalizeWord(name)) % 2 === 0 ? 'left' : 'right');
   }, [blocks]);
 
-  const [active, setActive] = useState<number | null>(null);
+  // A tap or click pins a word: its translation stays until the next tap or click. Hovering with the mouse or
+  // holding a finger on a word shows that word only for as long as it lasts, then the pinned word (if any) is back.
+  const [pinned, setPinned] = useState<number | null>(null);
+  const [hovered, setHovered] = useState<number | null>(null);
+  const [held, setHeld] = useState<number | null>(null);
+  const active = held ?? hovered ?? pinned;
   const bodyRef = useRef<HTMLDivElement>(null);
   const lastTouch = useRef(0);
   const clearTimer = useRef<number>();
@@ -81,25 +86,42 @@ export function Reader({ text, popupParts, onlineOnly = false, connected = true,
     return () => controller.abort();
   }, [words, glossary, connected]);
 
-  // ---- Mouse: hover a word to translate it --------------------------------
+  // ---- Mouse: hover shows a word, a click pins it --------------------------
   const touchedRecently = () => Date.now() - lastTouch.current < IGNORE_MOUSE_AFTER_TOUCH_MS;
 
   const onMouseOver = (e: MouseEvent) => {
     if (touchedRecently()) return;
     const i = wordIndexAt(e.target);
     window.clearTimeout(clearTimer.current);
-    if (i !== null) setActive(i);
+    if (i !== null) setHovered(i);
     // Short grace period so moving across the space between words doesn't flicker.
-    else clearTimer.current = window.setTimeout(() => setActive(null), 150);
+    else clearTimer.current = window.setTimeout(() => setHovered(null), 150);
   };
 
   const onMouseLeave = () => {
     if (touchedRecently()) return;
     window.clearTimeout(clearTimer.current);
-    setActive(null);
+    setHovered(null);
   };
 
-  // ---- Touch: press and hold a word (and slide to other words) ------------
+  /** Clicking a word pins it; clicking the pinned word again, or anywhere else, closes it. */
+  const onClick = (e: MouseEvent) => {
+    if (touchedRecently()) return; // taps are handled below
+    const i = wordIndexAt(e.target);
+    setPinned((prev) => (i !== null && prev !== i ? i : null));
+  };
+
+  // A click or tap outside the text closes a pinned translation too.
+  useEffect(() => {
+    if (pinned === null) return;
+    const onOutside = (e: PointerEvent) => {
+      if (!bodyRef.current?.contains(e.target as Node)) setPinned(null);
+    };
+    document.addEventListener('pointerdown', onOutside);
+    return () => document.removeEventListener('pointerdown', onOutside);
+  }, [pinned]);
+
+  // ---- Touch: a tap pins a word; holding shows words only while held -------
   // Native listeners, because touchmove must be non-passive to stop scrolling
   // while the finger is held on the text.
   useEffect(() => {
@@ -125,7 +147,7 @@ export function Reader({ text, popupParts, onlineOnly = false, connected = true,
       timer = window.setTimeout(() => {
         holding = true;
         if (i !== null) {
-          setActive(i);
+          setHeld(i);
           navigator.vibrate?.(10);
         }
       }, HOLD_MS);
@@ -137,7 +159,7 @@ export function Reader({ text, popupParts, onlineOnly = false, connected = true,
       if (holding) {
         e.preventDefault(); // keep the page still while sliding across words
         const i = wordIndexAt(document.elementFromPoint(t.clientX, t.clientY));
-        if (i !== null) setActive(i);
+        if (i !== null) setHeld(i);
       } else if (start && Math.hypot(t.clientX - start.x, t.clientY - start.y) > MOVE_TOLERANCE) {
         moved = true; // it's a scroll, not a hold
         window.clearTimeout(timer);
@@ -147,12 +169,13 @@ export function Reader({ text, popupParts, onlineOnly = false, connected = true,
     const onEnd = () => {
       lastTouch.current = Date.now();
       window.clearTimeout(timer);
-      if (!holding && start && !moved) {
-        // A quick tap toggles the tapped word; tapping elsewhere dismisses.
+      if (holding) {
+        setHeld(null); // letting go hides it again
+      } else if (start && !moved) {
+        // A tap pins the tapped word; tapping it again, or next to the words, closes it.
         const i = start.i;
-        setActive((prev) => (i !== null && prev !== i ? i : null));
+        setPinned((prev) => (i !== null && prev !== i ? i : null));
       }
-      // After a hold the translation stays visible until the next tap.
       holding = false;
       start = null;
     };
@@ -175,11 +198,12 @@ export function Reader({ text, popupParts, onlineOnly = false, connected = true,
     if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
       e.preventDefault();
       const step = e.key === 'ArrowRight' ? 1 : -1;
-      setActive((prev) =>
+      setHovered(null);
+      setPinned((prev) =>
         prev === null ? (step > 0 ? 0 : words.length - 1) : Math.min(words.length - 1, Math.max(0, prev + step)),
       );
     } else if (e.key === 'Escape') {
-      setActive(null);
+      setPinned(null);
     }
   };
 
@@ -214,6 +238,7 @@ export function Reader({ text, popupParts, onlineOnly = false, connected = true,
         aria-label="Reading text. Use the left and right arrow keys to translate word by word."
         onMouseOver={onMouseOver}
         onMouseLeave={onMouseLeave}
+        onClick={onClick}
         onKeyDown={onKeyDown}
         onContextMenu={(e) => e.preventDefault()}
       >
